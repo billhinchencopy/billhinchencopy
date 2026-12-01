@@ -52,7 +52,7 @@ Just keep it simple:
 
 Okay, that’ll do.
 
-[Hire me to write your words](http://billhinchencopy.com), subscribe, share this – you know the drill.
+[Hire me to write your words](http://billhinchencopy.com), share this – you know the drill.
 
 Peace!
 

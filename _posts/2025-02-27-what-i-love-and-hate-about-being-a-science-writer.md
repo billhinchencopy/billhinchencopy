@@ -37,7 +37,7 @@ After a few years, you can tackle esoteric, intricate and wonderful academic sub
 
 ## Being in the Marketing department
 
-[I hate marketing](https://billhinchen.substack.com/p/marketing-made-me-do-it?r=2qduol). I hate the whole slippery, slimy, greasy feel of spamming people with emails and promotions or any old gumph to get them to buy something. It’s like warm, sticky bin juice all over your hands that you can’t quite get off. It’s ick. So much ick.
+I hate marketing. I hate the whole slippery, slimy, greasy feel of spamming people with emails and promotions or any old gumph to get them to buy something. It’s like warm, sticky bin juice all over your hands that you can’t quite get off. It’s ick. So much ick.
 
 And even though you may also hate that as a science writer, you get good at it. It’s never sat well with me because it’s such a gross and flimsy subject. Marketing is the strutting estate agent in a cheap suit from Next. It’s all-too-often bravado slathered over desperation. It’s an act to obscure the obvious in a smokescreen of bullshit jargon, to leave you assuming it holds the secret, privileged morsel knowledge, that beneath it all is wisdom and insight, and not just the same old shit you hoped it wasn’t.
 

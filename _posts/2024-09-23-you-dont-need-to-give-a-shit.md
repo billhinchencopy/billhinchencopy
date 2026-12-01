@@ -7,7 +7,7 @@ subtitle: "You just need to manipulate well when you write copy."
 
 *Uuurrrggghhhh*, shuuuut up! You really don’t.
 
-You don’t have to be “passionate” about the things you write about. I appreciate this rant has been inspired by LinkedIn bulllshit as I spend too much tome there (I somehow get loads of clients over there), but I see it creeping into Substack as well.
+You don’t have to be “passionate” about the things you write about. I appreciate this rant has been inspired by LinkedIn bulllshit as I spend too much tome there (I somehow get loads of clients over there), but I see it creeping in everywhere else as well.
 
 As a copywriter, you don’t need to give a single shit about whatever the product or service or cause you’re writing about. Yes, of course, it helps if you do, but it’s not essential like way too many numpties make out.
 

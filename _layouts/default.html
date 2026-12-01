@@ -14,6 +14,7 @@
   <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/billmoji.png' | relative_url }}" alt="" width="28" height="28">bill hinchen <span>copy</span></a>
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>home</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>about</a>
     <a href="{{ '/portfolio/' | relative_url }}"{% if page.url == "/portfolio/" %} aria-current="page"{% endif %}>portfolio</a>
     <a href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog" %} aria-current="page"{% endif %}>blog</a>
     <a href="mailto:{{ site.email }}">email</a>

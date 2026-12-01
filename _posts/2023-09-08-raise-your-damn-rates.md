@@ -90,8 +90,4 @@ Get on that, you beautiful sausage.
 
 ---
 
-Like I’ve said before I hate niches. Expect different stuff next ~~week~~ time this comes at you. If there’s anything you want to hear about, just reply and let me know so I can ‘borrow’ your ideas. N**o, but for real, I would love to hear from you, and thank you so much for being one of the first people to subscribe. I genuinely love you all a wee bit.**
-
-There’s also a chat and notes feature in Substack but I’ll be honest, I haven’t got round to figuring those out yet.
-
-I’m going to do a few more open-access posts and then I’ll start on the super exclusive mega awesome subscribers stuff only. Probably. Planning is not my strength.
+Like I’ve said before I hate niches. Expect different stuff next ~~week~~ time this comes at you. If there’s anything you want to hear about, just email me and let me know so I can ‘borrow’ your ideas. N**o, but for real, I would love to hear from you.**

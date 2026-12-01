@@ -9,7 +9,7 @@ This blog took 17 minutes to write. Don’t pay for it. I didn’t write it for 
 
 Everyone’s got an opinion, sure. But why does everyone now believe their opinion needs a PayPal link? Can’t we just chuck our ideas out there for the hell of it? What happened to sharing for the joy of it, for the rage of it, or just because you wanted to see your thoughts written down?
 
-Instead, we’re drowning in subscription buttons, paid tiers, exclusive content, and communities. God, the communities. If I hear the word “community” one more time, I might combust. Not everything needs to be a collective. You don’t have to belong to every Discord, Facebook group, Slack channel or SubStack circle jerk.
+Instead, we’re drowning in subscription buttons, paid tiers, exclusive content, and communities. God, the communities. If I hear the word “community” one more time, I might combust. Not everything needs to be a collective. You don’t have to belong to every Discord, Facebook group, Slack channel or newsletter circle jerk.
 
 Sometimes, I just want to exist without being co-opted into some nebulous global “family” of people I don’t care about. Community – especially community tethered to amonthly sub – implies obligation, and frankly, I’ve got enough on my plate. Can everyone just piss off?
 

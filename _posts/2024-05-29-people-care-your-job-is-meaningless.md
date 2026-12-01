@@ -11,7 +11,7 @@ This was inspired by a lovely post from Ant over on LinkedIn:
 
 ![]({{ '/images/blog/people-care-your-job-is-meaningless-01.webp' | relative_url }})
 
-And I get that. I’ve said before that [no one gives a shit about your brand](https://billhinchen.substack.com/p/a-copywriting-crash-course-or-not-everyone-cares-about-or-likes-you-and-thats-okay-91a1d4b41b89), but I tend to mean a brand’s values and their usually-bullshit grand goals.
+And I get that. I’ve said before that no one gives a shit about your brand, but I tend to mean a brand’s values and their usually-bullshit grand goals.
 
 Yeah but I think that customers – that we – do care, sometimes. That's why we buy. When brands we like tell stories we relate to, we care. If they *"Do something (or many things!) that we can't forget”* they slowly make us care.
 
@@ -44,7 +44,7 @@ So, I write copy for a living and I’m at peace with the idea that this is, in 
 
 ## And…
 
-Okay, there were more things I had planned to ramble about, but this got a little away from me, and 1,000 words bursting into your inbox is all a bit much.
+Okay, there were more things I had planned to ramble about, but this got a little away from me, and 1,000 words bursting onto your screen is all a bit much.
 
 Toodle pip
 

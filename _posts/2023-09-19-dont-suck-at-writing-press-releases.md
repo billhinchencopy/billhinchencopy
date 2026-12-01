@@ -76,5 +76,3 @@ If you need press releases writing[, I can totally help (obviously)](https://www
 ---
 
 Like this? Try this:
-
-[A copywriting crash course, or, not everyone cares about or likes you and that’s okay – Bill’s Ramblings](https://billhinchen.substack.com/p/a-copywriting-crash-course-or-not-everyone-cares-about-or-likes-you-and-thats-okay-91a1d4b41b89)

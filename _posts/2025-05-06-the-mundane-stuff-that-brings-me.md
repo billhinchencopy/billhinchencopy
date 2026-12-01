@@ -29,7 +29,7 @@ subtitle: "A little break from being a miserable fuck"
 20. When you thought you’d drunk all your coffee, but actually there’s some left in the pot
 21. When someone sends you the same meme you were about to send them
 22. When the usually misanthropic cat sits on your lap and falls asleep
-23. When your new robot vacuum is busy hoovering downstairs and the house smells of Shake ‘n’ Vac while you sit upstairs writing a random Substack blog about random things you like
+23. When your new robot vacuum is busy hoovering downstairs and the house smells of Shake ‘n’ Vac while you sit upstairs writing a random blog about random things you like
 
 Let me know what little things are bringing you joy. Not in a weird ‘engagement’ way – I’m just nosy and wanna know what odd shit you like.
 

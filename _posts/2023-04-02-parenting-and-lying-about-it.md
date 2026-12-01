@@ -81,4 +81,4 @@ There are plenty of amazing moments that will make you feel that heart-bursting 
 
 ### Liked this? Try this:
 
-[5 magical ways parenting has enriched my life – Bill’s Ramblings]({{ '/blog/5-magical-ways-parenting-has-enriched-my-life' | relative_url }})
+[5 magical ways parenting has enriched my life]({{ '/blog/5-magical-ways-parenting-has-enriched-my-life' | relative_url }})

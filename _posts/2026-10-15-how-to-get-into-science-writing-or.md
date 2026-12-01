@@ -22,7 +22,7 @@ There are two very broad flavours:
 
 > Here some of the types in a bit more detail:
 
-[Science writing jobs: the good, the bad and the bloody awful – rant & reason]({{ '/blog/science-writing-jobs-the-good-the-bad7e41141b5e5' | relative_url }})
+[Science writing jobs: the good, the bad and the bloody awful]({{ '/blog/science-writing-jobs-the-good-the-bad7e41141b5e5' | relative_url }})
 
 ## Go and read the bad stuff
 
@@ -62,7 +62,7 @@ You should also definitely go and sign up to **[ProCopywriters](https://www.proc
 
 Obviously none of this is a guaranteed way into this weird world and no one’s going to hand you a job because you once wrote a half-decent summary of a paper on a Thursday morning. Some of the stuff you put out on social or in places like this one will clock up eleven views, and three of them will be your mum. But if you keep showing up, and you do good work, people will eventually take notice. Honestly! I know that sounds trite but just showing up frequently and getting your work and style in front of more eyeballs is at least half the battle won.
 
-So yeah, that’s the box, and if reading things nobody else wants to read, working out which single sentence matters, stripping out every instance of best-in-class and saying it so plainly the reader thinks it was obvious is your thing, then you may well want to climb up inside the box. It’s definitely**[less glamorous](https://substack.com/@billhinchen/p-168772147)** than some social media content creator types make out, and mostly it’s being annoyed on behalf of people who just wanted to understand the thing. I’m six years into doing it on my own and still at it so apparently I like being annoyed.
+So yeah, that’s the box, and if reading things nobody else wants to read, working out which single sentence matters, stripping out every instance of best-in-class and saying it so plainly the reader thinks it was obvious is your thing, then you may well want to climb up inside the box. It’s definitely**[less glamorous]({{ '/blog/the-shiny-illusion-of-a-career-in' | relative_url }})** than some social media content creator types make out, and mostly it’s being annoyed on behalf of people who just wanted to understand the thing. I’m six years into doing it on my own and still at it so apparently I like being annoyed.
 
 ---
 

@@ -35,7 +35,7 @@ Do one.
 
 Because this inevitably ends up turning something you once enjoyed into a bloody chore. And we all have enough of those. I keep hearing friends and people I follow on social complaining about other people getting more followers than them, or their newsletter not bring in enough cash or their once-beloved hobby having all the joy sucked out of it.
 
-Just stop it. Just do shit you like because you like it. I’m really starting to hate Substack because of the bajillion options to extract cash from people and the constant prompts to add sub buttons everywhere.
+Just stop it. Just do shit you like because you like it. I’m really starting to hate blogging platforms because of the bajillion options to extract cash from people and the constant prompts to add sub buttons everywhere.
 
 Unless you’re doing it because you actually need the money, find a way to just do the things you get pleasure from for that very reason: pleasure. And stop telling folk to “turn your passion into an income!” Piss right off.
 
@@ -73,7 +73,7 @@ I used to love going to the forums, hitting the “new” filter and seeing what
 
 Those people blogging were also often doing just to share information or get something off their chests. Because they loved doing that. I guess this ties into the monetise everything thing. It wasn’t long before blogs were popping up along the lines of “How I earn X every month just from blogging” when the reality was they already had a shit ton of money behind them and enough to fund a whole marketing campaign.
 
-Sorry, this one feels like and old man complaint, but there it is. I miss old forums and blogs you used to have to actively visit rather than getting them in the form of one of 15 different email newsletters. (This will also be winging its way into your inbox in a few minutes and I hate myself a little for it.)
+Sorry, this one feels like and old man complaint, but there it is. I miss old forums and blogs you used to have to actively visit rather than getting them in the form of one of 15 different email newsletters.
 
 ## Not drinking feels great
 

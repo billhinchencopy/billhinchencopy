@@ -29,7 +29,7 @@ I said in the original version of this that science gives you freedom. I was rig
 
 What’s changed, though, is AI is eating the grunt work. It might also eat the bench work, but right now, it’s not eating the science work. Literature reviews that used to take weeks, data cleaning nightmares, experimental design optimisation, image analysis. If you’re early-career right now, you are entering a version of research where a meaningful chunk of the tedious scaffolding is being handled by tools that didn’t exist five years ago. What’s left is the bit that was always the good bit: the thinking, the questioning, the arguing about what the result actually means.
 
-*(Yeah, I know, “[You said AI will take your lab job!](https://billhinchen.substack.com/p/the-2046-scientist)” That’s a different piece. This is the optimistic one – stay with me.)*
+*(Yeah, I know, “You said AI will take your lab job!” That’s a different piece. This is the optimistic one – stay with me.)*
 
 ## **Science is having a weird, brilliant, slightly terrifying moment**
 

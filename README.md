@@ -1,6 +1,6 @@
 # billhinchencopy.com
 
-The whole site: home page (with prices), portfolio, and the rant & reason blog. GitHub Pages builds it automatically every time something changes. There's nothing to install.
+The whole site: home page (with prices), portfolio, and the blog. GitHub Pages builds it automatically every time something changes. There's nothing to install.
 
 ## Write a new blog post
 
