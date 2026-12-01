@@ -6,11 +6,12 @@
 <meta name="theme-color" content="#191919">
 {% seo %}
 {% feed_meta %}
+<link rel="icon" type="image/png" href="{{ '/images/favicon.png' | relative_url }}">
 <style>{% include style.css %}</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="{{ '/' | relative_url }}">bill hinchen <span>copy</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/billmoji.png' | relative_url }}" alt="" width="28" height="28">bill hinchen <span>copy</span></a>
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>home</a>
     <a href="{{ '/portfolio/' | relative_url }}"{% if page.url == "/portfolio/" %} aria-current="page"{% endif %}>portfolio</a>
