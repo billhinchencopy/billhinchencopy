@@ -42,5 +42,11 @@ blockquote cite{display:block;font-style:normal;color:var(--muted);font-size:.9r
 .posts .sub{display:block;color:var(--muted)}
 article .sub{font-size:1.15rem;color:var(--muted);margin-top:0}
 article img{max-width:100%;height:auto}
+.figs,.gallery{margin:1.25rem 0}
+.figs img,.gallery img{display:block;width:100%;height:auto;border-radius:3px;background:#222}
+.figs img+img{margin-top:.75rem}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+blockquote .head{float:left;width:48px;height:48px;border-radius:50%;margin:.2rem .8rem .3rem 0}
+blockquote::after{content:"";display:block;clear:both}
 footer.site{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;font-size:.875rem;color:var(--muted)}
 footer.site p{margin:.35rem 0}
