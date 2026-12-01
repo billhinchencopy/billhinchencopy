@@ -25,7 +25,7 @@ Anyway, Ltd is a thing so now I’ve gone and got myself an accountant, I’m le
 
 I’ve always half joked about “I just do the words” as a way to separate out what I do from the mountain of business bullshit out there. But of course it’s more than that as there’s a shed load of thinking – sorry, I mean “strategy” – involved. Before something’s written I have to think about the audience(s), the content that exists, the content that’ll come next, the goal of this bit of work (what do we want the audience to think/do right now?), what competitors are doing, whether the work fits the company tone of voice. I think some people split this off into their whole job, which is kind of outrageous, but there you go.
 
-The point is, I need to get better at making it clear that I’m [more than just a copy monkey]({{ '/blog/you-might-not-need-another-writer' | relative_url }}). I want people to come to me before they need something written because I guarantee they haven’t thought about what they really need. But I’ll stick my nuts in a Brevel before I call myself a “strategist”.
+The point is, I need to get better at making it clear that I’m more than just a copy monkey. I want people to come to me before they need something written because I guarantee they haven’t thought about what they really need. But I’ll stick my nuts in a Brevel before I call myself a “strategist”.
 
 ## 3. Gotta get more science out there
 
