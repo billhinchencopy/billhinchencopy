@@ -37,7 +37,7 @@ More on that here:
 
 ---
 
-### **PLUG**
+## **PLUG**
 
 I’m doing some arty work with a mate of mine, Jason. He makes cool atmospheric music and I’m trying to write some cool atmospheric words to go with it (although I’m mainly drifting into the realm of sad-boy emo poetry… what can I say, it’s who I am). It won’t be ready until the new year, but in the interim, go give him a listen!
 

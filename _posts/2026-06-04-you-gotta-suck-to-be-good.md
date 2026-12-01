@@ -11,7 +11,7 @@ Weightlifting is fucking hard. Like, really hard. For those of you unfamiliar wi
 
 These lifts are pretty easy to pick up (sort of) but you can literally spend your life mastering them. And you can bet your arse that even after decades of practice you’re still going to have days in the gym where you feel like an absolute pile of uncoordinated crap when lifting. But I’ve spent some years learning them and while I’m still pretty shit, the lifts have taught me some interesting things about life. So now you gotta hear about ‘em.
 
-###### [here’s me getting over sucking with a 145 clean just for context! This took 5 failed attempts]
+*[here’s me getting over sucking with a 145 clean just for context! This took 5 failed attempts]*
 
 ## Your joy will make you sad
 

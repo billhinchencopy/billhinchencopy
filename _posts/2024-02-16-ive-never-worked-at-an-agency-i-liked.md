@@ -19,7 +19,7 @@ Whatever got you to this point, you’re likely looking at agencies or someone�
 
 Either way, you’ll now be working behind the scenes almost exclusively. You’ll write publications and talks that are authored by ‘leading’ scientists, you’ll put webpages and blogs together for companies who need them and you’ll write social posts and emails en masse. All the while under the guidance and leadership of The Agency.
 
-### 1. Get (re)creative
+## 1. Get (re)creative
 
 Your first brief comes in: you have to highlight the benefits of product X based on a super succinct and conspicuously data-light data sheet. Oh, and turn it into four articles. This week. And each article needs to describe the essential ways the product has been pivotal in research. In fact, pivotal falls short: it’s causing a paradigm shift in the industry’s approach to just about everything. People are now leveraging stuff they never even knew could be leveraged without a lever and optimising their workflow synergy outputs! Wowsers.
 
@@ -31,7 +31,7 @@ Being able to reinvent and recreate a story over and over and over again can be 
 
 Whatever it is, go find your not-so-novel approach and run with it. Tasks like these will form a core part of your daily activities, so now’s the time to get good at it recreating stuff.
 
-### 2. Don’t overthink it
+## 2. Don’t overthink it
 
 Science has done a great job of training your brain. It’s made you good at being critical and objective. Yet this may well be your downfall when writing for agency clients. You see, at some point you’ll come across evidence that doesn’t support the agenda. It might suggest that technique X is actually a little bit pants. Being an intelligent, critical thinker, you’re going to want to discuss that. Congratulations, your brain still works.
 
@@ -43,7 +43,7 @@ But it turns out that your agency’s client bloody well loves technique X. In f
 
 You may also hear that clients come to you (well, to your agency) for your intellect, your expertise, and your knowledge. Sadly that’s only partly true. They come to you for your ability to craft good words, to sound convincing and credible, and by extension, to make them sound convincing and credible. If that aligns with reality, awesome. If not, well… Sometimes it’s going to be beneficial to put aside your critical brain and do as asked. You can only push back on a brief so hard.
 
-### 3. You’re at the bottom of the shit chute
+## 3. You’re at the bottom of the shit chute
 
 You may well be the driving force behind a client’s sales and marketing efforts; the brains behind some of the company’s best content; the source of a ‘key opinion leader’s’ best presentations at conferences, symposia and meetings; you’re the thought in leader and the stealth writer behind some of their fantastic papers.
 
@@ -55,7 +55,7 @@ This means that unreasonable deadlines will wing their way into your inbox, mark
 
 You’re just going to have to suck it up, put on your psychic hat, deduce what the client did want, and determine which animals you need to sacrifice at the Mystic Volcano of Copy this week to appease the fickle Agency Client Gods.
 
-### 4. Put ethics aside
+## 4. Put ethics aside
 
 Ghostwriting in science probably isn’t very cool, IN MY OPINION (obvs). If you’re writing an article for someone else and that finished document lists someone else as the author, with no mention of you, well, that doesn’t feel great – especially not at the start. It feels like you’re misleading the reader. The person on the byline may indeed have the knowledge to have written the piece, but we’ll never know: they didn’t write it, and they quite often didn’t make a significant contribution to the writing process. That this is standard industry practice is something else you’ll need to get used to – everyone is in on the lie so it doesn’t really affexct anyone. Just you.
 
@@ -75,7 +75,7 @@ If this isn’t a problem for you, because you’re just helping out someone els
 
 If you’d like to read more about the problems associated with ghostwriting in a scientific capacity, [PLoS have an interesting collection on their site](http://collections.plos.org/ghostwriting).
 
-### 5. Get out
+## 5. Get out
 
 If you can’t resolve the dilemmas agency life throws at you, just get out. Find something else – there are plenty of other options. Ultimately, this is a job and throw-away comments like, “That’s just agency life” probably aren’t sufficient justification for being treated like a disposable word monkey.
 

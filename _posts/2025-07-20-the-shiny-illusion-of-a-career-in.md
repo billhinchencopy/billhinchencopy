@@ -96,20 +96,20 @@ So why do it at all? You do it because you love it – because you think someone
 
 ## References
 
-##### 1. UKRI, STFC-261124-PublicEngagementStrategy2024-2028.pdf. (2024).
+1. UKRI, STFC-261124-PublicEngagementStrategy2024-2028.pdf. (2024).
 
-##### 2. J. Turney, Engaging science: thoughts, deeds, analysis and action / edited by Jon Turney. | Wellcome Collection, *Wellcome Trust* (2016). <https://wellcomecollection.org/works/bnjnpffc/items>.
+2. J. Turney, Engaging science: thoughts, deeds, analysis and action / edited by Jon Turney. | Wellcome Collection, *Wellcome Trust* (2016). <https://wellcomecollection.org/works/bnjnpffc/items>.
 
-##### 3. N. Longnecker, Twenty years of teaching science communication — a personal reflection. *J. Sci. Commun.* **21**, C06 (2022).
+3. N. Longnecker, Twenty years of teaching science communication — a personal reflection. *J. Sci. Commun.* **21**, C06 (2022).
 
-##### 4. H. Pearson, Careers in Science Journalism and Writing. *Cold Spring Harb. Perspect. Biol.* **9**, a032961 (2017).
+4. H. Pearson, Careers in Science Journalism and Writing. *Cold Spring Harb. Perspect. Biol.* **9**, a032961 (2017).
 
-##### 5. BEIS, Public Attitudes to Science. **8**, 11–11 (2019).
+5. BEIS, Public Attitudes to Science. **8**, 11–11 (2019).
 
-##### 6. N. Lorenzoni, L. R. Hallsson, M. Flatscher-Thöni, L. Förster, C. Schusterschitz, Science communication during the COVID-19 pandemic: experiences, challenges and expectations from the perspective of scientists in Austria. *Front. Commun.* **10**, 1519438 (2025).
+6. N. Lorenzoni, L. R. Hallsson, M. Flatscher-Thöni, L. Förster, C. Schusterschitz, Science communication during the COVID-19 pandemic: experiences, challenges and expectations from the perspective of scientists in Austria. *Front. Commun.* **10**, 1519438 (2025).
 
-##### 7. S. C. Volk, M. S. Schäfer, Evaluations in science communication. Current state and future directions. *J. Sci. Commun.* **23**(2024).
+7. S. C. Volk, M. S. Schäfer, Evaluations in science communication. Current state and future directions. *J. Sci. Commun.* **23**(2024).
 
-##### 8. K. Biermann, L. Banse, M. Taddicken, “It’s mostly a one-way street, to be honest”: the subjective relevance of public engagement in the science communication of professional university communicators. *J. Sci. Commun.* **24** (2025).
+8. K. Biermann, L. Banse, M. Taddicken, “It’s mostly a one-way street, to be honest”: the subjective relevance of public engagement in the science communication of professional university communicators. *J. Sci. Commun.* **24** (2025).
 
 ---

@@ -61,7 +61,7 @@ Okay, so, having correctly identified chronic inflammation as a real biological 
 
 The thing about this grifters is the sprinkle in enough scientific terms to make it sound like they know what they’re on about, which convinced you to part with your cash. But set’s take a look at some of the specifics around each of these, because the details are more damning than me just shitting on them all.
 
-#### Curcumin
+### Curcumin
 
 The active compound in turmeric does have anti-inflammatory properties – in cell culture and animal models, where it inhibits NF-kb and COX-2, two parts the inflammatory pathway. The is a real effect but the problem is bioavailability (how much your body can actually absorb): curcumin is poorly absorbed from the gut, rapidly metabolised at pH levels found inside you and quickly cleared from the body (*18*). There’s just no way you’re going to hit the levels of it required to reproduce those *in vitro* (cell culture) effects from the lab through diet or any normal type of supplementation.
 
@@ -69,15 +69,15 @@ Clinical trial data are a bit messy as well: a 2019 systematic review of 19 rand
 
 The honest summary is that some curcumin formulations, at high enough doses, may improve inflammatory markers modestly. But putting half a teaspoon of turmeric in your latte is never going to get you anywhere close to the doses needed.
 
-#### Fish oil
+### Fish oil
 
 Better evidence here. High-dose omega-3 supplementation does appear to reduce CRP and triglycerides a wee bit (*21*). But translating that to having hard clinical outcomes (heart attacks, deaths) has been inconsistent across large trials. The REDUCE-IT trial (*22*) showed cardiovascular benefits in a specific high-risk population, but they used pharmaceutical-grade icosapentaenoic acid at 4 grams per day – not the standard capsule sitting on the shelf at Boots. The STRENGTH trial (*21*), using a different omega-3 formulation at similar doses and found no benefit. The gap between ‘the supplement on the shelf’ and ‘the intervention in the trial’ is very big indeed, and those selling these supplements would rather you didn’t look too closely at.
 
-#### Saunas
+### Saunas
 
 Who doesn’t love sitting in a sweaty wooden box with a bunch of strangers? I mean, I do, but… anyway. Observational data from groups of folk from Finland does link regular sauna use with reduced cardiovascular risk (*23*, *24*). But these are associations in a specific population with specific lifestyles (each with they own bunch of confounding variables) and the proposed mechanism – heat shock proteins, short-term modulation of inflammatory markers – isn’t established as a reliable therapeutic pathway, but that doesn’t mean it’s not right, just that it’s not confirmed. Saunas are largely pleasant, probably not harmful, but “reduces your systemic inflammation” is a stronger claim than the evidence supports. But if you’re enjoying them and you’re relaxing, you’re probably reducing psychological stress and that’s going to be a nice thing.
 
-#### Cold plunges
+### Cold plunges
 
 The post-exercise evidence is actually pretty solid: multiple meta-analyses – including a 2025 network meta-analysis of 55 RCTs (*25*) – find that cold water immersion at 11–15oC for 10–15 minutes reduces delayed-onset muscle soreness (DOMS) and creatine kinase levels after high-intensity exercise. If you’ve just done something punishing to your muscles, getting in cold water is a plausible recovery strategy (*26*).
 
@@ -97,60 +97,60 @@ The wellness industry has taken a real biological concept, covered it in rolled 
 
 ## **References**
 
-###### 1. R. Yirmiya, The inflammatory underpinning of depression: An historical perspective. *Brain, Behav., Immun.* **122**, 433–443 (2024).
+1. R. Yirmiya, The inflammatory underpinning of depression: An historical perspective. *Brain, Behav., Immun.* **122**, 433–443 (2024).
 
-###### 2. I. Pastis, M. G. Santos, A. Paruchuri, Exploring the role of inflammation in major depressive disorder: beyond the monoamine hypothesis. *Front. Behav. Neurosci.* **17**, 1282242 (2024).
+2. I. Pastis, M. G. Santos, A. Paruchuri, Exploring the role of inflammation in major depressive disorder: beyond the monoamine hypothesis. *Front. Behav. Neurosci.* **17**, 1282242 (2024).
 
-###### 3. M. S. Ellulu, I. Patimah, H. Khaza’ai, A. Rahmat, Y. Abed, Obesity and inflammation: the linking mechanism and the complications. *Arch. Méd. Sci. : AMS* **13**, 851–863 (2017).
+3. M. S. Ellulu, I. Patimah, H. Khaza’ai, A. Rahmat, Y. Abed, Obesity and inflammation: the linking mechanism and the complications. *Arch. Méd. Sci. : AMS* **13**, 851–863 (2017).
 
-###### 4. J. Li, Y. Li, X. Zhou, S. Yang, D. Liu, H. Wen, X. Chen, C. Duan, M. Yu, M. Zhang, B. Tang, Y. Wang, L. Wang, Y. Wu, Adipocytes orchestrate obesity-related chronic inflammation through β2-microglobulin. *Signal Transduct. Target. Ther.* **10**, 394 (2025).
+4. J. Li, Y. Li, X. Zhou, S. Yang, D. Liu, H. Wen, X. Chen, C. Duan, M. Yu, M. Zhang, B. Tang, Y. Wang, L. Wang, Y. Wu, Adipocytes orchestrate obesity-related chronic inflammation through β2-microglobulin. *Signal Transduct. Target. Ther.* **10**, 394 (2025).
 
-###### 5. I. Elisia, V. Lam, B. Cho, M. Hay, M. Y. Li, M. Yeung, L. Bu, W. Jia, N. Norton, S. Lam, G. Krystal, The effect of smoking on chronic inflammation, immune function and blood cell composition. *Sci. Rep.* **10**, 19480 (2020).
+5. I. Elisia, V. Lam, B. Cho, M. Hay, M. Y. Li, M. Yeung, L. Bu, W. Jia, N. Norton, S. Lam, G. Krystal, The effect of smoking on chronic inflammation, immune function and blood cell composition. *Sci. Rep.* **10**, 19480 (2020).
 
-###### 6. Y.-Z. Liu, Y.-X. Wang, C.-L. Jiang, Inflammation: The Common Pathway of Stress-Related Diseases. *Front. Hum. Neurosci.* **11**, 316 (2017).
+6. Y.-Z. Liu, Y.-X. Wang, C.-L. Jiang, Inflammation: The Common Pathway of Stress-Related Diseases. *Front. Hum. Neurosci.* **11**, 316 (2017).
 
-###### 7. J. M. Dzierzewski, E. K. Donovan, D. B. Kay, T. S. Sannes, K. E. Bradbrook, Sleep Inconsistency and Markers of Inflammation. *Front. Neurol.* **11**, 1042 (2020).
+7. J. M. Dzierzewski, E. K. Donovan, D. B. Kay, T. S. Sannes, K. E. Bradbrook, Sleep Inconsistency and Markers of Inflammation. *Front. Neurol.* **11**, 1042 (2020).
 
-###### 8. M. T. Asensi, A. Napoletano, F. Sofi, M. Dinu, Low-Grade Inflammation and Ultra-Processed Foods Consumption: A Review. *Nutrients* **15**, 1546 (2023).
+8. M. T. Asensi, A. Napoletano, F. Sofi, M. Dinu, Low-Grade Inflammation and Ultra-Processed Foods Consumption: A Review. *Nutrients* **15**, 1546 (2023).
 
-###### 9. T. Tian, T. Hong, T. Tian, Y. He, X. Wang, L. Qian, S. Deng, H. Jin, M. Jiang, J. Fan, Y. Li, Association between ultra-processed foods consumption and systemic immune-inflammation biomarkers in US Adults: Cross-Sectional results from NHANES 2003–2023. *Hum. Nutr. Metab.* **42**, 200339 (2025).
+9. T. Tian, T. Hong, T. Tian, Y. He, X. Wang, L. Qian, S. Deng, H. Jin, M. Jiang, J. Fan, Y. Li, Association between ultra-processed foods consumption and systemic immune-inflammation biomarkers in US Adults: Cross-Sectional results from NHANES 2003–2023. *Hum. Nutr. Metab.* **42**, 200339 (2025).
 
-###### 10. R. C. Burini, E. Anderson, J. L. Durstine, J. A. Carson, Inflammation, physical activity, and chronic disease: An evolutionary perspective. *Sports Med. Heal. Sci.* **2**, 1–6 (2020).
+10. R. C. Burini, E. Anderson, J. L. Durstine, J. A. Carson, Inflammation, physical activity, and chronic disease: An evolutionary perspective. *Sports Med. Heal. Sci.* **2**, 1–6 (2020).
 
-###### 11. R. Tattar, B. D. C. da Costa, V. C. M. Neves, The interrelationship between periodontal disease and systemic health. *Br. Dent. J.* **239**, 103–108 (2025).
+11. R. Tattar, B. D. C. da Costa, V. C. M. Neves, The interrelationship between periodontal disease and systemic health. *Br. Dent. J.* **239**, 103–108 (2025).
 
-###### 12. P. M. Ridker, B. M. Everett, T. Thuren, J. G. MacFadyen, W. H. Chang, C. Ballantyne, F. Fonseca, J. Nicolau, W. Koenig, S. D. Anker, J. J. P. Kastelein, J. H. Cornel, P. Pais, D. Pella, J. Genest, R. Cifkova, A. Lorenzatti, T. Forster, Z. Kobalava, L. Vida-Simiti, M. Flather, H. Shimokawa, H. Ogawa, M. Dellborg, P. R. F. Rossi, R. P. T. Troquay, P. Libby, R. J. Glynn, C. T. Group, Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease. *N. Engl. J. Med.* **377**, 1119–1131 (2017).
+12. P. M. Ridker, B. M. Everett, T. Thuren, J. G. MacFadyen, W. H. Chang, C. Ballantyne, F. Fonseca, J. Nicolau, W. Koenig, S. D. Anker, J. J. P. Kastelein, J. H. Cornel, P. Pais, D. Pella, J. Genest, R. Cifkova, A. Lorenzatti, T. Forster, Z. Kobalava, L. Vida-Simiti, M. Flather, H. Shimokawa, H. Ogawa, M. Dellborg, P. R. F. Rossi, R. P. T. Troquay, P. Libby, R. J. Glynn, C. T. Group, Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease. *N. Engl. J. Med.* **377**, 1119–1131 (2017).
 
-###### 13. B. M. Everett, J. G. MacFadyen, T. Thuren, P. Libby, R. J. Glynn, P. M. Ridker, Inhibition of Interleukin-1β and Reduction in Atherothrombotic Cardiovascular Events in the CANTOS Trial. *J. Am. Coll. Cardiol.* **76**, 1660–1670 (2020).
+13. B. M. Everett, J. G. MacFadyen, T. Thuren, P. Libby, R. J. Glynn, P. M. Ridker, Inhibition of Interleukin-1β and Reduction in Atherothrombotic Cardiovascular Events in the CANTOS Trial. *J. Am. Coll. Cardiol.* **76**, 1660–1670 (2020).
 
-###### 14. J. Rausch, K. E. Horne, L. Marquez, The Effects of Adipose Tissue Dysregulation on Type 2 Diabetes Mellitus. *Biomedicines* **13**, 1770 (2025).
+14. J. Rausch, K. E. Horne, L. Marquez, The Effects of Adipose Tissue Dysregulation on Type 2 Diabetes Mellitus. *Biomedicines* **13**, 1770 (2025).
 
-###### 15. D. Wu, G. Chen, Y. Lan, S. Chen, X. Ding, C. Wei, L. Balmer, W. Wang, S. Wu, W. Xu, Measurement of cumulative high-sensitivity C-reactive protein and monocyte to high-density lipoprotein ratio in the risk prediction of type 2 diabetes: a prospective cohort study. *J. Transl. Med.* **22**, 110 (2024).
+15. D. Wu, G. Chen, Y. Lan, S. Chen, X. Ding, C. Wei, L. Balmer, W. Wang, S. Wu, W. Xu, Measurement of cumulative high-sensitivity C-reactive protein and monocyte to high-density lipoprotein ratio in the risk prediction of type 2 diabetes: a prospective cohort study. *J. Transl. Med.* **22**, 110 (2024).
 
-###### 16. S. Kanmani, M. Kwon, M.-K. Shin, M. K. Kim, Association of C-Reactive Protein with Risk of Developing Type 2 Diabetes Mellitus, and Role of Obesity and Hypertension: A Large Population-Based Korean Cohort Study. *Sci. Rep.* **9**, 4573 (2019).
+16. S. Kanmani, M. Kwon, M.-K. Shin, M. K. Kim, Association of C-Reactive Protein with Risk of Developing Type 2 Diabetes Mellitus, and Role of Obesity and Hypertension: A Large Population-Based Korean Cohort Study. *Sci. Rep.* **9**, 4573 (2019).
 
-###### 17. H. Mao, X. Zhao, S. Sun, NF-κB in inflammation and cancer. *Cell. Mol. Immunol.* **22**, 811–839 (2025).
+17. H. Mao, X. Zhao, S. Sun, NF-κB in inflammation and cancer. *Cell. Mol. Immunol.* **22**, 811–839 (2025).
 
-###### 18. R. Tabanelli, S. Brogi, V. Calderone, Improving Curcumin Bioavailability: Current Strategies and Future Perspectives. *Pharmaceutics* **13**, 1715 (2021).
+18. R. Tabanelli, S. Brogi, V. Calderone, Improving Curcumin Bioavailability: Current Strategies and Future Perspectives. *Pharmaceutics* **13**, 1715 (2021).
 
-###### 19. C. M. White, V. Pasupuleti, Y. M. Roman, Y. Li, A. V. Hernandez, Oral turmeric/curcumin effects on inflammatory markers in chronic inflammatory diseases: A systematic review and meta-analysis of randomized controlled trials. *Pharmacol. Res.* **146**, 104280 (2019).
+19. C. M. White, V. Pasupuleti, Y. M. Roman, Y. Li, A. V. Hernandez, Oral turmeric/curcumin effects on inflammatory markers in chronic inflammatory diseases: A systematic review and meta-analysis of randomized controlled trials. *Pharmacol. Res.* **146**, 104280 (2019).
 
-###### 20. M. J. Dehzad, H. Ghalandari, M. Nouri, M. Askarpour, Antioxidant and anti-inflammatory effects of curcumin/turmeric supplementation in adults: A GRADE-assessed systematic review and dose–response meta-analysis of randomized controlled trials. *Cytokine* **164**, 156144 (2023).
+20. M. J. Dehzad, H. Ghalandari, M. Nouri, M. Askarpour, Antioxidant and anti-inflammatory effects of curcumin/turmeric supplementation in adults: A GRADE-assessed systematic review and dose–response meta-analysis of randomized controlled trials. *Cytokine* **164**, 156144 (2023).
 
-###### 21. S. J. Nicholls, A. M. Lincoff, M. Garcia, D. Bash, C. M. Ballantyne, P. J. Barter, M. H. Davidson, J. J. P. Kastelein, W. Koenig, D. K. McGuire, D. Mozaffarian, P. M. Ridker, K. K. Ray, B. G. Katona, A. Himmelmann, L. E. Loss, M. Rensfeldt, T. Lundström, R. Agrawal, V. Menon, K. Wolski, S. E. Nissen, Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk. *JAMA* **324**, 2268–2280 (2020).
+21. S. J. Nicholls, A. M. Lincoff, M. Garcia, D. Bash, C. M. Ballantyne, P. J. Barter, M. H. Davidson, J. J. P. Kastelein, W. Koenig, D. K. McGuire, D. Mozaffarian, P. M. Ridker, K. K. Ray, B. G. Katona, A. Himmelmann, L. E. Loss, M. Rensfeldt, T. Lundström, R. Agrawal, V. Menon, K. Wolski, S. E. Nissen, Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk. *JAMA* **324**, 2268–2280 (2020).
 
-###### 22. D. L. Bhatt, P. G. Steg, M. Miller, E. A. Brinton, T. A. Jacobson, S. B. Ketchum, R. T. Doyle, R. A. Juliano, L. Jiao, C. Granowitz, J.-C. Tardif, C. M. Ballantyne, R.-I. Investigators, Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia. *N. Engl. J. Med.* **380**, 11–22 (2018).
+22. D. L. Bhatt, P. G. Steg, M. Miller, E. A. Brinton, T. A. Jacobson, S. B. Ketchum, R. T. Doyle, R. A. Juliano, L. Jiao, C. Granowitz, J.-C. Tardif, C. M. Ballantyne, R.-I. Investigators, Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia. *N. Engl. J. Med.* **380**, 11–22 (2018).
 
-###### 23. T. Laukkanen, H. Khan, F. Zaccardi, J. A. Laukkanen, Association Between Sauna Bathing and Fatal Cardiovascular and All-Cause Mortality Events. *JAMA Intern. Med.* **175**, 542–548 (2015).
+23. T. Laukkanen, H. Khan, F. Zaccardi, J. A. Laukkanen, Association Between Sauna Bathing and Fatal Cardiovascular and All-Cause Mortality Events. *JAMA Intern. Med.* **175**, 542–548 (2015).
 
-###### 24. T. Laukkanen, S. K. Kunutsor, H. Khan, P. Willeit, F. Zaccardi, J. A. Laukkanen, Sauna bathing is associated with reduced cardiovascular mortality and improves risk prediction in men and women: a prospective cohort study. *BMC Med.* **16**, 219 (2018).
+24. T. Laukkanen, S. K. Kunutsor, H. Khan, P. Willeit, F. Zaccardi, J. A. Laukkanen, Sauna bathing is associated with reduced cardiovascular mortality and improves risk prediction in men and women: a prospective cohort study. *BMC Med.* **16**, 219 (2018).
 
-###### 25. H. Wang, L. Wang, Y. Pan, Impact of different doses of cold water immersion (duration and temperature variations) on recovery from acute exercise-induced muscle damage: a network meta-analysis. *Front. Physiol.* **16**, 1525726 (2025).
+25. H. Wang, L. Wang, Y. Pan, Impact of different doses of cold water immersion (duration and temperature variations) on recovery from acute exercise-induced muscle damage: a network meta-analysis. *Front. Physiol.* **16**, 1525726 (2025).
 
-###### 26. E. Moore, J. T. Fuller, J. D. Buckley, S. Saunders, S. L. Halson, J. R. Broatch, C. R. Bellenger, Impact of Cold-Water Immersion Compared with Passive Recovery Following a Single Bout of Strenuous Exercise on Athletic Performance in Physically Active Participants: A Systematic Review with Meta-analysis and Meta-regression. *Sports Med.* **52**, 1667–1688 (2022).
+26. E. Moore, J. T. Fuller, J. D. Buckley, S. Saunders, S. L. Halson, J. R. Broatch, C. R. Bellenger, Impact of Cold-Water Immersion Compared with Passive Recovery Following a Single Bout of Strenuous Exercise on Athletic Performance in Physically Active Participants: A Systematic Review with Meta-analysis and Meta-regression. *Sports Med.* **52**, 1667–1688 (2022).
 
-###### 27. C. Huo, Z. Song, J. Yin, Y. Zhu, X. Miao, H. Qian, J. Wang, L. Ye, L. Zhou, Effect of Acute Cold Exposure on Energy Metabolism and Activity of Brown Adipose Tissue in Humans: A Systematic Review and Meta-Analysis. *Front. Physiol.* **13**, 917084 (2022).
+27. C. Huo, Z. Song, J. Yin, Y. Zhu, X. Miao, H. Qian, J. Wang, L. Ye, L. Zhou, Effect of Acute Cold Exposure on Energy Metabolism and Activity of Brown Adipose Tissue in Humans: A Systematic Review and Meta-Analysis. *Front. Physiol.* **13**, 917084 (2022).
 
-###### 28. T. Romu, C. Vavruch, O. Dahlqvist-Leinhard, J. Tallberg, N. Dahlström, A. Persson, M. Heglind, M. E. Lidell, S. Enerbäck, M. Borga, F. H. Nystrom, A randomized trial of cold-exposure on energy expenditure and supraclavicular brown adipose tissue volume in humans. *Metabolism* **65**, 926–934 (2016).
+28. T. Romu, C. Vavruch, O. Dahlqvist-Leinhard, J. Tallberg, N. Dahlström, A. Persson, M. Heglind, M. E. Lidell, S. Enerbäck, M. Borga, F. H. Nystrom, A randomized trial of cold-exposure on energy expenditure and supraclavicular brown adipose tissue volume in humans. *Metabolism* **65**, 926–934 (2016).
 
 ---

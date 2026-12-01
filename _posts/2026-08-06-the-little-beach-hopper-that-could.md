@@ -105,63 +105,63 @@ And from there, every piece of the toolkit turned out to be good for something o
 
 ## References
 
-###### 1. M. Gerberding, W. E. Browne, N. H. Patel, Cell lineage analysis of the amphipod crustacean Parhyale hawaiensis reveals an early restriction of cell fates. *Development* **129**, 5789–5801 (2002).
+1. M. Gerberding, W. E. Browne, N. H. Patel, Cell lineage analysis of the amphipod crustacean Parhyale hawaiensis reveals an early restriction of cell fates. *Development* **129**, 5789–5801 (2002).
 
-###### 2. A. L. Price, M. S. Modrell, R. L. Hannibal, N. H. Patel, Mesoderm and ectoderm lineages in the crustacean Parhyale hawaiensis display intra-germ layer compensation. *Dev. Biol.* **341**, 256–266 (2010).
+2. A. L. Price, M. S. Modrell, R. L. Hannibal, N. H. Patel, Mesoderm and ectoderm lineages in the crustacean Parhyale hawaiensis display intra-germ layer compensation. *Dev. Biol.* **341**, 256–266 (2010).
 
-###### 3. C. G. Extavour, The fate of isolated blastomeres with respect to germ cell formation in the amphipod crustacean Parhyale hawaiensis. *Dev. Biol.* **277**, 387–402 (2005).
+3. C. G. Extavour, The fate of isolated blastomeres with respect to germ cell formation in the amphipod crustacean Parhyale hawaiensis. *Dev. Biol.* **277**, 387–402 (2005).
 
-###### 4. A. R. Nast, C. G. Extavour, Ablation of a Single Cell From Eight-cell Embryos of the Amphipod Crustacean *Parhyale hawaiensis*. *J. Vis. Exp.*, 51073 (2014).
+4. A. R. Nast, C. G. Extavour, Ablation of a Single Cell From Eight-cell Embryos of the Amphipod Crustacean *Parhyale hawaiensis*. *J. Vis. Exp.*, 51073 (2014).
 
-###### 5. T. Gupta, C. G. Extavour, Identification of a putative germ plasm in the amphipod Parhyale hawaiensis. *EvoDevo* **4**, 34 (2013).
+5. T. Gupta, C. G. Extavour, Identification of a putative germ plasm in the amphipod Parhyale hawaiensis. *EvoDevo* **4**, 34 (2013).
 
-###### 6. A. Martin, J. M. Serano, E. Jarvis, H. S. Bruce, J. Wang, S. Ray, C. A. Barker, L. C. O’Connell, N. H. Patel, CRISPR/Cas9 Mutagenesis Reveals Versatile Roles of Hox Genes in Crustacean Limb Specification and Evolution. *Curr. Biol.* **26**, 14–26 (2016).
+6. A. Martin, J. M. Serano, E. Jarvis, H. S. Bruce, J. Wang, S. Ray, C. A. Barker, L. C. O’Connell, N. H. Patel, CRISPR/Cas9 Mutagenesis Reveals Versatile Roles of Hox Genes in Crustacean Limb Specification and Evolution. *Curr. Biol.* **26**, 14–26 (2016).
 
-###### 7. D. Kao, A. G. Lai, E. Stamataki, S. Rosic, N. Konstantinides, E. Jarvis, A. D. Donfrancesco, N. Pouchkina-Stancheva, M. Sémon, M. Grillo, H. Bruce, S. Kumar, I. Siwanowicz, A. Le, A. Lemire, M. B. Eisen, C. Extavour, W. E. Browne, C. Wolff, M. Averof, N. H. Patel, P. Sarkies, A. Pavlopoulos, A. Aboobaker, The genome of the crustacean Parhyale hawaiensis, a model for animal development, regeneration, immunity and lignocellulose digestion. *eLife* **5**, e20062 (2016).
+7. D. Kao, A. G. Lai, E. Stamataki, S. Rosic, N. Konstantinides, E. Jarvis, A. D. Donfrancesco, N. Pouchkina-Stancheva, M. Sémon, M. Grillo, H. Bruce, S. Kumar, I. Siwanowicz, A. Le, A. Lemire, M. B. Eisen, C. Extavour, W. E. Browne, C. Wolff, M. Averof, N. H. Patel, P. Sarkies, A. Pavlopoulos, A. Aboobaker, The genome of the crustacean Parhyale hawaiensis, a model for animal development, regeneration, immunity and lignocellulose digestion. *eLife* **5**, e20062 (2016).
 
-###### 8. J. M. Serano, A. Martin, D. M. Liubicich, E. Jarvis, H. S. Bruce, K. La, W. E. Browne, J. Grimwood, N. H. Patel, Comprehensive analysis of Hox gene expression in the amphipod crustacean Parhyale hawaiensis. *Dev. Biol.* **409**, 297–309 (2016).
+8. J. M. Serano, A. Martin, D. M. Liubicich, E. Jarvis, H. S. Bruce, K. La, W. E. Browne, J. Grimwood, N. H. Patel, Comprehensive analysis of Hox gene expression in the amphipod crustacean Parhyale hawaiensis. *Dev. Biol.* **409**, 297–309 (2016).
 
-###### 9. H. S. Bruce, N. H. Patel, Knockout of crustacean leg patterning genes suggests that insect wings and body walls evolved from ancient leg segments. *Nat. Ecol. Evol.* **4**, 1703–1712 (2020).
+9. H. S. Bruce, N. H. Patel, Knockout of crustacean leg patterning genes suggests that insect wings and body walls evolved from ancient leg segments. *Nat. Ecol. Evol.* **4**, 1703–1712 (2020).
 
-###### 10. C. M. Clark-Hachtel, Y. Tomoyasu, Two sets of candidate crustacean wing homologues and their implication for the origin of insect wings. *Nat. Ecol. Evol.* **4**, 1694–1702 (2020).
+10. C. M. Clark-Hachtel, Y. Tomoyasu, Two sets of candidate crustacean wing homologues and their implication for the origin of insect wings. *Nat. Ecol. Evol.* **4**, 1694–1702 (2020).
 
-###### 11. H. S. Bruce, N. H. Patel, The Daphnia carapace and other novel structures evolved via the cryptic persistence of serial homologs. *Curr. Biol.* **32**, 3792-3799.e3 (2022).
+11. H. S. Bruce, N. H. Patel, The Daphnia carapace and other novel structures evolved via the cryptic persistence of serial homologs. *Curr. Biol.* **32**, 3792-3799.e3 (2022).
 
-###### 12. N. Konstantinides, M. Averof, A Common Cellular Basis for Muscle Regeneration in Arthropods and Vertebrates. *Science* **343**, 788–791 (2014).
+12. N. Konstantinides, M. Averof, A Common Cellular Basis for Muscle Regeneration in Arthropods and Vertebrates. *Science* **343**, 788–791 (2014).
 
-###### 13. F. Alwes, C. Enjolras, M. Averof, Live imaging reveals the progenitors and cell dynamics of limb regeneration. *eLife* **5**, e19766 (2016).
+13. F. Alwes, C. Enjolras, M. Averof, Live imaging reveals the progenitors and cell dynamics of limb regeneration. *eLife* **5**, e19766 (2016).
 
-###### 14. C. Sinigaglia, A. Almazán, M. Lebel, M. Sémon, B. Gillet, S. Hughes, E. Edsinger, M. Averof, M. Paris, Distinct gene expression dynamics in developing and regenerating crustacean limbs. *Proc. Natl. Acad. Sci.* **119**, e2119297119 (2022).
+14. C. Sinigaglia, A. Almazán, M. Lebel, M. Sémon, B. Gillet, S. Hughes, E. Edsinger, M. Averof, M. Paris, Distinct gene expression dynamics in developing and regenerating crustacean limbs. *Proc. Natl. Acad. Sci.* **119**, e2119297119 (2022).
 
-###### 15. A. Almazán, Ç. Çevrim, J. M. Musser, M. Averof, M. Paris, Crustacean leg regeneration restores complex microanatomy and cell diversity. *Sci. Adv.* **8**, eabn9823 (2022).
+15. A. Almazán, Ç. Çevrim, J. M. Musser, M. Averof, M. Paris, Crustacean leg regeneration restores complex microanatomy and cell diversity. *Sci. Adv.* **8**, eabn9823 (2022).
 
-###### 16. B. L. Steinert, L. Blondel, C. Kuyyamudi, E. Stamataki, A. Pavlopoulos, C. G. Extavour, Lineage domains and cytoskeletal cables organize a cellular square grid in a crustacean. *bioRxiv*, 2025.08.31.673345 (2026).
+16. B. L. Steinert, L. Blondel, C. Kuyyamudi, E. Stamataki, A. Pavlopoulos, C. G. Extavour, Lineage domains and cytoskeletal cables organize a cellular square grid in a crustacean. *bioRxiv*, 2025.08.31.673345 (2026).
 
-###### 17. C. Wolff, J.-Y. Tinevez, T. Pietzsch, E. Stamataki, B. Harich, L. Guignard, S. Preibisch, S. Shorte, P. J. Keller, P. Tomancak, A. Pavlopoulos, Multi-view light-sheet imaging and tracking with the MaMuT software reveals the cell lineage of a direct developing arthropod limb. *eLife* **7**, e34410 (2018).
+17. C. Wolff, J.-Y. Tinevez, T. Pietzsch, E. Stamataki, B. Harich, L. Guignard, S. Preibisch, S. Shorte, P. J. Keller, P. Tomancak, A. Pavlopoulos, Multi-view light-sheet imaging and tracking with the MaMuT software reveals the cell lineage of a direct developing arthropod limb. *eLife* **7**, e34410 (2018).
 
-###### 18. D. J. Cislo, F. Yang, H. Qin, A. Pavlopoulos, M. J. Bowick, S. J. Streichan, Active cell divisions generate fourfold orientationally ordered phase in living tissue. *Nat. Phys.* **19**, 1201–1210 (2023).
+18. D. J. Cislo, F. Yang, H. Qin, A. Pavlopoulos, M. J. Bowick, S. J. Streichan, Active cell divisions generate fourfold orientationally ordered phase in living tissue. *Nat. Phys.* **19**, 1201–1210 (2023).
 
-###### 19. C. Wittfoth, S. Harzsch, C. Wolff, A. Sombke, The “amphi”-brains of amphipods: new insights from the neuroanatomy of Parhyale hawaiensis (Dana, 1853). *Front. Zool.* **16**, 30 (2019).
+19. C. Wittfoth, S. Harzsch, C. Wolff, A. Sombke, The “amphi”-brains of amphipods: new insights from the neuroanatomy of Parhyale hawaiensis (Dana, 1853). *Front. Zool.* **16**, 30 (2019).
 
-###### 20. S. Raspe, K. Kümmerlen, S. Harzsch, Immunolocalization of SIFamide-like neuropeptides in the adult and developing central nervous system of the amphipod Parhyale hawaiensis (Malacostraca, Peracarida, Amphipoda). *Arthropod Struct. Dev.* **77**, 101309 (2023).
+20. S. Raspe, K. Kümmerlen, S. Harzsch, Immunolocalization of SIFamide-like neuropeptides in the adult and developing central nervous system of the amphipod Parhyale hawaiensis (Malacostraca, Peracarida, Amphipoda). *Arthropod Struct. Dev.* **77**, 101309 (2023).
 
-###### 21. A. P. Ramos, O. Gustafsson, N. Labert, I. Salecker, D.-E. Nilsson, M. Averof, Analysis of the genetically tractable crustacean Parhyale hawaiensis reveals the organisation of a sensory system for low-resolution vision. *BMC Biol.* **17**, 67 (2019).
+21. A. P. Ramos, O. Gustafsson, N. Labert, I. Salecker, D.-E. Nilsson, M. Averof, Analysis of the genetically tractable crustacean Parhyale hawaiensis reveals the organisation of a sensory system for low-resolution vision. *BMC Biol.* **17**, 67 (2019).
 
-###### 22. E. R. Kwiatkowski, Y. Schnytzer, J. J. C. Rosenthal, P. Emery, Behavioral circatidal rhythms require Bmal1 in Parhyale hawaiensis. *Curr. Biol.* **33**, 1867-1882.e5 (2023).
+22. E. R. Kwiatkowski, Y. Schnytzer, J. J. C. Rosenthal, P. Emery, Behavioral circatidal rhythms require Bmal1 in Parhyale hawaiensis. *Curr. Biol.* **33**, 1867-1882.e5 (2023).
 
-###### 23. A. Oliphant, C. Y. Sia, C. P. Kyriacou, D. C. Wilcockson, M. H. Hastings, Expression of clock genes tracks daily and tidal time in brains of intertidal crustaceans Eurydice pulchra and Parhyale hawaiensis. *Curr. Biol.* **35**, 2802-2815.e5 (2025).
+23. A. Oliphant, C. Y. Sia, C. P. Kyriacou, D. C. Wilcockson, M. H. Hastings, Expression of clock genes tracks daily and tidal time in brains of intertidal crustaceans Eurydice pulchra and Parhyale hawaiensis. *Curr. Biol.* **35**, 2802-2815.e5 (2025).
 
-###### 24. V. Louis, Z. Bellido, A. Helfenbein, J. J. C. Rosenthal, P. Emery, Core circadian clock genes control molecular and behavioral circatidal rhythms in Parhyale hawaiensis. *bioRxiv*, 2026.02.27.708297 (2026).
+24. V. Louis, Z. Bellido, A. Helfenbein, J. J. C. Rosenthal, P. Emery, Core circadian clock genes control molecular and behavioral circatidal rhythms in Parhyale hawaiensis. *bioRxiv*, 2026.02.27.708297 (2026).
 
-###### 25. M. C. Artal, A. dos Santos, T. B. Henry, G. de A. Umbuzeiro, Development of an acute toxicity test with the tropical marine amphipod Parhyale hawaiensis. *Ecotoxicology* **27**, 103–108 (2018).
+25. M. C. Artal, A. dos Santos, T. B. Henry, G. de A. Umbuzeiro, Development of an acute toxicity test with the tropical marine amphipod Parhyale hawaiensis. *Ecotoxicology* **27**, 103–108 (2018).
 
-###### 26. A. dos Santos, G. de A. Umbuzeiro, Proposal of a chronic toxicity test using the tropical epibenthic amphipod Parhyale hawaiensis. *Mar. Pollut. Bull.* **194**, 115375 (2023).
+26. A. dos Santos, G. de A. Umbuzeiro, Proposal of a chronic toxicity test using the tropical epibenthic amphipod Parhyale hawaiensis. *Mar. Pollut. Bull.* **194**, 115375 (2023).
 
-###### 27. A. dos Santos, M. T. Botelho, M. Vannuci-Silva, M. C. Artal, F. I. Vacchi, G. R. Magalhães, V. Gomes, T. B. Henry, G. de A. Umbuzeiro, The amphipod Parhyale hawaiensis as a promising model in ecotoxicology. *Chemosphere* **307**, 135959 (2022).
+27. A. dos Santos, M. T. Botelho, M. Vannuci-Silva, M. C. Artal, F. I. Vacchi, G. R. Magalhães, V. Gomes, T. B. Henry, G. de A. Umbuzeiro, The amphipod Parhyale hawaiensis as a promising model in ecotoxicology. *Chemosphere* **307**, 135959 (2022).
 
-###### 28. A. dos Santos, M. T. Botelho, W. R. Joviano, V. Gomes, J. R. M. C. da Silva, G. de A. Umbuzeiro, Characterization of hemocytes from the marine amphipod Parhyale hawaiensis (Dana 1853): Setting the basis for immunotoxicological studies. *Invertebr. Biol.* **142** (2023).
+28. A. dos Santos, M. T. Botelho, W. R. Joviano, V. Gomes, J. R. M. C. da Silva, G. de A. Umbuzeiro, Characterization of hemocytes from the marine amphipod Parhyale hawaiensis (Dana 1853): Setting the basis for immunotoxicological studies. *Invertebr. Biol.* **142** (2023).
 
-###### 29. S. Laramore, E. Albright, Influence of temperature on production of the amphipod Parhyale hawaiensis. *BMC Zool.***10**, 6 (2025).
+29. S. Laramore, E. Albright, Influence of temperature on production of the amphipod Parhyale hawaiensis. *BMC Zool.***10**, 6 (2025).
 
 Featured image by Longhua Guo from the Embryology Course at the Marine Biological Laboratory. Imaged on a Zeiss LSM 780.
 

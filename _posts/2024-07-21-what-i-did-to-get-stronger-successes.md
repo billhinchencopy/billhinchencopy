@@ -7,8 +7,6 @@ subtitle: "From 5/3/1 to Smolov, here are a few insights for you to absorb shoul
 
 *Me. Lifting stuff. Sumo is life.*
 
-#### 
-
 Lifetime best lifts: squat 220 kg (485 lbs), front squat 190kg (418 lbs), bench press 150 kg (330 lbs), deadlift 250 kg (551 lbs) at an average of about 97 kg bodyweight. Nothing mind-blowing but better than some. Not bad for an amateur.
 
 What did I do? What worked? What was actually enjoyable? And what sucked?

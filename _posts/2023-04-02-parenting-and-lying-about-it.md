@@ -3,7 +3,7 @@ title: "Parenting and lying about it"
 subtitle: "A plea to cut the bullshit from the parenting stories we all tell."
 ---
 
-#### A plea to cut the bullshit from the parenting stories we all tell.
+*A plea to cut the bullshit from the parenting stories we all tell.*
 
 ![]({{ '/images/blog/parenting-and-lying-about-it-01.webp' | relative_url }})
 

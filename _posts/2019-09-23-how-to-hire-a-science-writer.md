@@ -5,8 +5,6 @@ subtitle: "So, you’ve got words to write? Words about science? Hmm, tricky bus
 
 ![]({{ '/images/blog/how-to-hire-a-science-writer-01.webp' | relative_url }})
 
-#### 
-
 Yeah, you need a proper boffin  – one of those Science Writers. Never fear: we can help. Here’s the best way to go about hiring one of those Science Writer boffins.
 
 ## Experience
