@@ -1,7 +1,7 @@
 ---
 title: "Raise your damn rates"
 subtitle: "Because you're so worth it"
-description: "But you need to raise your rates. Every year. Ah ah ah – every, damn, year."
+description: "Because you’re so worth it. Why freelance writers need to raise their rates every year – every, damn, year – and how to actually do it."
 image: /images/blog/raise-your-damn-rates-01.webp
 ---
 

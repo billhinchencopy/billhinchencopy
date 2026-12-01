@@ -1,7 +1,7 @@
 ---
 title: "I've never worked at an agency I liked"
 subtitle: "But good ones do exist (apparently)"
-description: "Science writing and marketing agencies can kinda suck. And I was not prepared for it."
+description: "Science writing and marketing agencies can kinda suck, and I was not prepared for it. But good ones do exist (apparently)."
 image: /images/blog/ive-never-worked-at-an-agency-i-liked-01.webp
 ---
 

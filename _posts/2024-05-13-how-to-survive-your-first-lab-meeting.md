@@ -1,7 +1,7 @@
 ---
 title: "How to survive your first lab meeting"
 subtitle: "Don’t just get through it – make it awesome (for you!)"
-description: "It’s today: your first lab meeting. Shiiiiiit! Okay back up, hold on. You got this."
+description: "Your first lab meeting is today. Don’t just get through it – here’s how to make it awesome (for you)."
 image: /images/blog/how-to-survive-your-first-lab-meeting-01.webp
 ---
 

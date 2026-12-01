@@ -1,6 +1,6 @@
 ---
 title: "Wellness guru"
-description: "Don’t consume seed oils Steer clear of chemicals If you can’t pronounce it don’t eat it"
+description: "Don’t consume seed oils. Steer clear of chemicals. If you can’t pronounce it, don’t eat it. A poem from your friendly neighbourhood wellness guru."
 ---
 
 ![woman sitting on white bed while stretching](https://images.unsplash.com/photo-1552650272-b8a34e21bc4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHw0NXx8d2VsbG5lc3N8ZW58MHx8fHwxNzcyNzEyNzA0fDA&ixlib=rb-4.1.0&q=80&w=1080)
