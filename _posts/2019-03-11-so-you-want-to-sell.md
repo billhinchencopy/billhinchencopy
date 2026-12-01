@@ -1,9 +1,11 @@
 ---
 title: "So, you want to sell a product?"
 subtitle: "Sell ANYTHING like a pro. Like a leader of key opinions!"
+description: "Oh, that? You want to sell that? Hmm, that’s tough. Lots to consider. Thankfully, I’m an expert. Actually, I’m a thought leader. Here’s what you need to do."
+image: /images/blog/so-you-want-to-sell-01.webp
 ---
 
-![]({{ '/images/blog/so-you-want-to-sell-01.webp' | relative_url }})
+![A man in a suit adjusting his tie]({{ '/images/blog/so-you-want-to-sell-01.webp' | relative_url }})
 
 Oh, that? You want to sell that? Hmm, that’s tough. Lots to consider. Thankfully, I’m an expert. Actually, I’m a thought leader. Here’s what you need to do.
 
@@ -45,19 +47,19 @@ Trent
 
 **[Trent approves this cross-sell from Old + Board.](https://oldandboard.teemill.com)**
 
-![]({{ '/images/blog/so-you-want-to-sell-02.webp' | relative_url }})
+![Grid of Old and Board T-shirt and sweatshirt designs]({{ '/images/blog/so-you-want-to-sell-02.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-03.webp' | relative_url }})
+![Cream Old and Board T-shirt modelled on a person]({{ '/images/blog/so-you-want-to-sell-03.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-04.webp' | relative_url }})
+![Mustard and green Old and Board T-shirts modelled outdoors]({{ '/images/blog/so-you-want-to-sell-04.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-05.webp' | relative_url }})
+![Tan T-shirt printed with an open mouth and an Old and Board tongue]({{ '/images/blog/so-you-want-to-sell-05.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-06.webp' | relative_url }})
+![Tie-dye Old and Board T-shirt and a white long-sleeve top]({{ '/images/blog/so-you-want-to-sell-06.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-07.webp' | relative_url }})
+![Green T-shirt printed with a 'Surf like a girl' illustration]({{ '/images/blog/so-you-want-to-sell-07.webp' | relative_url }})
 
-![]({{ '/images/blog/so-you-want-to-sell-08.webp' | relative_url }})
+!['Waves before graves' T-shirt and a cream sweatshirt]({{ '/images/blog/so-you-want-to-sell-08.webp' | relative_url }})
 
 *Old + Board goodies for the summer*
 

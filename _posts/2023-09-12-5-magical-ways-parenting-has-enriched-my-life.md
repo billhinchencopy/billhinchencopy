@@ -1,9 +1,11 @@
 ---
 title: "5 magical ways parenting has enriched my life"
 subtitle: "Becoming a parent has given me so very much"
+description: "It’s a bloody rollercoaster. Some of the highest highs and some of the lowest lows. But despite the emotional peaks and troughs, the early days of being a…"
+image: /images/blog/5-magical-ways-parenting-has-enriched-my-life-01.webp
 ---
 
-![]({{ '/images/blog/5-magical-ways-parenting-has-enriched-my-life-01.webp' | relative_url }})
+![A grinning baby in a high chair with food smeared on the tray]({{ '/images/blog/5-magical-ways-parenting-has-enriched-my-life-01.webp' | relative_url }})
 
 *[written back in 2016]*
 

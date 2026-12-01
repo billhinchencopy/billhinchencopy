@@ -1,9 +1,11 @@
 ---
 title: "Your 6 awesome transferable skills from the lab regular employers would kill for!"
 subtitle: "You picked up more awesomesauce than you think."
+description: "It’s easy to think of the many, many, skills you acquire during the lab as restricted to use in, well, the lab. Oh, but how wrong you’d be!"
+image: /images/blog/6-labs-skills-employers-would-kill-for-01.webp
 ---
 
-![]({{ '/images/blog/6-labs-skills-employers-would-kill-for-01.webp' | relative_url }})
+![A microscope set-up on a cluttered lab bench]({{ '/images/blog/6-labs-skills-employers-would-kill-for-01.webp' | relative_url }})
 
 *The super well calibrated laser table from my time in biophysics… it’s science mess, honest.*
 

@@ -1,6 +1,8 @@
 ---
 title: "10 Unexpected realities of having a newborn"
 subtitle: "Spoiler: it's mental."
+description: "My brother-in-law and his girlfriend just made their first human so now seems like a great time to revisit this list of realities."
+image: /images/blog/10-unexpected-realities-of-having-01.webp
 ---
 
 ![Sad Baby GIF]({{ '/images/blog/10-unexpected-realities-of-having-01.webp' | relative_url }})

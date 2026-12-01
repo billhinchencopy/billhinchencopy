@@ -1,9 +1,11 @@
 ---
 title: "The little beach hopper that could"
 subtitle: "How Parhyale hawaiensis went from mundane beach critter to lab celebrity across biology, chemistry and even physics."
+description: "How Parhyale hawaiensis went from mundane beach critter to lab celebrity across biology, chemistry and even physics."
+image: /images/blog/the-little-beach-hopper-that-could-01.webp
 ---
 
-![]({{ '/images/blog/the-little-beach-hopper-that-could-01.webp' | relative_url }})
+![Confocal microscope image of the beach hopper Parhyale hawaiensis]({{ '/images/blog/the-little-beach-hopper-that-could-01.webp' | relative_url }})
 
 *By Longhua Guo from the Embryology Course at the Marine Biological Laboratory. Imaged on a Zeiss LSM 780....*
 
@@ -35,7 +37,7 @@ Sorting all this out required tools, and a shared staging system was the logical
 
 As a crustacean, *Parhyale* isn’t an insect (obviously), but it is an arthropod and you’d be forgiven for noting the similarities. Like insects, crustaceans have an impressive array of appendages; they usually come equipped with claws, gills, paddles, walking legs, jumping legs and mouthparts, all of which form from the same repeating segments. And once the genes that assign those jobs (the Hox genes) had been mapped (*8*) they could be switched off one at a time. With some clever molecular work, you can show all this with experiments where you get walking legs where an abdomen should be, or missing gills or an animal that gives up on specialisation altogether and builds the same generic limb over and over.
 
-![]({{ '/images/blog/the-little-beach-hopper-that-could-03.webp' | relative_url }})
+![Microscope images of Parhyale embryos showing where Hox genes are expressed]({{ '/images/blog/the-little-beach-hopper-that-could-03.webp' | relative_url }})
 
 **Parhyale Hox gene expression, from Serano et al (2016) [10.1016/j.ydbio.2015.10.029](https://doi.org/10.1016/j.ydbio.2015.10.029)**
 
@@ -49,7 +51,7 @@ Neither settled it and the argument grinds on, with Paleozoic fossils now thrown
 
 We all like legs. They’re great for getting to and from places, I always find. Losing one is therefore somewhat of a bother. Unless you happen to be our favourite beach hopper of course, in which case if you lose a leg, you can regrow it in about a week (*12*). We know this because the limb’s shell is stiff and clear, so you can glue it to a microscope coverslip and film the whole thing in an awake animal, using the exoskeleton as splint and window at once (*13*). Turns out the new tissue comes from cells already committed to a fate rather than some reserve of blank ones, so, muscle from muscle lineages, skin from skin. And the muscle is rebuilt by satellite-like cells, which are a back-up group of cells lying dormant, wedged between the muscle fibre and its surrounding membrane, until there’s some damage. Up until this work, satellite cells had only ever been found in chordates, and if they really are the same cell type, the machinery was already there in the common ancestor of pretty much every animal with a front and a back! The skin, however, isn’t lucky enough to have these standby cells, and instead ordinary cells near the cut just divide, work out where they now are, and get on with it.
 
-![]({{ '/images/blog/the-little-beach-hopper-that-could-04.webp' | relative_url }})
+![Figure panels of Parhyale anatomy and fluorescently labelled tissues]({{ '/images/blog/the-little-beach-hopper-that-could-04.webp' | relative_url }})
 
 **Imaging leg regeneration in Parhyale from Alwes et al. (2016) [10.7554/eLife.19766](https://doi.org/10.7554/eLife.19766) – definitely go check out Frederike’s paper, it’s incredible!**
 
@@ -59,7 +61,7 @@ Compare what an embryo does when building a leg with what an adult does regrowin
 
 Cells in a sheet normally pack into hexagons, or close enough, like bubbles or honeycomb. *Parhyale* embryos use tidy rows of squares (*16*), and since rows of those squares become the segments of the adult, this is likely more than just for show and could be tied to cell identities and the movements needed for development. But right now it’s a bit of an open question. It does however form a nice bridge between a biology problem and a physics one, because dividing cells should really mess up any tidy arrangement. Filming whole embryos, however, showed it’s the divisions themselves keeping things tidy: waves of oriented division sweep through, and faults get swept out to the edge (*17*, *18*), maintaining a tidy, ‘global’ pattern across the embryo. And so now, *Parhyale* has a whole new audience in physics journals, which nobody planned.
 
-![]({{ '/images/blog/the-little-beach-hopper-that-could-05.webp' | relative_url }})
+![Figure of Parhyale embryo development stages]({{ '/images/blog/the-little-beach-hopper-that-could-05.webp' | relative_url }})
 
 **Formation of a cellular square grid in the Parhyale, from Steinert et al. (2025) [10.1101/2025.08.31.673345](https://www.biorxiv.org/content/10.1101/2025.08.31.673345v1.full)**
 
@@ -67,7 +69,7 @@ Cells in a sheet normally pack into hexagons, or close enough, like bubbles or h
 
 You probably don’t immediately think of a brain when you think of tiny crustaceans, hopping around the beach. But it’s there, in a way, mostly in the form of a concentrated nervous system and that nervous system went undescribed for an awkwardly long time (especially in considering how much attention invertebrate neurobiology has had over the years!). Thankfully, it eventually got the recognition it deserved, and it now has a proper brain atlas (*19*) and even some rather splendid maps of its signalling molecules (*20*). The eyes are an especially cool part, each with about fifty facets, five light-sensitive cells apiece rather than the usual eight, wired into the brain differently from related animals (*21*). Okay, that’s the cool part, well, to me at least, but the reality is they’re a little bit rubbish: fine for working out roughly where you are, but not for seeing anything. But hey, it’s good to know and have genetic access to understand them, especially since nearly everything we know about arthropod eyes comes from one fly.
 
-![]({{ '/images/blog/the-little-beach-hopper-that-could-06.webp' | relative_url }})
+![Microscope images of the Parhyale brain with labelled regions]({{ '/images/blog/the-little-beach-hopper-that-could-06.webp' | relative_url }})
 
 **Overview of the neuroanatomy of the Parhyale brain, from Wittfoth et al. (2019) [10.1186/s12983-019-0330-0](https://link.springer.com/article/10.1186/s12983-019-0330-0)**
 

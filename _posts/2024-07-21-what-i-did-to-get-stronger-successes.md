@@ -1,9 +1,11 @@
 ---
 title: "What I did to get stronger: successes and failures"
 subtitle: "From 5/3/1 to Smolov, here are a few insights for you to absorb should you be in the market for a new lifting program that actually works."
+description: "From 5/3/1 to Smolov, here are a few insights for you to absorb should you be in the market for a new lifting program that actually works."
+image: /images/blog/what-i-did-to-get-stronger-successes-01.webp
 ---
 
-![]({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
+![An older man lifting a barbell overhead in a gym, captioned '#legend stillinthegame']({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
 
 *Me. Lifting stuff. Sumo is life.*
 
@@ -83,7 +85,7 @@ I’ve tried everything from main site, CompTrain, HWPO, Mayhem and a few others
 
 People give CrossFit shit because they see stupid people doing stupid movements. And I don’t know if you’ve ever been in ANY regular gym, but these idiots are everywhere rather than being restricted to CrossFit. I know plenty of CrossFitters who are not only as strong or stronger than me, but significantly fitter and more flexible as well. Don’t pass CrossFit over – it’s scalable so you can do it at any level.
 
-![]({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
+![An older man lifting a barbell overhead in a gym, captioned '#legend stillinthegame']({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
 
 ## Olympic Lifting (SUCCESS AND PAIN)
 

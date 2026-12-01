@@ -1,6 +1,8 @@
 ---
 title: "New baby starter guide"
 subtitle: "All the shit you do and definitely don't need"
+description: "Okay, I’m on a parenting roll here, but this’ll be the last parenting one for a while, promise. It’s just, people I know keep making humans and asking the…"
+image: /images/blog/new-baby-starter-guide-01.webp
 ---
 
 ![Hilarious snaps show children accidentally 'giving the finger' | The Irish  Sun]({{ '/images/blog/new-baby-starter-guide-01.webp' | relative_url }})

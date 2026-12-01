@@ -1,9 +1,11 @@
 ---
 title: "Instead of embracing AI and tech we hate it or fear it"
 subtitle: "And the reality is that's because we know we’ll never truly benefit from it."
+description: "Wasn’t the whole point of the technological revolution to remove some of the burden from the human workforce? By creating machines and automation, we could…"
+image: /images/blog/instead-of-embracing-ai-and-tech-01.webp
 ---
 
-![]({{ '/images/blog/instead-of-embracing-ai-and-tech-01.webp' | relative_url }})
+![A ginger cat in a suit behind a desk covered in banknotes and caviar]({{ '/images/blog/instead-of-embracing-ai-and-tech-01.webp' | relative_url }})
 
 > ***Tech will liberate us!***
 

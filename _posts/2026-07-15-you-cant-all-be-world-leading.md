@@ -1,11 +1,13 @@
 ---
 title: "You can’t all be world-leading"
 subtitle: "Over fifteen years writing science content for biotech and pharma and here are but a handful of things I see all the time."
+description: "Over fifteen years writing science content for biotech and pharma and here are but a handful of things I see all the time."
+image: /images/blog/you-cant-all-be-world-leading-01.webp
 ---
 
 Bit less ranty, bit more worky this time.
 
-![]({{ '/images/blog/you-cant-all-be-world-leading-01.webp' | relative_url }})
+![Black billmoji logo on an orange background]({{ '/images/blog/you-cant-all-be-world-leading-01.webp' | relative_url }})
 
 The science is almost always brilliant. That’s the thing I want to say first, because everything after it sounds like I’m kicking someone when they’re down (and admittedly I am indeed doing that in places, sorry). But in more than fifteen years of writing for biotech and pharma and small businesses and charities, I’ve read some genuinely lovely work. It’s done by clever, thoughtful people who care about it far more than their job description requires. There are cool mechanisms and beefy data and you just know folks in lab coats worked late to get them.
 

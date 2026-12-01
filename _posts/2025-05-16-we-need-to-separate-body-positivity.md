@@ -1,6 +1,8 @@
 ---
 title: "We need to separate body positivity from being unhealthily overweight"
 subtitle: "You don’t have to choose between confidence and honesty"
+description: "When I was a kid, I was a bit of a chunker. Not really into exercise, really big on reading and even bigger on kebabs. The end result? A fat nerd who got…"
+image: /images/blog/we-need-to-separate-body-positivity-01.webp
 ---
 
 When I was a kid, I was a bit of a chunker. Not really into exercise, really big on reading and even bigger on kebabs. The end result? A fat nerd who got bullied mercilessly in the 80s and 90s. And it wasn’t even uncommon. Kids got absolutely ripped on for anything (kids are fucking brutal). Of course, it didn’t stop there: slagging off anyone a little bit overweight on TV was the norm and the constant source of gossip and trashy news columns. It led to an epidemic of eating disorders and depression and people generally feeling shit about themselves. “Get beach ready” and all that shit. There’s not much worse than making people feel uncomfortable in their own fucking skin – like they hate themselves. Women, obviously, bore the brunt of this, and it’s a standard we’re slow to shake. Men weren’t immune – GQ, FHM and Maxim covers forever adorned with “Get the abs she deserves” etc, etc – but we got off relatively lightly.
@@ -32,13 +34,13 @@ Someone else on twitter said,
 
 > "Cancer Research UK has again stirred the fat-hate pot with another careless anti-obesity campaign.”
 
-![]({{ '/images/blog/we-need-to-separate-body-positivity-01.webp' | relative_url }})
+![Two Cancer Research UK obesity posters defaced with graffiti]({{ '/images/blog/we-need-to-separate-body-positivity-01.webp' | relative_url }})
 
 *V1 of the campaign at Richmond Station, London.*
 
 They later toned it down. But the fact is, obesity *is* a cause of cancer. This wasn’t about fat-shaming or shitting on body positivity, but the two topic became intertwined. *“I enjoy my [overweight] shape”* and *“Being obese is linked to a bunch of diseases”* are distinct discussions that can and do exist simultaneously. This whole thing boils down to our collective failure to separate facts from personal feelings.
 
-![]({{ '/images/blog/we-need-to-separate-body-positivity-02.webp' | relative_url }})
+![Cancer Research UK poster: 'OB_S__Y – the biggest preventable cause of cancer after smoking']({{ '/images/blog/we-need-to-separate-body-positivity-02.webp' | relative_url }})
 
 *V2 of CRUK’s campaign.*
 

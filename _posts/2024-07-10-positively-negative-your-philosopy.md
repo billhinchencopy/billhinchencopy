@@ -1,6 +1,8 @@
 ---
 title: "Positively negative: your philosopy to a better life"
 subtitle: "How blind positivism is going to screw you over."
+description: "Now, I love Monty Python, but, no. Sorry guys. When you’re chewing on life’s gristle, don’t just give a whistle. Instead, have a sit and a damn hard think…"
+image: /images/blog/positively-negative-your-philosopy-01.webp
 ---
 
 ![Seneca Was a Man, Not a Sage. Should we trust Seneca as a serious… | by  PocketStoic Staff | PocketStoic | Medium]({{ '/images/blog/positively-negative-your-philosopy-01.webp' | relative_url }})
@@ -68,7 +70,7 @@ Think about what could go wrong
 >
 > *Or, more recently*
 >
-> ![]({{ '/images/blog/positively-negative-your-philosopy-02.webp' | relative_url }})
+> ![Quote card: 'Everyone has a plan until they get punched in the face' – Mike Tyson]({{ '/images/blog/positively-negative-your-philosopy-02.webp' | relative_url }})
 
 So, the next time that irritating tit tells you to “Just stay positive” or “Cheer up”, tell them to piss off and then explain to them how only focusing on positive outcomes is naive and short-sighted, and encourage them to instead think just how horribly wrong everything could actually go. They’ll thank you in the long run.
 

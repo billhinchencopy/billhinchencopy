@@ -1,9 +1,11 @@
 ---
 title: "ADHD or society?"
 subtitle: "Maybe they’re born with it or maybe it’s just a shit load of unrealistic expectations. Either way, there’s a circular problem in this whole thing. Oh and labels!"
+description: "Maybe they’re born with it or maybe it’s just a shit load of unrealistic expectations. Either way, there’s a circular problem in this whole thing. Oh and labels!"
+image: /images/blog/is-it-adhd-or-society-01.webp
 ---
 
-![]({{ '/images/blog/is-it-adhd-or-society-01.webp' | relative_url }})
+![Quiz-show meme: 'My ADHD' choosing how to have a conversation]({{ '/images/blog/is-it-adhd-or-society-01.webp' | relative_url }})
 
 Ah, ADHD… our new favourite personality sticker you can slap on to explain why you can’t stick to a deadline or, I don’t know, why you totally forgot about your mate’s birthday yet again. I’m at the point where I’d quite like a social filter that removes posts where yet another person lists all ways their ‘ADHD brain’ makes things so difficult for them.
 
@@ -45,7 +47,7 @@ Different people experience AHD in different ways ([so it’s heterogeneous](htt
 
 A huge glaring ugly and weirdly obvious question underneath all of this is how much of what we call a difficultly (like all those things on the ADHD checklist) is at least partly determined/magnified by the society we’ve built - on bloody purpose. We’ve gone and created this lovely, super rigid, 9-to-5 world in which we’re expected to manage increasingly complicated schedules, respond to endless notifications, remain productive all day and sit through meetings without wanting to launch ourselves from the nearest window – oh and of course somehow find time to work on ourselves. Not a day goes by on places like Instagram and TikTok without some bellend in basically zero clothing giving you new ways to improve yourself or develop yourself or optimise your morning routine, meditate, exercise, cold plunge, sun your butthole, soak up electrons through your bare feet, read more books, learn a language… Fucking hell, is it any wonder that people struggle or a at least feel like, by comparison to the world’s demands, they’re struggling?
 
-![]({{ '/images/blog/adhd-or-society-02.webp' | relative_url }})
+![Cartoon: a koala on a felled tree stump, 'This young koala has a mental health problem']({{ '/images/blog/adhd-or-society-02.webp' | relative_url }})
 
 I don’t think I need to go into the many ways social media can be a huge crock of emotion-inducing shit, but I’m going to, but very briefly so don’t panic. [When researchers looked at 100 popular ADHD-related TikTok videos](https://pubmed.ncbi.nlm.nih.gov/35196157/) they ended up classifying 52 as misleading, 27 as personal experience and 21 as useful. I doubt that comes as a surprise to anyone with a least a few neurons still firing, and yeah of course, it’s a selected sample of videos rather than a measure of everything being posted in the world, but it’s at least a half-decent basis for questioning the quality of some of this bullshit– I mean, content. Shocking as this may sound, just recognising yourself in a symptom doesn’t establish you have a clinical disorder (yes I’m reiterating that).
 

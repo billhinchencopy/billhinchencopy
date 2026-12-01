@@ -1,6 +1,8 @@
 ---
 title: "Millennial X memes"
 subtitle: "We had memes first and all your memes are belong to us"
+description: "As a geriatric millennial – an ‘81 baby on the cusp of Millennial and Gen X – I always feel a little slighted when Gen Z claim meme culture like it’s new.…"
+image: /images/blog/millennial-x-memes-01.webp
 ---
 
 As a geriatric millennial – an ‘81 baby on the cusp of Millennial and Gen X – I always feel a little slighted when Gen Z claim meme culture like it’s new. Now look, I’m not being an old fart here, but we are the original meme generation. WE WERE!
@@ -67,7 +69,7 @@ And of course people were always happy to offer **[incredibly helpful links to i
 
 The point here, that I’m slowly getting to, is that memes are for everyone (but we started ‘em ;)). The gap between geriatric millennials like me and Gen Zers maybe missed out, but I feel like they’d still appreciate this most wonderful mode of expression. Let’s hope Gen Alpha keep them going.
 
-![]({{ '/images/blog/millennial-x-memes-13.webp' | relative_url }})
+![A TV host shouting with the caption 'Memes, everyone gets memes!']({{ '/images/blog/millennial-x-memes-13.webp' | relative_url }})
 
 Hit me up with your favourite memes!
 

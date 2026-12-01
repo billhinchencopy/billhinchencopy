@@ -1,6 +1,8 @@
 ---
 title: "Oh so you're a scientist"
 subtitle: "Like the copywriter thing but worse"
+description: "You know how when you’re a copywriter, you always have that weird intro when meeting new people? It goes something like,"
+image: /images/blog/oh-so-youre-a-scientist-01.webp
 ---
 
 ![A white marble statue of a man covering his face.]({{ '/images/blog/oh-so-youre-a-scientist-01.webp' | relative_url }})

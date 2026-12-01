@@ -1,9 +1,11 @@
 ---
 title: "Life is hard because life is hard"
 subtitle: "All those little things add up."
+description: "I know that sounds stupid, but it’s the best I can do. I think we all complain, from time to time, that life is often hard and then leave it there. We don’t…"
+image: /images/blog/life-is-hard-because-life-is-hard-01.webp
 ---
 
-![]({{ '/images/blog/life-is-hard-because-life-is-hard-01.webp' | relative_url }})
+![Painting of Sisyphus pushing a boulder uphill]({{ '/images/blog/life-is-hard-because-life-is-hard-01.webp' | relative_url }})
 
 *By Titian - Public Domain, https://commons.wikimedia.org/w/index.php?curid=3860214*
 

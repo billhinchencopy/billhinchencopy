@@ -1,9 +1,11 @@
 ---
 title: "School is too much"
 subtitle: "So here are some ideas on how to fix it"
+description: "My son is 8 and has just gone into Year 4 of primary school and he’s starting to have questions and doubts."
+image: /images/blog/school-is-too-much-01.webp
 ---
 
-![]({{ '/images/blog/school-is-too-much-01.webp' | relative_url }})
+![A graduate in cap and gown standing with a woman]({{ '/images/blog/school-is-too-much-01.webp' | relative_url }})
 
 *After studying very hard and drinking an incalculable amount the night before, I did a masters degree graduation (and had to nick my now-wife’s hat for the pic because I lost mine).*
 

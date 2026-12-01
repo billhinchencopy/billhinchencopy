@@ -1,9 +1,11 @@
 ---
 title: "Dashes, grammar and zero forks"
 subtitle: "Do you use a hyphen there or an en dash? How about an em dash? Do I need a space around those dashes? WTF even is an en dash?"
+description: "Do you use a hyphen there or an en dash? How about an em dash? Do I need a space around those dashes? WTF even is an en dash?"
+image: /images/blog/dashes-grammar-and-zero-forks-01.webp
 ---
 
-![]({{ '/images/blog/dashes-grammar-and-zero-forks-01.webp' | relative_url }})
+![A hyphen, an en dash and an em dash followed by a question mark]({{ '/images/blog/dashes-grammar-and-zero-forks-01.webp' | relative_url }})
 
 If you've ever asked these questions, you are not alone. It's fine. And to be honest, it probably doesn't even matter.
 

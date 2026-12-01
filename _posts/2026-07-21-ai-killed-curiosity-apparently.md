@@ -1,9 +1,11 @@
 ---
 title: "AI killed curiosity, apparently"
 subtitle: "yeah but did it? really?"
+description: "“AI is killing curiosity”, apparently. There’s research and everything. Anne-Laure Le Cunff, writing in the New York Times, describes how we type a question…"
+image: /images/blog/ai-killed-curiosity-apparently-01.webp
 ---
 
-![]({{ '/images/blog/ai-killed-curiosity-apparently-01.webp' | relative_url }})
+![A tabby cat asleep on someone's lap]({{ '/images/blog/ai-killed-curiosity-apparently-01.webp' | relative_url }})
 
 *My cat is not called Curiosity as, as far as I‘m aware, not dead at all.*
 

@@ -1,11 +1,13 @@
 ---
 title: "The lost art of washing your butthole"
 subtitle: "Your guide to hygiene and maintaining some dignity."
+description: "I have a bidet. One of the old-school freestanding ones. Not one of the fancy blast you in the arse with a sneaky jet of water from under the seat ones while…"
+image: /images/blog/the-lost-art-of-washing-your-butthole-01.webp
 ---
 
 I have a bidet. One of the old-school freestanding ones. Not one of the fancy blast you in the arse with a sneaky jet of water from under the seat ones while singing you a little song. Like this:
 
-![Grohe Bau Complete Floor Standing Bidet Package (Tap + Waste Included) Large Image]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
+![Old and Board logo]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
 
 When a friend of mine saw it, they said “Eew. Do you actually use that?”
 
@@ -79,6 +81,6 @@ Masood knows:
 
 I’ve decided to start designing some tees (and other clothing soon, too) for us older folk who still surf and skate. **[It’s called Old + Board](https://oldandboard.teemill.com)**. You can check it out. Or not. Whatever.
 
-![]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
+![Old and Board logo]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
 
 ---

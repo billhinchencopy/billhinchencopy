@@ -1,6 +1,7 @@
 ---
 title: "I don't really care what you think"
 subtitle: "Or, why stakeholder engagement is bullshit"
+description: "I don’t think anyone likes stakeholder engagement. Well, maybe the people who push for it and don’t actually have to do any of the work (or engagement), but…"
 ---
 
 I don’t think anyone likes stakeholder engagement. Well, maybe the people who push for it and don’t actually have to do any of the work (or engagement), but I feel pretty confident that if they were forced to do it, they’d hate it too.

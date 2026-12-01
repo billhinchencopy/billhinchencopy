@@ -1,9 +1,11 @@
 ---
 title: "How to hire a science writer"
 subtitle: "So, you’ve got words to write? Words about science? Hmm, tricky business that science. You need a word nerd."
+description: "So, you’ve got words to write? Words about science? Hmm, tricky business that science. You need a word nerd."
+image: /images/blog/how-to-hire-a-science-writer-01.webp
 ---
 
-![]({{ '/images/blog/how-to-hire-a-science-writer-01.webp' | relative_url }})
+![Two Lego figures peeking out from under a lifted keyboard key]({{ '/images/blog/how-to-hire-a-science-writer-01.webp' | relative_url }})
 
 Yeah, you need a proper boffin  – one of those Science Writers. Never fear: we can help. Here’s the best way to go about hiring one of those Science Writer boffins.
 

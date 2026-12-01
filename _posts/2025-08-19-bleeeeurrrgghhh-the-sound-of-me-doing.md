@@ -1,22 +1,24 @@
 ---
 title: "Bleeeeurrrgghhh: the sound of me doing my work"
+description: "Having one of those weeks (right after taking three weeks off to romp around the aggressively beautiful west coast of Scotland) where I just cannot. I don’t…"
+image: /images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-01.webp
 ---
 
 Having one of those weeks (right after taking three weeks off to romp around the aggressively beautiful west coast of Scotland) where I just cannot. I don’t want to do anything. Not a single thing. Even when someone’s paying me actual money to do it – which, you’d think, would make it easier – I can’t stand it. It’s not that the task is unreasonable. It’s not that it’s hard. It’s that I just don’t fucking want to. Every fibre of my being goes, *can we just not?* And then, of course, I do it anyway. I do it well, even. Work gets done. But holy shit, my internal resistance is off the charts.
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-01.webp' | relative_url }})
+![A loch surrounded by green hills under grey cloud]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-01.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-02.webp' | relative_url }})
+![A loch shore with pine trees and hills]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-02.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-03.webp' | relative_url }})
+![A rocky river rushing through woodland]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-03.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-04.webp' | relative_url }})
+![Rocks and a white-sand beach in a Scottish sea loch]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-04.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-05.webp' | relative_url }})
+![A dark coastline under heavy cloud]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-05.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-06.webp' | relative_url }})
+![Two people on a wide white-sand beach]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-06.webp' | relative_url }})
 
-![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-07.webp' | relative_url }})
+![A stone tower overlooking a loch]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-07.webp' | relative_url }})
 
 “Do what you love and you’ll never work a day in your life.” Horseshiiiiiiiiit. Do what you love and you’ll slowly learn to hate it, because now it’s chained to invoices, deadlines, and Brian asking if you can “just make it pop a bit more”. You know what happens when you turn passion into work? It stops being passion. It becomes tasks. It becomes deliverables. It becomes Tuesday afternoon, and you’re staring at a Google Doc wondering WTF Anonymous Beaver is making me do this for.
 

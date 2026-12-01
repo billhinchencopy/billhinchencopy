@@ -1,11 +1,13 @@
 ---
 title: "From a single cell to an entire animal"
 subtitle: "How cells move, group up and build bodies"
+description: "It’s absurd, really. Every single living animal starts as just one cell. You, me, your neighbour’s cat, the bugs living under your fridge, the frog in the…"
+image: /images/blog/from-a-single-cell-to-an-entire-animal-01.webp
 ---
 
 It’s absurd, really. Every single living animal starts as just one cell. You, me, your neighbour’s cat, the bugs living under your fridge, the frog in the pond, the weird deep-sea creatures with way too many teeth. All from a single, tiny, brainless blob of cytoplasm (the wet stuff inside the cell) that somehow – magic? Naaaah, science, biiiiitch! – ‘knows’ exactly how to become a fish, a worm, a fly, a frog, a crustacean or even a person complete with more digital subscriptions and neuroticism than anyone ever knew we needed or wanted.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-01.webp' | relative_url }})
+![A man in a beanie pointing, with the caption 'Yeah science bitch']({{ '/images/blog/from-a-single-cell-to-an-entire-animal-01.webp' | relative_url }})
 
 And you might think that that single, beginning egg cell would just start dividing and multiplying like bacteria in a petri dish. Fair, but you’d be wrong, you silly goose. Instead, it moves. It shuffles, rolls, crawls, folds, stretches. It forms layers, then tissues, then organs and all without a project manager or scrum master overseeing the project. Just cells, obeying signals laid down by hundreds of millions of years of evolution, following rules so old they predate bones, brains and blood.
 
@@ -19,7 +21,7 @@ In many animals, this spatial blueprint is set up before fertilisation. Eggs fro
 
 Then fertilisation stirs things up. In *Xenopus laevis*, the African clawed frog (biology lab favourite), sperm entry triggers cortical rotation – a shift in the egg’s internal structure, like swirling cream into a cup of coffee. This moves certain proteins around and sets up the dorsal-ventral (back-belly) axis.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-02.webp' | relative_url }})
+![Fluorescence microscope image of a fruit fly egg chamber with a GFP signal marked by an arrow]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-02.webp' | relative_url }})
 
 *[Protein literally saying “THIS END, FFS” in C. elegans.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001761)*
 
@@ -35,7 +37,7 @@ The fertilised egg – the zygote – doesn’t stay a single cell for long. It 
 
 In frogs and sea urchins, the first cleavages are fast and synchronous – they happen at the same time – neatly chopping the embryo into smaller and smaller cells. Zebrafish and *C. elegans* are similar in that they cleave in predictable patterns.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-03.webp' | relative_url }})
+![Six stages of an early frog embryo dividing]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-03.webp' | relative_url }})
 
 *[The first cleavage in Xenopus.](https://onlinelibrary.wiley.com/doi/full/10.1002/bies.202300179)*
 
@@ -47,13 +49,13 @@ Crustaceans like *Parhyale* *hawaiensis* (the little sand hopper I dedicated yea
 
 And here’s why *Parhyale* embryos are cool and classy. You see, while vertebrates and sea urchins dither until later to decide which cells will form which germ layers, *Parhyale* assigns cell fates almost immediately. By the eight-cell stage they’ve got their shit together and you can already point at a specific cell and say, “That one’s making muscle,” and lo and behold, it absolutely will. That’s why we love it in the lab. This is a type of mosaic development, where specific cells have predetermined fates early on.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-04.webp' | relative_url }})
+![Diagram of embryonic cell lineages mapped onto a developing body]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-04.webp' | relative_url }})
 
 *[Parhyale getting it’s shit together early on](https://thenode.biologists.com/a-day-in-the-life-of-a-parhyale-lab/lablife/). Er, El, and Ep for anterior right, anterior left, and posterior ectoderm, Mav form visceral mesoderm and anterior head somatic mesoderm, mr and ml micromeres form the right and left trunk mesoderm, en makes the endoderm, and g gives rise to the germline (sex cells).*
 
 But who’s actually calling the shots? The Hox genes, that’s who. These ancient, deeply conserved master regulators are the reason your head ends up on top with your arse at the other end, instead of some nightmarish alternative (don’t worry, we’ve made some of those nightmares in the lab just to confirm…). Hox genes might be true master planners as they set up where your body parts go. They lay down a molecular postcode system that tells embryonic cells which region of the body they belong to. And what’s super cool is that even though all animals I’ve talked about look nothing alike, they’re all wearing a body axis designed by the same Hox genes. Insects have a segmented Hox blueprint for things like wings, legs, and antennae, and vertebrates use those same Hox genes to make a neatly stacked spinal cord. We may not look like a fruit fly (well, you might, sorry, no offense) but under it all, we’re still running the same ancient genetic meat plan.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-05.webp' | relative_url }})
+![Diagram comparing Hox genes in a fly and a human body plan]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-05.webp' | relative_url }})
 
 *[Hox genes doing the same stuff in different things.](https://thebrain.mcgill.ca/flash/capsules/outil_rouge05.html)*
 
@@ -65,7 +67,7 @@ The bit on the embryo where the cells start moving inward is called the blastopo
 
 Yes, that means you, frogs, and fish all started life as tiny, self-building anuses. Beautiful.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-06.webp' | relative_url }})
+![Diagram comparing gut formation in protostomes and deuterostomes]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-06.webp' | relative_url }})
 
 *[Mouths and butts.](https://courses.lumenlearning.com/wm-biology2/chapter/embryological-development/)*
 
@@ -103,7 +105,7 @@ Okay, back to mammals, who, true to form, go through a complex, many-layered pro
 
 It’s worth coming back to those Hox genes here. These genes fire off in an organised sequence, telling cells whether they should become a brain, a neck, a ribcage, or the sad vestigial remnants of a tail that modern humans never quite committed to. Hox genes switch on in order, like a row of lightbulbs flicking on one after the other. Mess up the Hox gene order and congratulations, you’ve just accidentally given a mouse a second set of ribs instead of a neck. In fact, some mutant fruit flies famously grow legs where their antennae should be (called Antennapedia).
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-07.webp' | relative_url }})
+![Electron microscope image of a fruit fly's head]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-07.webp' | relative_url }})
 
 *[Legs on head](https://www.researchgate.net/publication/260988343_METAMORPHOSIS_OF_THE_HUMAN_ANIMAL_HOX_ZODIAC)*
 
@@ -117,7 +119,7 @@ Some embryos develop fast – zebrafish are basically swimming in 24 hours. Othe
 
 One, single, cell.
 
-![]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-08.webp' | relative_url }})
+![Historical drawing comparing embryos of different vertebrates]({{ '/images/blog/from-a-single-cell-to-an-entire-animal-08.webp' | relative_url }})
 
 *[Vertebrate embryos before and after.](https://www2.hawaii.edu/~pine/book1qts/embryo-compare.html)*
 

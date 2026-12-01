@@ -1,9 +1,11 @@
 ---
 title: "Reasons to stay in science (written by someone who didn’t)"
 subtitle: "Well, I'm 'in' science as a writer, but that doesn't count: I mean at the bench, proper 'in science'"
+description: "Well, I'm 'in' science as a writer, but that doesn't count: I mean at the bench, proper 'in science'"
+image: /images/blog/reasons-to-stay-in-science-written-01.webp
 ---
 
-![]({{ '/images/blog/reasons-to-stay-in-science-written-01.webp' | relative_url }})
+![Handwritten notes and sketches of early embryo cell divisions]({{ '/images/blog/reasons-to-stay-in-science-written-01.webp' | relative_url }})
 
 *Lab book action – figuring out cell the bloody cells are going!*
 

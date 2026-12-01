@@ -1,0 +1,24 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "bill hinchen copy",
+  "legalName": "Hinchen Copy & Consulting Ltd",
+  "description": {{ page.description | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "logo": {{ '/images/billmoji.png' | absolute_url | jsonify }},
+  "image": {{ '/images/og-default.png' | absolute_url | jsonify }},
+  "email": {{ site.email | jsonify }},
+  "priceRange": "£290–£4,500",
+  "areaServed": "Worldwide",
+  "address": {"@type": "PostalAddress", "addressRegion": "Cornwall", "addressCountry": "GB"},
+  "knowsAbout": ["Science copywriting", "Content strategy", "Life sciences", "Biotech marketing", "Tone of voice"],
+  "founder": {
+    "@type": "Person",
+    "name": "Bill Hinchen",
+    "jobTitle": "Freelance science copywriter",
+    "url": {{ '/about/' | absolute_url | jsonify }},
+    "sameAs": ["https://www.linkedin.com/in/billhinchen/", "https://www.procopywriters.co.uk/copywriters/billhinchen/"]
+  }
+}
+</script>

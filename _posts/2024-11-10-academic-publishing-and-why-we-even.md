@@ -1,6 +1,8 @@
 ---
 title: "Academic publishing and why we even science"
 subtitle: "It’s not (always) about human health and grand causes"
+description: "I’m on a train heading back from CopyCon 2024, a copywriting conference that’s simply the tits. Last night, I was chatting with Jo Marshall, who’s not only…"
+image: /images/blog/academic-publishing-and-why-we-even-01.webp
 ---
 
 I’m on a train heading back from CopyCon 2024, a copywriting conference that’s simply the tits. Last night, I was chatting with Jo Marshall, who’s not only one of the best people I’ve met but also happens to be a shit-hot copywriter. Jo works in education, writing for universities and helping them tell the world why their research and courses are something people should care about.
@@ -37,13 +39,13 @@ I spent over 3 years at Cambridge staring down a microscope trying to figure out
 
 And this is probably true for all those scientists studying cell signalling pathways or animal mating behaviours or subatomic particles: it’s research driven by curiosity, not a desire to better society in a tangible way. Sure, you can always say a contribution to the total human knowledge pool benefits society, but sometimes it’s just more simple and more selfish than that. Sometimes you just want to know how something happens.
 
-![]({{ '/images/blog/academic-publishing-and-why-we-even-01.webp' | relative_url }})
+![A child's hand holding a small newt]({{ '/images/blog/academic-publishing-and-why-we-even-01.webp' | relative_url }})
 
-![]({{ '/images/blog/academic-publishing-and-why-we-even-02.webp' | relative_url }})
+![A slow worm curled in soil and leaf litter]({{ '/images/blog/academic-publishing-and-why-we-even-02.webp' | relative_url }})
 
-![]({{ '/images/blog/academic-publishing-and-why-we-even-03.webp' | relative_url }})
+![A child's hand holding a newt]({{ '/images/blog/academic-publishing-and-why-we-even-03.webp' | relative_url }})
 
-![]({{ '/images/blog/academic-publishing-and-why-we-even-04.webp' | relative_url }})
+![Upturned tree roots covered in ivy]({{ '/images/blog/academic-publishing-and-why-we-even-04.webp' | relative_url }})
 
 *My son and I went exploring and he found a couple of lizards just curled up in a log and wanted to know how they could live out in the freezing cold woods for so long. Someone know why and that knowledge didn’t come how it might help humans survive some sort of disease.*
 

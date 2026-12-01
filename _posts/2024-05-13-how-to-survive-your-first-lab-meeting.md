@@ -1,6 +1,8 @@
 ---
 title: "How to survive your first lab meeting"
 subtitle: "Don’t just get through it – make it awesome (for you!)"
+description: "It’s today: your first lab meeting. Shiiiiiit! Okay back up, hold on. You got this."
+image: /images/blog/how-to-survive-your-first-lab-meeting-01.webp
 ---
 
 ![Scared Cat Meme Generator - Imgflip]({{ '/images/blog/how-to-survive-your-first-lab-meeting-01.webp' | relative_url }})
@@ -91,10 +93,10 @@ Even though lab meetings  –  and especially your first one  –  can 
 
 You really have got this.
 
-![]({{ '/images/blog/how-to-survive-your-first-lab-meeting-02.webp' | relative_url }})
+![A man in a tuxedo raising a glass with the caption 'You got this']({{ '/images/blog/how-to-survive-your-first-lab-meeting-02.webp' | relative_url }})
 
 *(Someone told me gifs are old and cringe, but that person can eat a bag of dicks.)*
 
-![]({{ '/images/blog/how-to-survive-your-first-lab-meeting-03.webp' | relative_url }})
+![A woman asleep with her mouth open as a finger reaches towards her]({{ '/images/blog/how-to-survive-your-first-lab-meeting-03.webp' | relative_url }})
 
 ---

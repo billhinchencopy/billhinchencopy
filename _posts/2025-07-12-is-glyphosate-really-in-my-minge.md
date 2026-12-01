@@ -1,9 +1,11 @@
 ---
 title: "Is glyphosate really in my tampons and will it kill me?"
 subtitle: "Yes and almost certainly not."
+description: "You’ve probably seen the headlines. “TOXIC WEEDKILLER FOUND IN TAMPONS!” “GLYPHOSATE 40X HIGHER THAN LEGAL LIMIT!” “CAUSES CANCER, ALZHEIMER’S, ENVIRONMENTAL…"
+image: /images/blog/is-glyphosate-really-in-my-minge-01.webp
 ---
 
-![]({{ '/images/blog/is-glyphosate-really-in-my-minge-01.webp' | relative_url }})
+![News headline about pesticide levels found in tampons]({{ '/images/blog/is-glyphosate-really-in-my-minge-01.webp' | relative_url }})
 
 You’ve probably seen the headlines.  
 “TOXIC WEEDKILLER FOUND IN TAMPONS!”  
@@ -12,7 +14,7 @@ You’ve probably seen the headlines.
 
 I first saw someone going absolutely crazy at this on LinkedIn. It’s funny that she goes on to link the Daily Mail as one of her sources because her post reads just like something from the Daily Mail.
 
-![]({{ '/images/blog/is-glyphosate-really-in-my-minge-02.webp' | relative_url }})
+![Screenshot of a social media post about pesticides in tampons]({{ '/images/blog/is-glyphosate-really-in-my-minge-02.webp' | relative_url }})
 
 But hang on. Take a breath. Let’s look at what the numbers actually say and whether this is a real health risk or just another bout of chemophobia-fuelled panic.
 

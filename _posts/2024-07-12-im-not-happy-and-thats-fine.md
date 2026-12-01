@@ -1,9 +1,11 @@
 ---
 title: "I'm not happy and that's fine"
 subtitle: "Striving for constant happiness sounds bloody knackering."
+description: "I think I might be sad. Or depressed. Or maybe I’m just hungry. I can’t tell and I don’t think it matters (not about the hunger thing – that’s always a real…"
+image: /images/blog/im-not-happy-and-thats-fine-01.webp
 ---
 
-![]({{ '/images/blog/im-not-happy-and-thats-fine-01.webp' | relative_url }})
+![An older man in a blue shirt giving a thumbs up with a strained smile (meme)]({{ '/images/blog/im-not-happy-and-thats-fine-01.webp' | relative_url }})
 
 I think I might be sad. Or depressed. Or maybe I’m just hungry. I can’t tell and I don’t think it matters (not about the hunger thing – that’s always a real and present danger).
 
@@ -23,7 +25,7 @@ If we derail what we’re doing every time we’re not happy, there are very few
 
 Contentment would therefore just be a higher average baseline if you summed up all the peaks and troughs (which I’ve done in a handy Excel graph below).
 
-![]({{ '/images/blog/im-not-happy-and-thats-fine-02.webp' | relative_url }})
+![Line chart of three wavy trend lines with linear averages]({{ '/images/blog/im-not-happy-and-thats-fine-02.webp' | relative_url }})
 
 **(Let me add in a note here about there being clinical depression, which you can’t easily just get yourself out of, so if that’s the case, please go and chat with a professional.)**
 
@@ -41,6 +43,6 @@ I wanted to draw your attention to the wonderfully talented and super bloody lov
 
 Jo didn’t pay me, but she did ask, so, here you go :D
 
-![]({{ '/images/blog/im-not-happy-and-thats-fine-03.webp' | relative_url }})
+![LinkedIn comment asking 'I'm one of your 100, Bill. Do I get a special prize?']({{ '/images/blog/im-not-happy-and-thats-fine-03.webp' | relative_url }})
 
 ---

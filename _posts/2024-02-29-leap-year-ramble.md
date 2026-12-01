@@ -1,6 +1,8 @@
 ---
 title: "Leap year ramble"
 subtitle: "No brain slots available – please try again later"
+description: "Oh hi there! It’s only a bloody leap year, so it seems the perfect time for a random ramble (like you’d get anything else from me)."
+image: /images/blog/leap-year-ramble-01.webp
 ---
 
 Oh hi there! It’s only a bloody leap year, so it seems the perfect time for a random ramble (like you’d get anything else from me).
@@ -41,6 +43,6 @@ I like feedback. I like knowing my copy hit or missed the mark. I like hearing h
 
 Can’t believe I need to add this, but killing people is always bad and unjustified. Don’t kill people you fucking idiots.
 
-![]({{ '/images/blog/leap-year-ramble-02.webp' | relative_url }})
+![Protest sign reading 'Stop killing people you fucking twats']({{ '/images/blog/leap-year-ramble-02.webp' | relative_url }})
 
 ---

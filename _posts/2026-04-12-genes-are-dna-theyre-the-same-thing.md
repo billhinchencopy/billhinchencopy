@@ -1,6 +1,8 @@
 ---
 title: "Genes are DNA – they’re the same thing"
 subtitle: "Your quick primer on what a gene actually is and gene therapy because BBC Breakfast isn’t going to tell you"
+description: "Your quick primer on what a gene actually is and gene therapy because BBC Breakfast isn’t going to tell you"
+image: /images/blog/genes-are-dna-theyre-the-same-thing-01.webp
 ---
 
 There I was, watching BBC Breakfast – don’t judge me, everyone does it – when Naga Munchetty said in a mildly-confused-but-attempting-to-clarify tone in response to Jodi Whitehouse, Chief exec of Caring Matters, talking about gene therapy for congenital melanocytic naevus, “…it’s not the DNA is it – it’s the genes?”
@@ -19,7 +21,7 @@ Deoxyribonucleic acid, which, yes, is DNA’s full name, so you can see why we d
 
 Anyway, the DNA structure itself looks like a very lovely twisted ladder. In reality it’s super crammed, folded, wrapped and packed into structures called chromosomes (46 of them, in most of your cells) which live inside the nucleus, the little membrane-wrapped command centre sitting roughly in the middle of the cell.
 
-![]({{ '/images/blog/genes-are-dna-theyre-the-same-thing-01.webp' | relative_url }})
+![Diagram zooming from a cell to a chromosome to DNA]({{ '/images/blog/genes-are-dna-theyre-the-same-thing-01.webp' | relative_url }})
 
 *Image from [Labster Theory Pages](https://theory.labster.com/dna-location/)*
 

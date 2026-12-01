@@ -1,9 +1,11 @@
 ---
 title: "The shiny illusion of a career in science communication"
 subtitle: "There's joy to be had, sometimes money, but it's never that straightforward."
+description: "Lately, I’ve had a lot of folks come to me and ask about how to get into science writing; how I did it, what I actually do and how they too can dedicate…"
+image: /images/blog/the-shiny-illusion-of-a-career-in-01.webp
 ---
 
-![]({{ '/images/blog/the-shiny-illusion-of-a-career-in-01.webp' | relative_url }})
+![Cartoon: scientists see a few red apples, the public sees many orange dots – 'science communication']({{ '/images/blog/the-shiny-illusion-of-a-career-in-01.webp' | relative_url }})
 
 *(Image by Tom Dunne)*
 

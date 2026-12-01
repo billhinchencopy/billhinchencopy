@@ -1,6 +1,7 @@
 ---
 title: "You gotta suck to be good"
 subtitle: "Or, what weightlifting taught me about life"
+description: "Weightlifting is fucking hard. Like, really hard. For those of you unfamiliar with weightlifting, I’m talking about Olympic weightlifting, it’s just two…"
 ---
 
 Weightlifting is fucking hard. Like, really hard. For those of you unfamiliar with weightlifting, I’m talking about Olympic weightlifting, it’s just two lifts: the snatch and the clean and jerk. I could explain them with words, but hey, youtube;

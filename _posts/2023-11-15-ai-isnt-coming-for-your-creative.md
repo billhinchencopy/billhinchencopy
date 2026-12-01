@@ -1,9 +1,11 @@
 ---
 title: "AI isn't coming for your creative words"
 subtitle: "It's coming for what your 'words that'll do'"
+description: "I’ve seen loads of big copywriters slagging off AI. “It’s shit, it sucks, it can’t be truly creative – fuck AI!”"
+image: /images/blog/ai-isnt-coming-for-your-creative-01.webp
 ---
 
-![]({{ '/images/blog/ai-isnt-coming-for-your-creative-01.webp' | relative_url }})
+![A humanoid robot child sitting in a lab]({{ '/images/blog/ai-isnt-coming-for-your-creative-01.webp' | relative_url }})
 
 I’ve seen loads of big copywriters slagging off AI. “*It’s shit, it sucks, it can’t be truly creative – fuck AI!*”
 

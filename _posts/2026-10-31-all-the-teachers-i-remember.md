@@ -1,9 +1,11 @@
 ---
 title: "All the teachers I remember"
 subtitle: "A little trip down a slightly foggy memory lane"
+description: "Ahh, primary school. Where everything happened in one classroom and your main focus was colouring-in and counting with some reading and writing woven…"
+image: /images/blog/all-the-teachers-i-remember-01.webp
 ---
 
-![]({{ '/images/blog/all-the-teachers-i-remember-01.webp' | relative_url }})
+![Four children in red noses posing for a photo]({{ '/images/blog/all-the-teachers-i-remember-01.webp' | relative_url }})
 
 *Primary school squad (me the punk)*
 

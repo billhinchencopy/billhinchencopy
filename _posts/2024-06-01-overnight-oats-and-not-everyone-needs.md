@@ -1,35 +1,37 @@
 ---
 title: "Overnight oats and not everyone needs to get it"
 subtitle: "So long as your words make the target audience feel something, you're good."
+description: "The super wonderful Andrew Boulton recently shared this ad from The Collective on LinkedIn:"
+image: /images/blog/overnight-oats-and-not-everyone-needs-01.webp
 ---
 
 The super wonderful Andrew Boulton recently shared this ad from The Collective on LinkedIn:
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-01.webp' | relative_url }})
+![LinkedIn post showing a billboard reading 'We can't all be overnight oats parents']({{ '/images/blog/overnight-oats-and-not-everyone-needs-01.webp' | relative_url }})
 
 For some people, it hit home and they got it.
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-02.webp' | relative_url }})
+![LinkedIn comment calling the overnight oats billboard comforting and relatable]({{ '/images/blog/overnight-oats-and-not-everyone-needs-02.webp' | relative_url }})
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-03.webp' | relative_url }})
+![LinkedIn comment agreeing with the overnight oats billboard]({{ '/images/blog/overnight-oats-and-not-everyone-needs-03.webp' | relative_url }})
 
 For others, not much.
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-04.webp' | relative_url }})
+![LinkedIn comment saying the overnight oats billboard idea could be clearer]({{ '/images/blog/overnight-oats-and-not-everyone-needs-04.webp' | relative_url }})
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-05.webp' | relative_url }})
+![LinkedIn comment: 'I don't get it']({{ '/images/blog/overnight-oats-and-not-everyone-needs-05.webp' | relative_url }})
 
 Some people were especially adamant it was wrong.
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-06.webp' | relative_url }})
+![LinkedIn comment saying the billboard is hard to decode while driving]({{ '/images/blog/overnight-oats-and-not-everyone-needs-06.webp' | relative_url }})
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-07.webp' | relative_url }})
+![LinkedIn comment asking what an overnight oat is]({{ '/images/blog/overnight-oats-and-not-everyone-needs-07.webp' | relative_url }})
 
 But besides Graham seeming like a bit of knob, the point here is that your copy doesn’t need to – and I’d argue it shouldn’t – appeal to everyone.
 
 The Collective aimed that a niche audience and – going after British parents, probably low to middle incomes – in my opinion, nailed it.
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-08.webp' | relative_url }})
+![LinkedIn comment debating whether the billboard is the wrong medium]({{ '/images/blog/overnight-oats-and-not-everyone-needs-08.webp' | relative_url }})
 
 For me, the 'overnight oats parents' bit isn't about oats at all, it's a clever jab the relentless trend of social media parents going to great lengths to prepare something for their kids, while most real parents just need to get food in ‘em.
 
@@ -39,7 +41,7 @@ It recognises that we're all doing what we can and giving your kid a pouch of ta
 
 And it says The Collective gets that, a brand instantly recognisable to most parents (like Ella's Kitchen), which means we like them even more.
 
-![]({{ '/images/blog/overnight-oats-and-not-everyone-needs-09.webp' | relative_url }})
+![LinkedIn reply asking if people will get the billboard driving past at 30mph]({{ '/images/blog/overnight-oats-and-not-everyone-needs-09.webp' | relative_url }})
 
 Yes, Graham, the headline alone is enough to trigger those thoughts in the right audience and the branding’s distinct enough to identify them. Is it pulling in shiny new customers who whizz by the ad at 30mph? Probably not. Is it sticking in the mind of every target parent customer who looks at it for a few seconds? Definitely.
 

@@ -1,9 +1,11 @@
 ---
 title: "I ran this through ZeroGPT"
 subtitle: "A really rubbish experiment + wine"
+description: "I’m doing an experiment, right now, right here in the form of these words you’re reading with your very eyeholes at this exact moment in time. In fact you…"
+image: /images/blog/i-ran-this-through-zerogpt-01.webp
 ---
 
-![]({{ '/images/blog/i-ran-this-through-zerogpt-01.webp' | relative_url }})
+![Text reading 'no pic here (god I'm so pretentious at times)']({{ '/images/blog/i-ran-this-through-zerogpt-01.webp' | relative_url }})
 
 I’m doing an experiment, right now, right here in the form of these words you’re reading with your very eyeholes at this exact moment in time. In fact you are the experiment. I’m sitting at my computer with a glass of wine (I won’t lie I may have had several already) and I’m just typing with no idea where this is going to go – and I realise that’s not a particularly exciting experiment but I have a point, which I’ll get to if you just calm down, Terry!
 
@@ -15,13 +17,13 @@ I don’t think people should be using AI for creative words – those are our h
 
 Euurrggh. Sorry, I won’t write that again. Promise. Anyway, we’re at about 600 words so I think that’ll do for an experiment, time to slap this into zerogpt and get my score. Oh, I did say you were the experiment: is this AI? Can you tell? It’s definitely not. Crap, should’ve timelapsed myself writing it, but then I could’ve just timelapsed me sitting here tapping away at my keyboard, occasionally right clicking manoeuvre to fix – fuck, seriously, three times in a row?! – to spell it correctly. My point is that the tells are shit and words are words, and good words come from humans. But so do terrible words – like these, for example – whereas AI sometimes does good words too. Okay, too much wine perhaps. I forgot the main point. Okay, to zerogpt, let’s see.
 
-![]({{ '/images/blog/i-ran-this-through-zerogpt-02.webp' | relative_url }})
+![AI-detector result reading '0% AI GPT – your text is human written']({{ '/images/blog/i-ran-this-through-zerogpt-02.webp' | relative_url }})
 
 0%! Ha, in your face, Mary Shelley! What does AI have to say?
 
-![]({{ '/images/blog/i-ran-this-through-zerogpt-03.webp' | relative_url }})
+![Chat prompt asking whether a piece of text is human or AI written]({{ '/images/blog/i-ran-this-through-zerogpt-03.webp' | relative_url }})
 
-![]({{ '/images/blog/i-ran-this-through-zerogpt-04.webp' | relative_url }})
+![Screenshot of an AI chatbot's answer explaining why a text seems human]({{ '/images/blog/i-ran-this-through-zerogpt-04.webp' | relative_url }})
 
 Rude. Fair, but rude. I fixed most of typos now as well. Damn it.
 

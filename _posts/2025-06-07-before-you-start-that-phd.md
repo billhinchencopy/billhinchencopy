@@ -1,6 +1,7 @@
 ---
 title: "Before you start that PhD"
 subtitle: "If I had the chance to send younger me a few notes before blundering into a PhD, it might go a little something like this."
+description: "If I had the chance to send younger me a few notes before blundering into a PhD, it might go a little something like this."
 ---
 
 ![clear marble on brown rock](https://images.unsplash.com/photo-1564669722947-c89159202d19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxMHx8Y3J5c3RhbCUyMGJhbGx8ZW58MHx8fHwxNzQ5MzgxNDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080)

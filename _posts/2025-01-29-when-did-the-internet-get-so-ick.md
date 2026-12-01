@@ -1,9 +1,11 @@
 ---
 title: "When did the internet get so ick?"
 subtitle: "Maybe it’s an age thing, but I swear this internet was never this gross."
+description: "I was born back in the 80s so I grew up without the internet. When it did slowly arrive by the time I was doing my A-levels at college, it was a clunky slow…"
+image: /images/blog/when-did-the-internet-get-so-ick-01.webp
 ---
 
-![]({{ '/images/blog/when-did-the-internet-get-so-ick-01.webp' | relative_url }})
+![Old dial-up internet connection animation]({{ '/images/blog/when-did-the-internet-get-so-ick-01.webp' | relative_url }})
 
 I was born back in the 80s so I grew up without the internet. When it did slowly arrive by the time I was doing my A-levels at college, it was a clunky slow mess. It was a pain in the arse to connect to (“*Muuuuuum, get off the phone, I’m on the internet!*”), everything loaded like it was taking its dying breath and it felt pretty bare. More importantly, it was entirely optional.
 
@@ -17,7 +19,7 @@ Of course, this is rose-tinted but it was still definitely simpler. Fast forward
 
 Shock horror, it’s now a bloated, hyper-commercialised monster that's basically unavoidable. It’s bursting at the seams with thousands of companies and individuals screaming for your attention. Your loyalty. Your CASH. It feels gross. Icky. Every site I go to, every app I use, slaps me in the face with “limited-time offer” or some twat on YouTube yelling, “SMASH THAT LIKE BUTTON” while reeking of desperation. Every first visit is a slog through “Hey, we’re going to track you around the internet – that cool?” *Manage privacy. Accept essential only. Reject. Reject all.*
 
-![]({{ '/images/blog/when-did-the-internet-get-so-ick-02.webp' | relative_url }})
+![A cluttered screen of old internet pop-up ads]({{ '/images/blog/when-did-the-internet-get-so-ick-02.webp' | relative_url }})
 
 Even places that used to feel ad-free and pure have sold their souls. You go to read a recipe, and – assuming you get through the autobiography – it’s hidden under a wall of pop-ups and autoplaying videos. Same with gaming sites that were once home for nerds everywhere. Trying to enjoy the internet now feels like walking through a shopping centre where salespeople stalk you with megaphones screaming “BUY BUY BUY! DON’T FORGET ME OR WHAT YOU WERE LOOKING AT *(Because we won’t…)*!”.
 

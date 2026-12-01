@@ -1,6 +1,8 @@
 ---
 title: "Raise your damn rates"
 subtitle: "Because you're so worth it"
+description: "But you need to raise your rates. Every year. Ah ah ah – every, damn, year."
+image: /images/blog/raise-your-damn-rates-01.webp
 ---
 
 It’s awkward.
@@ -39,7 +41,7 @@ As a freelancer, you cut out all the middle folk. YOU ARE THE CREATOR!
 
 [ProCopywriters say the average rate is £433 so start there](https://www.procopywriters.co.uk/wp-content/uploads/2023/06/ProCopywriters-Survey-2023-1.pdf).
 
-![]({{ '/images/blog/raise-your-damn-rates-01.webp' | relative_url }})
+![Chart of average copywriter day rates: £433 in 2023, £387 in 2021, £379 in 2020]({{ '/images/blog/raise-your-damn-rates-01.webp' | relative_url }})
 
 Are you experienced? Specialised? Focussed to the n-th degree on something? Then adjust your rates accordingly. Specialist knowledge and experience really is valuable.
 
@@ -86,7 +88,7 @@ You’re worth a lot more than whatever you think your equivalent salary would b
 
 Get on that, you beautiful sausage.
 
-![]({{ '/images/blog/raise-your-damn-rates-02.webp' | relative_url }})
+![A bearded man in a suit with arms spread as banknotes rain down]({{ '/images/blog/raise-your-damn-rates-02.webp' | relative_url }})
 
 ---
 

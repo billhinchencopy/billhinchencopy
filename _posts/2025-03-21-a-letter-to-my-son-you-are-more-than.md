@@ -1,9 +1,11 @@
 ---
 title: "A letter to my son: you are more than your penis"
 subtitle: "Emotions, chivalry, happiness – it doesn’t need to be complicated."
+description: "In a few years’ time, you’ll be less dependent on us and you’ll start to figure things out for yourself. Things like what it is to be you. As a boy and, one…"
+image: /images/blog/a-letter-to-my-son-you-are-more-than-01.webp
 ---
 
-![]({{ '/images/blog/a-letter-to-my-son-you-are-more-than-01.webp' | relative_url }})
+![Black and white photo of an adult and child on a wide beach]({{ '/images/blog/a-letter-to-my-son-you-are-more-than-01.webp' | relative_url }})
 
 Hey son,
 

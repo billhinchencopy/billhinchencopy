@@ -1,6 +1,8 @@
 ---
 title: "The reason I’m a terrible copywriter"
 subtitle: "And I think it’s too late to change"
+description: "I just don’t. I have not a single hoot to give about whether or not the ad actually affects sales. And copywriting is supposed to be about selling, right?…"
+image: /images/blog/the-reason-im-a-terrible-copywriter-01.webp
 ---
 
 I don’t care if the thing sells.
@@ -19,7 +21,7 @@ But was the copy clever? Did it tease a wry chuckle from my lips? Did it make me
 
 Look at this I found yesterday – I don’t even like Pot Noodle.
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-01.webp' | relative_url }})
+![Pot Noodle lid reading 'Less time cooking, more time chasing your dreams']({{ '/images/blog/the-reason-im-a-terrible-copywriter-01.webp' | relative_url }})
 
 I won’t do anything because of this. But it’s a fun little line inside a lid. It says they know what they’re about. It’s a little nod to all the ‘find your truth’ nonsense out there. They know no one’s spending more time chasing dreasm now they’ve freed some some cooking time. It’s funny. It’s self-aware. Yes, please.
 
@@ -27,7 +29,7 @@ Did it reinforce brand values or put the brand top of mind? I couldn’t care le
 
 I want copy that’s smart. That’s all.
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-02.webp' | relative_url }})
+![Minimal Adidas ad reading 'BYE']({{ '/images/blog/the-reason-im-a-terrible-copywriter-02.webp' | relative_url }})
 
 The practicalities of marketing and the formulaic bullshit way people talk about it make me feel a little queasy, I’m not gonna lie. Metrics. ROI. Conversions. CPC. CTAs. Values. Pillars. Personas. Content. Verticals. Nurture. PERFORMAAAAAANCE!
 
@@ -37,7 +39,7 @@ The practicalities of marketing and the formulaic bullshit way people talk about
 
 Give me an elegant string of words.
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-03.webp' | relative_url }})
+![Classic Volkswagen Beetle print ad with the headline 'Lemon.']({{ '/images/blog/the-reason-im-a-terrible-copywriter-03.webp' | relative_url }})
 
 A great idea.
 
@@ -49,11 +51,11 @@ The emotional nudge.
 
 Little moments of being seen.
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-06.webp' | relative_url }})
+![Bookshop table sign reading 'Books we pretend we've read']({{ '/images/blog/the-reason-im-a-terrible-copywriter-06.webp' | relative_url }})
 
 Even a cheap laugh.
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-07.webp' | relative_url }})
+![Durex ad: 'The difference between Who's your daddy? and Who's the daddy?']({{ '/images/blog/the-reason-im-a-terrible-copywriter-07.webp' | relative_url }})
 
 Give me those things and stick the rest up your arse.
 
@@ -67,7 +69,7 @@ That is why I’m a terrible copywriter.
 
 ---
 
-![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-08.webp' | relative_url }})
+![Line drawing of a bearded surfer holding a surfboard]({{ '/images/blog/the-reason-im-a-terrible-copywriter-08.webp' | relative_url }})
 
 **LICK THE STICK**
 

@@ -1,9 +1,11 @@
 ---
 title: "Write shit (especially if no one reads it)"
 subtitle: "Turbo cliche but I'm several wines deep, so... fuck you"
+description: "Not because it’ll get you followers, or likes, or book deals (lol), or validation from strangers on the interwebs who put inspirational quotes in their bios…"
+image: /images/blog/write-shit-especially-if-no-one-reads-01.webp
 ---
 
-![]({{ '/images/blog/write-shit-especially-if-no-one-reads-01.webp' | relative_url }})
+![Upside-down screenshot of a text editor]({{ '/images/blog/write-shit-especially-if-no-one-reads-01.webp' | relative_url }})
 
 You should write.
 

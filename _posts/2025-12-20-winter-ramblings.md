@@ -1,9 +1,11 @@
 ---
 title: "Winter ramblings"
 subtitle: "This week, I’ve been writing down random thoughts as they occur to me. No idea how this is going to go."
+description: "This week, I’ve been writing down random thoughts as they occur to me. No idea how this is going to go."
+image: /images/blog/winter-ramblings-01.webp
 ---
 
-![]({{ '/images/blog/winter-ramblings-01.webp' | relative_url }})
+![Two crows on a telephone wire]({{ '/images/blog/winter-ramblings-01.webp' | relative_url }})
 
 ## Humbug
 

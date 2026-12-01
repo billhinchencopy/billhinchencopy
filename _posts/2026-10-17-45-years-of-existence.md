@@ -1,6 +1,8 @@
 ---
 title: "45 years of existence"
 subtitle: "Some things I now think – not necessarily interesting things."
+description: "So, I turned 45 recently and usually I don’t give a hoot about the whole march of time thing but ‘almost half a century of living’ is a milestone that now…"
+image: /images/blog/45-years-of-existence-01.webp
 ---
 
 So, I turned 45 recently and usually I don’t give a hoot about the whole march of time thing but ‘almost half a century of living’ is a milestone that now feels within touching distance and so it had me thinking about some things. And in the spirit of blogging, I’m forcing it upon your eyeholes. Please look away at any point.

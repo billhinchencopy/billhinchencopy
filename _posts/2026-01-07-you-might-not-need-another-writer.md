@@ -1,6 +1,8 @@
 ---
 title: "You might not need another writer"
 subtitle: "Maybe you need a thinker – that seems in short supply right now."
+description: "You already know I’m a science writer, that bit’s not exactly a secret. But lately I’ve been realising that what people often need from me has very little to…"
+image: /images/blog/you-might-not-need-another-writer-01.webp
 ---
 
 You already know I’m a science writer, that bit’s not exactly a secret. But lately I’ve been realising that what people often need from me has very little to do with writing words from scratch.
@@ -27,6 +29,6 @@ So, if what you need right now is a delightful bearded bloke to make sense of a 
 
 Then you can hand it all back to your internal team or second-favourite writer (because obviously I’m your fave) and carry on.
 
-![]({{ '/images/blog/you-might-not-need-another-writer-01.webp' | relative_url }})
+![White billmoji logo on an orange background]({{ '/images/blog/you-might-not-need-another-writer-01.webp' | relative_url }})
 
 ---

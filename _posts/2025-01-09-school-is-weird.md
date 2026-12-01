@@ -1,9 +1,11 @@
 ---
 title: "School is weird"
 subtitle: "They deserve more than being obedient worker bees."
+description: "I’ve written before about how school is too much – five days a week for a massive slab of your life in what is mostly glorified childcare – but the more I…"
+image: /images/blog/school-is-weird-01.webp
 ---
 
-![]({{ '/images/blog/school-is-weird-01.webp' | relative_url }})
+![Close-up of a honeybee]({{ '/images/blog/school-is-weird-01.webp' | relative_url }})
 
 I’ve written before about how [school is too much]({{ '/blog/school-is-too-much' | relative_url }}) – five days a week for a massive slab of your life in what is mostly glorified childcare – but the more I send my son off to school, the weirder it seems.
 

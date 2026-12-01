@@ -1,9 +1,11 @@
 ---
 title: "Why your toddler doesn’t appreciate a stunning vista"
 subtitle: "Its obvious if you think about it."
+description: "You want to give them a life-changing experience but all they want is to poke worms with a stick"
+image: /images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-01.webp
 ---
 
-![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-01.webp' | relative_url }})
+![An adult lifting a child into the air on a beach]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-01.webp' | relative_url }})
 
 I actually wrote several titles for this:
 
@@ -31,7 +33,7 @@ Yeah, none of that happened. None of it.
 
 Okay, well, we did have one incident: the eight-minute bus ride from the long-stay airport car park to the actual airport. That bumpy little adventure was apparently tantamount to torture and it had the screams and tears to match. Obviously. But afterwards, it was all sorts of easy. Suck it, brain.
 
-![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-02.webp' | relative_url }})
+![A small sailing boat on a calm sea under a blue sky]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-02.webp' | relative_url }})
 
 ## Cheers Steve
 
@@ -87,7 +89,7 @@ So, there we all were. Stood on an empty beach looking at the most gorgeous view
 
 Toddlers do not appreciate that stunning vista because they have no reference points. Nothing to compare it to. For him, running up to the sea and throwing rocks at the receding waves was as good as it gets. Everything else was unimaginable. Irrelevant. Pretty fucking boring.
 
-![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-03.webp' | relative_url }})
+![A man and a child crouching at the water's edge watching a seagull]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-03.webp' | relative_url }})
 
 ## Not about you
 
@@ -101,4 +103,4 @@ As soon as we stopped trying to fit things into how we expected or wanted them t
 
 Stop trying to fit your toddler into your holiday. It’s their holiday now. Enjoy that. Leave gorgeous vistas as gorgeous backdrops. Sand castles and iPads are king.
 
-![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-04.webp' | relative_url }})
+![A parent and child playing on a sandy beach below a headland]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-04.webp' | relative_url }})

@@ -1,9 +1,11 @@
 ---
 title: "The mundane stuff that brings me joy right now"
 subtitle: "A little break from being a miserable fuck"
+description: "Let me know what little things are bringing you joy. Not in a weird ‘engagement’ way – I’m just nosy and wanna know what odd shit you like."
+image: /images/blog/the-mundane-stuff-that-brings-me-01.webp
 ---
 
-![]({{ '/images/blog/the-mundane-stuff-that-brings-me-01.webp' | relative_url }})
+![A rocky coastline under a deep blue sky]({{ '/images/blog/the-mundane-stuff-that-brings-me-01.webp' | relative_url }})
 
 *Coastal hike where the kids ran off on their own for a mini adventure. Great ‘independent stuff’ for them, mini heart attack for us when we couldn’t find ‘em. They’d made it back to the car and were waiting for us.*
 

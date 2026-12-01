@@ -1,11 +1,13 @@
 ---
 title: "Just make the decision"
 subtitle: "Do the stuff and see what happens – you have the time"
+description: "People have been asking me for advice on a lot of stuff lately. Life stuff, I mean. One of the weird things about growing up is never really feeling grown…"
+image: /images/blog/just-make-the-decision-01.webp
 ---
 
 People have been asking me for advice on a lot of stuff lately. Life stuff, I mean. One of the weird things about growing up is never really feeling grown up. I’m forever that wannabe goth kid bumbling through things. And to be honest, I’m still that kid but with less eyeliner and more grey hair (but I’m still listening to Placebo and Slipknot and even a spot of Flyleaf now and then).
 
-![]({{ '/images/blog/just-make-the-decision-01.webp' | relative_url }})
+![A man with arms folded on a rooftop]({{ '/images/blog/just-make-the-decision-01.webp' | relative_url }})
 
 *Moody me, circa 2001*
 

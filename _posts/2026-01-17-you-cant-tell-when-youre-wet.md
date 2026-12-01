@@ -1,9 +1,11 @@
 ---
 title: "You can't tell when you're wet"
 subtitle: "No I haven't started writing for PornHub – this is science!"
+description: "You stick your hand in a glass of water – wet. You paddle in the sea – wet. You feel laundry hanging on the dryer and ask, “Hmmm… is that just cold or still…"
+image: /images/blog/you-cant-tell-when-youre-wet-01.webp
 ---
 
-![]({{ '/images/blog/you-cant-tell-when-youre-wet-01.webp' | relative_url }})
+![Close-up of variegated leaves]({{ '/images/blog/you-cant-tell-when-youre-wet-01.webp' | relative_url }})
 
 *A wet bush.*
 

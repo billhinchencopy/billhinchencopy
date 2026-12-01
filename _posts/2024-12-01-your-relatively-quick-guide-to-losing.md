@@ -1,11 +1,13 @@
 ---
 title: "Your relatively quick guide to losing weight and getting strong like ox"
 subtitle: "The guide's short but dropping 20kg was slow AF – there are no quick fixes."
+description: "I went from 107kg at my heaviest down 85kg over the better part of two years. My strength also went way down initially, but slowly it came back. However, my…"
+image: /images/blog/your-relatively-quick-guide-to-losing-01.webp
 ---
 
 I went from 107kg at my heaviest down 85kg over the better part of two years. My strength also went way down initially, but slowly it came back. However, my bodyweight-to-lift ratios got better, and in some cases, better. Okay, so what did I do?
 
-![]({{ '/images/blog/your-relatively-quick-guide-to-losing-01.webp' | relative_url }})
+![Before and after photos of a bearded man's body after strength training]({{ '/images/blog/your-relatively-quick-guide-to-losing-01.webp' | relative_url }})
 
 *Biggest to a year after dieting and CrossFit (yes, I got also my tattoo redone  –  complete blast-over!)*
 
@@ -45,7 +47,7 @@ At 107kg I mainly powerlifted. Nothing crazy but to give you an idea, I hit a 25
 
 - I started doing CompTrain CrossFit, on my own, 5 days per week and tried to never miss a session
 
-![]({{ '/images/blog/your-relatively-quick-guide-to-losing-02.webp' | relative_url }})
+![A man lying exhausted on a gym floor next to a skipping rope]({{ '/images/blog/your-relatively-quick-guide-to-losing-02.webp' | relative_url }})
 
 *Obligatory post-CrossFit position*
 
@@ -57,7 +59,7 @@ At 107kg I mainly powerlifted. Nothing crazy but to give you an idea, I hit a 25
 - I also did [Pliability](https://pliability.com) (used to be called ROMWoD) every damn day . It’s like stretching meets yin yoga without the woo bullshit.  I don’t think this improved my flexibility too much, but I loved it for the state of mind and reocvery aspects that it gave me, and I still do it now
 - I still train fasted as I find lifting after food just makes me feel queasy
 
-![]({{ '/images/blog/your-relatively-quick-guide-to-losing-03.webp' | relative_url }})
+![Before and after photos of a tattooed bearded man after strength training]({{ '/images/blog/your-relatively-quick-guide-to-losing-03.webp' | relative_url }})
 
 *From chonk to my thiccer 90kg*
 

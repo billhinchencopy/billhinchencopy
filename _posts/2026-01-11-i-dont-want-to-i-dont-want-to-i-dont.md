@@ -1,9 +1,11 @@
 ---
 title: "I don't want to I don't want to I don't want to"
 subtitle: "I really don't want to"
+description: "I don’t want to go to work, I don’t want to be at work, I don’t want to think about work or reply to things about work or pretend that work matters enough to…"
+image: /images/blog/i-dont-want-to-i-dont-want-to-i-dont-01.webp
 ---
 
-![]({{ '/images/blog/i-dont-want-to-i-dont-want-to-i-dont-01.webp' | relative_url }})
+![A surfer carrying a board along a sandy beach]({{ '/images/blog/i-dont-want-to-i-dont-want-to-i-dont-01.webp' | relative_url }})
 
 I don’t want to go to work, I don’t want to be at work, I don’t want to think about work or reply to things about work or pretend that work matters enough to be something I should have an opinion about.
 

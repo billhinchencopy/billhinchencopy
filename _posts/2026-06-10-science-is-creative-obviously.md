@@ -1,5 +1,6 @@
 ---
 title: "Science is creative, obviously"
+description: "Science is creative. I don’t mean in the “I made a mood board and have you seen my new beret?” way, although honestly some scientists do dress like art…"
 ---
 
 ![person holding click pen](https://images.unsplash.com/photo-1461344577544-4e5dc9487184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHw5fHxtZXNzeSUyMHBhaW50fGVufDB8fHx8MTc4MTA3ODAyMXww&ixlib=rb-4.1.0&q=80&w=1080)

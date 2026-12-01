@@ -1,6 +1,8 @@
 ---
 title: "You gotta be fine failing"
 subtitle: "Because trying to outrun the inevitable is gonna suck real hard"
+description: "I’ve been thinking about failing, and I’ve come to the not-very-original thought that it's essential you can fail. And fail well. I'm going to call \"failing…"
+image: /images/blog/you-gotta-be-fine-failing-01.webp
 ---
 
 ![3 glorious hot dogs on a pile of chilli about to feed a very hungry studnet]({{ '/images/blog/you-gotta-be-fine-failing-01.webp' | relative_url }})
@@ -23,7 +25,7 @@ But we have to. From time to time we all fail – it's inevitable. Sometimes it'
 
 It humbles us. It grounds us. It teaches us that we don't always have control over an outcome (I HAD to be in that pub...). It reminds us that even if we work our tits off, sometimes we fail.
 
-![]({{ '/images/blog/you-gotta-be-fine-failing-02.webp' | relative_url }})
+![A young man in a red T-shirt sitting at a table]({{ '/images/blog/you-gotta-be-fine-failing-02.webp' | relative_url }})
 
 *“Shall I go home and read stuff? Naaaaahhh”*
 

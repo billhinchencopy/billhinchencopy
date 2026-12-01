@@ -1,9 +1,11 @@
 ---
 title: "People don't want genius"
 subtitle: "At least not when it comes to mass appeal."
+description: "I’ve said it before and I’ll say it again: for people en masse, brilliant isn’t necessary. Just fine will do."
+image: /images/blog/people-dont-want-genius-01.webp
 ---
 
-![]({{ '/images/blog/people-dont-want-genius-01.webp' | relative_url }})
+![News headline: 'Author admits she used ChatGPT to write parts of prize-winning novel']({{ '/images/blog/people-dont-want-genius-01.webp' | relative_url }})
 
 I’ve said it before and I’ll say it again: for people en masse, brilliant isn’t necessary. Just fine will do.
 

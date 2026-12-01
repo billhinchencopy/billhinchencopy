@@ -1,6 +1,7 @@
 ---
 title: "You don’t need to give a shit"
 subtitle: "You just need to manipulate well when you write copy."
+description: "You don’t have to be “passionate” about the things you write about. I appreciate this rant has been inspired by LinkedIn bulllshit as I spend too much tome…"
 ---
 
 “You need to be passionate about…”

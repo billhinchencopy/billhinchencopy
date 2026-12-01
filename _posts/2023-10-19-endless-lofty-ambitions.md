@@ -1,6 +1,8 @@
 ---
 title: "Endless ambitions"
 subtitle: "Things I’ve always wanted to do but have never quite gotten around to due to mega laziness, terror, a complete lack of skill or plain old reality."
+description: "Things I’ve always wanted to do but have never quite gotten around to due to mega laziness, terror, a complete lack of skill or plain old reality."
+image: /images/blog/endless-lofty-ambitions-01.webp
 ---
 
 Do have those things that you’ve always wanted to do, but just never gotten around to? Yeah, me too. I have loads. Too many. Like, waaaaaay too many!
@@ -11,7 +13,7 @@ Let’s just get into it.
 
 As a biologist, I’ve always been in awe of physicists and mathematicians. I would love to be able to do real maths; I mean, sit-down-and-ponder-a-set-of-equations good at maths. Me and Feynman, just chatting sums.
 
-![]({{ '/images/blog/endless-lofty-ambitions-01.webp' | relative_url }})
+![A woman looking confused in front of overlaid maths equations (meme)]({{ '/images/blog/endless-lofty-ambitions-01.webp' | relative_url }})
 
 ## **Speak another language**
 
@@ -29,7 +31,7 @@ Just like Michelangelo. No point aiming low. The Italian dude, not the turtle.
 
 Much like doing hard sums, I’d like to be able to pour over pages of code. And of course to be staring at a terminal, watching code whizz by as I hack something or other, listening to obligatory metal or techno music.
 
-![]({{ '/images/blog/endless-lofty-ambitions-02.webp' | relative_url }})
+![A hooded man typing at a laptop in the dark]({{ '/images/blog/endless-lofty-ambitions-02.webp' | relative_url }})
 
 ## **Be obnoxiously strong**
 
@@ -43,7 +45,7 @@ With a broad and advanced enough knowledge to see me through a round of Universi
 
 Because Frasier.
 
-![]({{ '/images/blog/endless-lofty-ambitions-03.webp' | relative_url }})
+![A man in a shirt and tie looking smug]({{ '/images/blog/endless-lofty-ambitions-03.webp' | relative_url }})
 
 ## **See more world**
 
@@ -63,7 +65,7 @@ Or any other sort of heroic moment from movies. Seems cool.
 
 I go between wanting to be a hard-as-nails bare-knuckle champ, and a Crouching Tiger-sort of martial artist. Fantasy dilemmas are tough.
 
-![]({{ '/images/blog/endless-lofty-ambitions-04.webp' | relative_url }})
+![A shirtless, bruised man standing in a fight ring]({{ '/images/blog/endless-lofty-ambitions-04.webp' | relative_url }})
 
 ## **Write a novel**
 
@@ -77,7 +79,7 @@ Eddie Vedder will do nicely.
 
 Straight up object to a long-established scientific theory. Have a ton of supporting evidence. Engage in a bitter debate about it for years. Maybe even be proven right.
 
-![]({{ '/images/blog/endless-lofty-ambitions-05.webp' | relative_url }})
+![Cartoon fish customers in an underwater restaurant]({{ '/images/blog/endless-lofty-ambitions-05.webp' | relative_url }})
 
 ## **Advance a field**
 
@@ -91,7 +93,7 @@ With my own hands! By the sea. Something simple.
 
 And just live in the wild for a few years. Work on my beard and wildlife skills.
 
-![]({{ '/images/blog/endless-lofty-ambitions-06.webp' | relative_url }})
+![A man digging outdoors with the caption 'It's called the ground when it's outside']({{ '/images/blog/endless-lofty-ambitions-06.webp' | relative_url }})
 
 ## **Teach**
 
@@ -109,7 +111,7 @@ A little grumpy. Super cool.
 
 No more lists. No more superficial ambitions. Just be. Mmmm.
 
-![]({{ '/images/blog/endless-lofty-ambitions-07.webp' | relative_url }})
+![A person sitting alone in a sunny woodland clearing]({{ '/images/blog/endless-lofty-ambitions-07.webp' | relative_url }})
 
 ---
 

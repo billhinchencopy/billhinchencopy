@@ -1,9 +1,11 @@
 ---
 title: "Science writing jobs: the good, the bad and the bloody awful"
 subtitle: "Wondering where to start when looking for the start in science writing?"
+description: "There is no shortage of us scientist types who reach a certain stage in our research career and go, “PLEASE! NO MORE PIPETTES! NO MORE! I WANT OUT!” before…"
+image: /images/blog/science-writing-jobs-the-good-the-bad7e41141b5e5-01.webp
 ---
 
-![]({{ '/images/blog/science-writing-jobs-the-good-the-bad7e41141b5e5-01.webp' | relative_url }})
+![An open-plan office with rows of desks and monitors]({{ '/images/blog/science-writing-jobs-the-good-the-bad7e41141b5e5-01.webp' | relative_url }})
 
 *(office life… \*cries in corporate bizness\*)*
 

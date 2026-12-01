@@ -1,9 +1,11 @@
 ---
 title: "Is it ADHD or society?"
 subtitle: "Maybe they’re born with it. Maybe it’s just a shit load of unrealistic expectations. Either way, there’s a circular problem in this whole thing. Oh and labels!"
+description: "Maybe they’re born with it. Maybe it’s just a shit load of unrealistic expectations. Either way, there’s a circular problem in this whole thing. Oh and labels!"
+image: /images/blog/is-it-adhd-or-society-01.webp
 ---
 
-![]({{ '/images/blog/is-it-adhd-or-society-01.webp' | relative_url }})
+![Quiz-show meme: 'My ADHD' choosing how to have a conversation]({{ '/images/blog/is-it-adhd-or-society-01.webp' | relative_url }})
 
 Ah, ADHD… our new favourite personality sticker you can slap on to explain why you can’t stick to a deadline or, I don’t know, why you totally forgot about your mate’s birthday yet again. I’m at the point where I’d quite like a social filter that removes posts where yet another person lists all ways their ‘ADHD brain’ makes things so difficult for them.
 

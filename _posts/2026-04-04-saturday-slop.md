@@ -1,6 +1,8 @@
 ---
 title: "Saturday  slop"
 subtitle: "No not AI, just things straight from my brain, forced onto your screen."
+description: "Good morning, everyone. Look, I appreciate the past few posts have been pretty full on, but I’ve had a bunch of stuff about society and AI and an industrial…"
+image: /images/blog/saturday-slop-01.webp
 ---
 
 ![a close up of a cat laying on a bed](https://images.unsplash.com/photo-1645089049127-eb12c9b7179a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwyOXx8bGF6eXxlbnwwfHx8fDE3NzUyNTg3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080)
@@ -27,7 +29,7 @@ The point is, I need to get better at making it clear that I’m [more than just
 
 ## 3. Gotta get more science out there
 
-![]({{ '/images/blog/saturday-slop-01.webp' | relative_url }})
+![Screenshot of a social media post questioning the moon landings]({{ '/images/blog/saturday-slop-01.webp' | relative_url }})
 
 Finally got around to looking at the [Public Attitudes to Science report](https://pas.ipsos.com/).  
   
@@ -72,7 +74,7 @@ Everyone has to get way more comfortable with uncertainty. And that goes for pre
 
 I’ve been trying to read the Horus Heresy books for ages now, but after 24 books, I can conclude that this series and the writing is a steaming pile of shit. Sorry. Yeah, there are some standout moments (Thousand Sons, anything by ADB) but overall, turbo crap. I’m just not about powering through because the world is so bloody cool and I’m not judging anyone who loves the stories. But for me, the words are pants are I will not have them in my eyes anymore.
 
-![]({{ '/images/blog/saturday-slop-02.webp' | relative_url }})
+![Cover of 'Beyond Weird' by Philip Ball]({{ '/images/blog/saturday-slop-02.webp' | relative_url }})
 
 Thankfully, I’ve lined up and assortment of grimdark fiction to get through and scratch that itch, I’ve got the new Dungeon Crawler Carl on preorder and I sent off for a little something on quantum physics because hey, I’m still a massive science dork and I just have way more questions than I do anything even vaguely looking like an answer. I blame Sabine for this as I’m always left with a whisper “Ahhhh I think I get it!” followed by “Wait, what, hold on…”
 

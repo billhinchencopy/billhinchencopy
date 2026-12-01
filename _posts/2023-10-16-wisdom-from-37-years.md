@@ -1,6 +1,8 @@
 ---
 title: "Wisdom from 42 years"
 subtitle: "A rambling and tremendously insightful list of realisations I’ve come to over nearly four decades that you should definitely read."
+description: "A rambling and tremendously insightful list of realisations I’ve come to over nearly four decades that you should definitely read."
+image: /images/blog/wisdom-from-37-years-01.webp
 ---
 
 ![Hairy grump man frowning in the rain because kids are probably on his lawn]({{ '/images/blog/wisdom-from-37-years-01.webp' | relative_url }})

@@ -1,6 +1,7 @@
 ---
 title: "Lifting slowly"
 subtitle: "Because going hard at 43 hurts."
+description: "I just fucked my knee up in the gym. Again. Had to pack up and go. I was in the middle of a set of clean and jerks and then CRUNK, shooting but familiar knee…"
 ---
 
 I just fucked my knee up in the gym. Again. Had to pack up and go. I was in the middle of a set of clean and jerks and then *CRUNK*, shooting but familiar knee pain.

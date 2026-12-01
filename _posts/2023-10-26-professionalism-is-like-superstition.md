@@ -1,6 +1,8 @@
 ---
 title: "Professionalism is like superstition"
 subtitle: "We made it up and it's stupid."
+description: "You may have seen me complain on LinkedIn recently about businesses being scaredy cats when it comes to just being honest. Being unplanned. Being human. And…"
+image: /images/blog/professionalism-is-like-superstition-01.webp
 ---
 
 You may have seen me complain on LinkedIn recently about businesses being scaredy cats when it comes to just being honest. Being unplanned. Being human. And I think a lot of that comes down to them being so used to doing things a certain way, the ‘professional’ way, for so bloody long.
@@ -47,7 +49,7 @@ Or your weird superstitions.
 
 Or your prejudices.
 
-![]({{ '/images/blog/professionalism-is-like-superstition-01.webp' | relative_url }})
+![A bearded man giving the middle finger to the camera]({{ '/images/blog/professionalism-is-like-superstition-01.webp' | relative_url }})
 
 ---
 

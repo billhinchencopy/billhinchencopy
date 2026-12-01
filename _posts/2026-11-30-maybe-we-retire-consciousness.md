@@ -1,6 +1,7 @@
 ---
 title: "Maybe we retire “consciousness”"
 subtitle: "because it’s a rubbish verdict and only occasionally a useful label."
+description: "Just took a break from work and used my allotted eating time (which is a surprisingly big window) to watch a TED Talk from Anil Seth, who’s spent nearly 30…"
 ---
 
 Just took a break from work and used my allotted eating time (which is a surprisingly big window) to watch a TED Talk from Anil Seth, who’s spent nearly 30 years studying consciousness, so he definitely knows what he’s talking about. I think Seth’s brilliant – I’m reading *Being You* right now – and the whole topic twists my mind grapes in the best way. Throw in all the AI is/isn’t conscious stuff and my mind grapes are sopping wet. Seth says conscious AI is “*vanishingly unlikely*”. And, like Columbo about to turn and walk away from the bloke who definitely murdered Old Lady Jessica in the library, there’s just one more thing I can’t get over: we can’t really say what consciousness is, yet we’re remarkably quick to say who and what’s got it.

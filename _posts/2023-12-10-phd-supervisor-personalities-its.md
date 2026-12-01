@@ -1,6 +1,7 @@
 ---
 title: "PhD supervisor personalities – it's a mad mix"
 subtitle: "From wandering terror to best buddy, PhD supervisors come in an impressive range."
+description: "One of the reasons I wanted to go down the PhD route – other than having no idea what to do with my life and really only wanting to be left alone to do…"
 ---
 
 ![assorted-color of fruits and vegetables](https://images.unsplash.com/photo-1556559214-9d7db920d2eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwyMnx8ZGlmZmVyZW50JTIwZnJ1aXRzfGVufDB8fHx8MTc4MDk5Mjg2MHww&ixlib=rb-4.1.0&q=80&w=1080)

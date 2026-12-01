@@ -1,9 +1,11 @@
 ---
 title: "My great big illogical hard-on for academia"
 subtitle: "A rose-tinted ode to the esoteric"
+description: "Growing up, there were only two things I wanted to be: an artist or a scientist. I spent way too much time sitting alone sketching anything and everything or…"
+image: /images/blog/the-great-big-illogical-hard-on-i-have-for-academia-01.webp
 ---
 
-![]({{ '/images/blog/the-great-big-illogical-hard-on-i-have-for-academia-01.webp' | relative_url }})
+![Black and white photo of a person walking past old college buildings]({{ '/images/blog/the-great-big-illogical-hard-on-i-have-for-academia-01.webp' | relative_url }})
 
 Growing up, there were only two things I wanted to be: an artist or a scientist. I spent way too much time sitting alone sketching anything and everything or reading about science and philosophy in some library, my room, or a park bench in the evening when I took a good punt at being a goth for a while (which prompted my Dad to once ask me, “Are you gay now?”).
 

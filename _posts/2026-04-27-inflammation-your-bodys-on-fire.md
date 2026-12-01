@@ -1,6 +1,7 @@
 ---
 title: "Inflammation: your body’s on fire"
 subtitle: "But it’s kind of supposed to be so relax and save your money."
+description: "Inflammation is going to kill you. At least, that’s the current theory. Well, I mean it’s the current marketing angle plastered all over social media.…"
 ---
 
 ![person standing in front of fire during night time](https://images.unsplash.com/photo-1483917841983-f83104f9ffa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxfHxvbiUyMGZpcmV8ZW58MHx8fHwxNzc3MjkxODUzfDA&ixlib=rb-4.1.0&q=80&w=1080)

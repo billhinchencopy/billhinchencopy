@@ -1,9 +1,11 @@
 ---
 title: "Three things marketers need to bin"
 subtitle: "Stop doing crap because you've always crap"
+description: "Marketing and advertising seem stuck in the past. And not the good romantic past you get all rose-tinted nostalgic about, but the crusty old grey past where…"
+image: /images/blog/three-things-marketers-need-to-bin-01.webp
 ---
 
-![]({{ '/images/blog/three-things-marketers-need-to-bin-01.webp' | relative_url }})
+![A row of colourful recycling bins by a wet road]({{ '/images/blog/three-things-marketers-need-to-bin-01.webp' | relative_url }})
 
 *Photo by [Christian Wiediger](https://unsplash.com/@christianw?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash) on [Unsplash](https://unsplash.com/photos/photo-of-four-assorted-color-compost-pits-near-empty-road-v3lA7GROOHg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)*
 
@@ -27,7 +29,7 @@ I’ve been telling clients this for years so it was great to see the awesome [L
 
 !["Marketing isn't about selling—it's about building relationships."]({{ '/images/blog/three-things-marketers-need-to-bin-02.webp' | relative_url }})
 
-![Comment]({{ '/images/blog/three-things-marketers-need-to-bin-03.webp' | relative_url }})
+![Screenshot of a LinkedIn comment about brand relationships]({{ '/images/blog/three-things-marketers-need-to-bin-03.webp' | relative_url }})
 
 ## USPs
 

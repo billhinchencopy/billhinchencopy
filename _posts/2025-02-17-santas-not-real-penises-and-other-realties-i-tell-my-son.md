@@ -1,9 +1,11 @@
 ---
 title: "Santa’s not real, penises and other realities I tell my son"
 subtitle: "Just tell 'em how it is."
+description: "Raising a child is an ethical minefield. Bargaining, blackmailing, persuasion, straight-up lying – where are you meant to draw the line of minimal emotional…"
+image: /images/blog/santas-not-real-penises-and-other-realties-i-tell-my-son-01.webp
 ---
 
-![]({{ '/images/blog/santas-not-real-penises-and-other-realties-i-tell-my-son-01.webp' | relative_url }})
+![An old bearded man on the phone looking thoughtful]({{ '/images/blog/santas-not-real-penises-and-other-realties-i-tell-my-son-01.webp' | relative_url }})
 
 *Photo by [Jenna Anderson](https://unsplash.com/photos/h5PWF3X2iTg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/search/photos/santa?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)*
 

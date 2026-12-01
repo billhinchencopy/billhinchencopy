@@ -1,9 +1,11 @@
 ---
 title: "Save our kids from phones"
 subtitle: "Yeah but that’s not really the issue is it?"
+description: "So the government wants to go even further on banning phones from schools, saying you can’t have it on your person at all, in England from September 2027.…"
+image: /images/blog/save-our-kids-from-phones-01.webp
 ---
 
-![]({{ '/images/blog/save-our-kids-from-phones-01.webp' | relative_url }})
+![A school pupil taking a phone out of a pouch]({{ '/images/blog/save-our-kids-from-phones-01.webp' | relative_url }})
 
 *Phone pouch action*
 

@@ -1,9 +1,11 @@
 ---
 title: "Cooking is easy – STFU"
 subtitle: "Yeah you heard. Fine here are some instructions."
+description: "Stop it. Stop complaining you can’t cook. It’s the shittest excuse because it’s so mother fucking simple."
+image: /images/blog/cooking-is-easy-stfu-01.webp
 ---
 
-![]({{ '/images/blog/cooking-is-easy-stfu-01.webp' | relative_url }})
+![A bearded man holding a golf club like a weapon]({{ '/images/blog/cooking-is-easy-stfu-01.webp' | relative_url }})
 
 Stop it. Stop complaining you can’t cook. It’s the shittest excuse because it’s so mother fucking simple.
 
@@ -195,7 +197,7 @@ Always a fave and done in like 15 min.
 12. Side of English mustard
 13. Eat with ***chips*** or asparagus or an egg or whatever
 
-![]({{ '/images/blog/cooking-is-easy-stfu-02.webp' | relative_url }})
+![A plate of steak, mushrooms, chips and greens]({{ '/images/blog/cooking-is-easy-stfu-02.webp' | relative_url }})
 
 ## Chips
 

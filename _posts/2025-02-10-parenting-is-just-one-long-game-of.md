@@ -1,9 +1,11 @@
 ---
 title: "Parenting is just one long game of letting go"
 subtitle: "And that's okay."
+description: "When my son started nursery, he’d stand in my shadow, literally. Clinging on like a tiny, slightly terrified koala. If I moved, he moved. If I so much as…"
+image: /images/blog/parenting-is-just-one-long-game-of-01.webp
 ---
 
-![]({{ '/images/blog/parenting-is-just-one-long-game-of-01.webp' | relative_url }})
+![A person sitting alone on a beach covered in footprints]({{ '/images/blog/parenting-is-just-one-long-game-of-01.webp' | relative_url }})
 
 When my son started nursery, he’d stand in my shadow, literally. Clinging on like a tiny, slightly terrified koala. If I moved, he moved. If I so much as shuffled to the left, he adjusted his grip like I was the last branch on the tree. Cute? Yes. Convenient? Less so, especially when trying to escape without causing a meltdown of apocalyptic proportions.
 

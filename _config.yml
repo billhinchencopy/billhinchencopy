@@ -19,6 +19,17 @@ plugins:
 feed:
   path: blog/feed.xml
 
+twitter:
+  card: summary_large_image
+
+logo: /images/billmoji.png
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/og-default.png
+
 social:
   name: Bill Hinchen
   links:

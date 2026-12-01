@@ -1,11 +1,13 @@
 ---
 title: "Parenting and lying about it"
 subtitle: "A plea to cut the bullshit from the parenting stories we all tell."
+description: "I originally wrote this around 8 years ago. And based on the conversations I have with new parent, it’s still relevant. So, here you go."
+image: /images/blog/parenting-and-lying-about-it-01.webp
 ---
 
 *A plea to cut the bullshit from the parenting stories we all tell.*
 
-![]({{ '/images/blog/parenting-and-lying-about-it-01.webp' | relative_url }})
+![Black and white photo of a bearded man lying next to a baby]({{ '/images/blog/parenting-and-lying-about-it-01.webp' | relative_url }})
 
 I originally wrote this around 8 years ago. And based on the conversations I have with new parent, it’s still relevant. So, here you go.
 

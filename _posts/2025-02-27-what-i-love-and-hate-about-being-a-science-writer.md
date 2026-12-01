@@ -1,9 +1,11 @@
 ---
 title: "What I love and hate about being a science writer"
 subtitle: "I’ve been writing words about science since 2011. Some bits I love, others I hate. So yeah, that’s about the gist of this. Here we go."
+description: "I’ve been writing words about science since 2011. Some bits I love, others I hate. So yeah, that’s about the gist of this. Here we go."
+image: /images/blog/what-i-love-and-hate-about-being-a-science-writer-01.webp
 ---
 
-![]({{ '/images/blog/what-i-love-and-hate-about-being-a-science-writer-01.webp' | relative_url }})
+![Knuckle tattoos reading 'LOVE HATE']({{ '/images/blog/what-i-love-and-hate-about-being-a-science-writer-01.webp' | relative_url }})
 
 ## Subject diversity is awesome
 

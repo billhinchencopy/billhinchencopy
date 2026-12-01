@@ -1,9 +1,11 @@
 ---
 title: "Random end of year ramblings"
 subtitle: "A good old-fashion rant— I mean, ramble"
+description: "Having a crap-ton of extra money lying around should not mean you are able to get a significant head start on those who have had state education. It’s that…"
+image: /images/blog/random-end-of-year-ramblings-01.webp
 ---
 
-![]({{ '/images/blog/random-end-of-year-ramblings-01.webp' | relative_url }})
+![Close-up of a bearded man with a sceptical expression]({{ '/images/blog/random-end-of-year-ramblings-01.webp' | relative_url }})
 
 ## There’s no moral justification for private education
 

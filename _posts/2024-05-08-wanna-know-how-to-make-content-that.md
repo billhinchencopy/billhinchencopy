@@ -1,6 +1,8 @@
 ---
 title: "Wanna know how to make content that isn’t crap?"
 subtitle: "Sure you do"
+description: "Okay, let’s start with not calling it content. It’s such a broad and lazy word because it means everything! Your “We’re excited to announce” posts are…"
+image: /images/blog/wanna-know-how-to-make-content-that-01.webp
 ---
 
 Okay, let’s start with not calling it content. It’s such a broad and lazy word because it means everything! Your “We’re excited to announce” posts are content; your stunning 8-word ad is content; you uncle Jeff’s increasingly angry and almost-certainly racists posts on facebook are content. Specify what you’re talking about.
@@ -9,7 +11,7 @@ Okay, let’s start with not calling it content. It’s such a broad and lazy wo
 
 Forget all the stupid rules and cliches, like blog posts should be X words long, no one reads any more, attention spans are getting shorter, logos should be Y size, never mention “we”, ignore beardy writers telling folk how to write content that isn’t crap… BIN IT ALL! Start from somewhere clean and empty.
 
-![]({{ '/images/blog/wanna-know-how-to-make-content-that-01.webp' | relative_url }})
+![Cartoon unicorn meditating]({{ '/images/blog/wanna-know-how-to-make-content-that-01.webp' | relative_url }})
 
 ## Stand out
 
@@ -21,13 +23,13 @@ Stop trying to be best buds with everyone, sending them ultra personalised and c
 
 Do they need a dehumidifier big enough for a warehouse? Do they need 24/7 customer support but only from a particular specialist? Do they just want to look cooler than all their mates who drive wanky Teslas? Then don’t just tell them how dehumidifiers work, or that customer service is important, or a infographic showing your range of cars. Show them how your dehumidifiers will make even the largest warehouse drier than the Sahara, how Danielle the expert of 10-years will be their personal support rep, and show them how your cars are both more environmentally friendly than Tesla and how the company isn’t run by a morally bankrupt dorky billionaire.
 
-![]({{ '/images/blog/wanna-know-how-to-make-content-that-02.webp' | relative_url }})
+![A man on a TV stage asking 'Did you all think I was going to be a chill, normal dude?']({{ '/images/blog/wanna-know-how-to-make-content-that-02.webp' | relative_url }})
 
 ## No more people pleasing
 
 Speaking of not being best buds, stop trying to please everyone. Your articles, ads, and social posts aren’t for everyone. As soon as you aim for everyone you inevitably fail to attract anyone. Because that stuff is dull AF! Stop creating content for content’s sake and instead make stuff that your customers and potential customers might actually care about. Shocking concept I know.
 
-![]({{ '/images/blog/wanna-know-how-to-make-content-that-03.webp' | relative_url }})
+![A gorilla beating its chest]({{ '/images/blog/wanna-know-how-to-make-content-that-03.webp' | relative_url }})
 
 Okay, off you pop.
 

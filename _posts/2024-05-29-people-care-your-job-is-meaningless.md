@@ -1,6 +1,8 @@
 ---
 title: "People care, your job is meaningless, and free copywriting tips"
 subtitle: "Yeah there's a lot goin gon here but you should read on anyway."
+description: "Maybe it’s the weather, maybe it’s the half-term tension, or maybe it’s the fact that somehow we’re already around halfway through 2024 yet it’s still only…"
+image: /images/blog/people-care-your-job-is-meaningless-01.webp
 ---
 
 Maybe it’s the weather, maybe it’s the half-term tension, or maybe it’s the fact that somehow we’re already around halfway through 2024 yet it’s still only Wednesday, but I have some things I need to ramble about. If you looking for coherent thought, you’re shit out of luck – and what are you even doing here?
@@ -9,7 +11,7 @@ Maybe it’s the weather, maybe it’s the half-term tension, or maybe it’s th
 
 This was inspired by a lovely post from Ant over on LinkedIn:
 
-![]({{ '/images/blog/people-care-your-job-is-meaningless-01.webp' | relative_url }})
+![Screenshot of a LinkedIn post that starts 'Nobody cares about your brand, but you...']({{ '/images/blog/people-care-your-job-is-meaningless-01.webp' | relative_url }})
 
 And I get that. I’ve said before that no one gives a shit about your brand, but I tend to mean a brand’s values and their usually-bullshit grand goals.
 

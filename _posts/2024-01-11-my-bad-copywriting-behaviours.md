@@ -1,9 +1,11 @@
 ---
 title: "My bad copywriting behaviours"
 subtitle: "I know they’re wrong, but, well, here we are."
+description: "This is a big one. I know that copy is only there to convert: to provoke something in someone and get them to convert. Cannes awards are irrelevant if the…"
+image: /images/blog/my-bad-copywriting-behaviours-01.webp
 ---
 
-![]({{ '/images/blog/my-bad-copywriting-behaviours-01.webp' | relative_url }})
+![A bearded man slumped at his desk in front of a computer]({{ '/images/blog/my-bad-copywriting-behaviours-01.webp' | relative_url }})
 
 ## It bums be out my copy isn’t art
 

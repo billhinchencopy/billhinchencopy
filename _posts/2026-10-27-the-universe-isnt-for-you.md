@@ -1,9 +1,11 @@
 ---
 title: "The universe isn’t for you"
 subtitle: "Why god and the puddle that thinks the hole was made for it are silly."
+description: "I was watching Young Sheldon with my son the other day (don’t come at me, I don’t like it either, but he does), and there was this little bit where Sheldon’s…"
+image: /images/blog/the-universe-isnt-for-you-01.webp
 ---
 
-![]({{ '/images/blog/the-universe-isnt-for-you-01.webp' | relative_url }})
+![A boy in a bow tie sitting at a large desk]({{ '/images/blog/the-universe-isnt-for-you-01.webp' | relative_url }})
 
 I was watching Young Sheldon with my son the other day (don’t come at me, I don’t like it either, but he does), and there was this little bit where Sheldon’s mum (devout Christian) is having a bit of a crisis of faith after a 16 year old kid died in a car crash. Sheldon breaks out the fine-tuning argument, saying how if gravity were a little stronger the universe would collapse, but if it was a little weaker stars and planets wouldn’t form, almost like we’re in a perfectly designed bowl of porridge that’s just right for us.
 

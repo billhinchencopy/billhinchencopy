@@ -1,9 +1,11 @@
 ---
 title: "Alternate realities and perfect jobs"
 subtitle: "I might be doing the perfect job, for me already, and I might also be a bit of a terrible person. Who knew?!"
+description: "I might be doing the perfect job, for me already, and I might also be a bit of a terrible person. Who knew?!"
+image: /images/blog/alternate-realities-and-perfect-jobs-01.webp
 ---
 
-![]({{ '/images/blog/alternate-realities-and-perfect-jobs-01.webp' | relative_url }})
+![A fluffy white owl chick perched on a branch]({{ '/images/blog/alternate-realities-and-perfect-jobs-01.webp' | relative_url }})
 
 *This is Gertrude. She’s the grumpy, confused owl who sits on our Christmas tree once we drag her from her resting place in the attic. I relate to Gertrude.*
 

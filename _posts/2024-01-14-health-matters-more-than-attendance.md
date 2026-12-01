@@ -1,17 +1,19 @@
 ---
 title: "Health matters more than attendance"
 subtitle: "Obviously..."
+description: "You’ve probably seen the new Department of Education campaign to boost attendance at school. If not, here are the ads, two for primary, two for secondary:"
+image: /images/blog/health-matters-more-than-attendance-01.webp
 ---
 
 You’ve probably seen the new Department of Education campaign to boost attendance at school. If not, here are the ads, two for primary, two for secondary:
 
-![]({{ '/images/blog/health-matters-more-than-attendance-01.webp' | relative_url }})
+![UK government school attendance poster: 'This morning, he was worried about school... but look at him now!']({{ '/images/blog/health-matters-more-than-attendance-01.webp' | relative_url }})
 
-![]({{ '/images/blog/health-matters-more-than-attendance-02.webp' | relative_url }})
+![UK government school attendance poster: 'This morning, he had a runny nose... but look at him now!']({{ '/images/blog/health-matters-more-than-attendance-02.webp' | relative_url }})
 
-![]({{ '/images/blog/health-matters-more-than-attendance-03.webp' | relative_url }})
+![UK government school attendance poster: 'This morning, she was worried about school... but look at her now!']({{ '/images/blog/health-matters-more-than-attendance-03.webp' | relative_url }})
 
-![]({{ '/images/blog/health-matters-more-than-attendance-04.webp' | relative_url }})
+![UK government school attendance poster: 'This morning, he had a stomach ache... but look at him now!']({{ '/images/blog/health-matters-more-than-attendance-04.webp' | relative_url }})
 
 Fuck this.
 

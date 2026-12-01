@@ -1,6 +1,8 @@
 ---
 title: "Beach words"
 subtitle: "Proper ramblings from the beachside"
+description: "I told you I hate niches. So this has nothing to do with science, or writing, or freelancing, or parenting or anything like that. It’s about sitting on the…"
+image: /images/blog/beach-words-01.webp
 ---
 
 I told you I hate niches. So this has nothing to do with science, or writing, or freelancing, or parenting or anything like that. It’s about sitting on the beach, with a notepad, in the blazing heat, watching people come and go. And it’s poems. I sometimes like to pretend I’m Sylvia Plath or TS Eliot with something to actually say.

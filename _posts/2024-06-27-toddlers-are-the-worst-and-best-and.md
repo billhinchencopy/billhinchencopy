@@ -1,6 +1,8 @@
 ---
 title: "Toddlers are the worst... and best... and worst"
 subtitle: "The ups and downs and ups and downs of parenting an insane tiny human."
+description: "You asked (yes you, Fi :D) and here I am, delivering. Lemme just cast my mind back about five years…"
+image: /images/blog/toddlers-are-the-worst-and-best-and-01.webp
 ---
 
 You asked (yes you, Fi :D) and here I am, delivering. Lemme just cast my mind back about five years…

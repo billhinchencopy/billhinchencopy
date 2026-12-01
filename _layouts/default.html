@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#191919">
 {% seo %}
 {% feed_meta %}
+{% if page.url == "/" %}{% include schema.html %}{% endif %}
 <link rel="icon" type="image/png" href="{{ '/images/favicon.png' | relative_url }}">
 <style>{% include style.css %}</style>
 </head>

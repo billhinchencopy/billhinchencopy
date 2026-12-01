@@ -1,9 +1,11 @@
 ---
 title: "How to live a less shit life"
 subtitle: "Your easy-peasy guide to being happier and healthier"
+description: "Recently, I’ve been giving my 8-year-old son some pearls of ‘wisdom’ that I wish I’d realised sooner and, coupled with reading some truly idiotic posts from…"
+image: /images/blog/how-to-live-a-less-shit-life-01.webp
 ---
 
-![]({{ '/images/blog/how-to-live-a-less-shit-life-01.webp' | relative_url }})
+![A surfer walking along the shore at sunset]({{ '/images/blog/how-to-live-a-less-shit-life-01.webp' | relative_url }})
 
 *Get in the sea. It’s best path to happiness. (Photo by me.)*
 

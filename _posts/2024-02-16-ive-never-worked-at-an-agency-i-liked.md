@@ -1,11 +1,13 @@
 ---
 title: "I've never worked at an agency I liked"
 subtitle: "But good ones do exist (apparently)"
+description: "Science writing and marketing agencies can kinda suck. And I was not prepared for it."
+image: /images/blog/ive-never-worked-at-an-agency-i-liked-01.webp
 ---
 
 Science writing and marketing agencies can kinda suck. And I was not prepared for it.
 
-![]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-01.webp' | relative_url }})
+![A woman in a T-shirt saying 'I'm not as prepared for this as I thought I would be']({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-01.webp' | relative_url }})
 
 Like all good generalisations, this one is broad, sweeping and based on a really small sample size. Three, in fact: I’ve worked at three agencies. And I didn’t enjoy any of them. But there must be good ones out there – Ryan Wallman’s at Wellmark and he’s awesome so I assume that agency must be awesome too. Maybe that’s the only one. Yeah, probably.
 
@@ -79,7 +81,7 @@ If you’d like to read more about the problems associated with ghostwriting in 
 
 If you can’t resolve the dilemmas agency life throws at you, just get out. Find something else – there are plenty of other options. Ultimately, this is a job and throw-away comments like, “That’s just agency life” probably aren’t sufficient justification for being treated like a disposable word monkey.
 
-![]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-06.webp' | relative_url }})
+![A crowned knight shouting 'Run away! Run away!']({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-06.webp' | relative_url }})
 
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "It’s not that big, get over yourself"
 subtitle: "And it doesn't need to be that big either"
+description: "Get your head right out of the sweaty gutter crotch it just flung itself into – this isn’t about meat size. But, while we’re there, much like every sub-6ft…"
+image: /images/blog/its-not-that-big-get-over-yourself-01.webp
 ---
 
-![]({{ '/images/blog/its-not-that-big-get-over-yourself-01.webp' | relative_url }})
+![A bearded man in headphones pressing a finger to his nose]({{ '/images/blog/its-not-that-big-get-over-yourself-01.webp' | relative_url }})
 
 Get your head right out of the sweaty gutter crotch it just flung itself into – this isn’t about meat size. But, while we’re there, much like every sub-6ft guy overestimating his height, your meat almost certainly doesn’t have the dimensions you imagine.
 
