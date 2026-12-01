@@ -7,7 +7,7 @@ lang: en_GB
 timezone: Europe/London
 
 # Your contact address. Every email link on the site uses this one line.
-email: "PUT-YOUR-EMAIL-HERE"
+email: "bill@billhinchencopy.com"
 
 permalink: /blog/:title
 markdown: kramdown
