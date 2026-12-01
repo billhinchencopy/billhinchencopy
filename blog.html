@@ -5,7 +5,7 @@ permalink: /blog/
 description: "Bill Hinchen’s blog: science, writing, AI, and whatever else is annoying him this week."
 ---
 <h1>Blog</h1>
-<p class="lede">Science, writing, AI, and whatever else is bugging me. Usually in that order, occasionally all at once.</p>
+<p class="lede">Science, life, writing, AI, and whatever else is bugging me – usually in that order, occasionally all at once.</p>
 {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
 {% for y in years %}
 <h2>{{ y.name }}</h2>
