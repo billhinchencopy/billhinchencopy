@@ -3,7 +3,7 @@ title: "Positively negative: your philosopy to a better life"
 subtitle: "How blind positivism is going to screw you over."
 ---
 
-![Seneca Was a Man, Not a Sage. Should we trust Seneca as a serious… | by  PocketStoic Staff | PocketStoic | Medium](https://substack-post-media.s3.amazonaws.com/public/images/d962609b-8e0e-4262-9ae0-7cf7f016f989_936x609.png)
+![Seneca Was a Man, Not a Sage. Should we trust Seneca as a serious… | by  PocketStoic Staff | PocketStoic | Medium]({{ '/images/blog/positively-negative-your-philosopy-01.webp' | relative_url }})
 
 *Look at that geezer (it’s Seneca), he don’t give a shit about your positivity.*
 
@@ -68,7 +68,7 @@ Think about what could go wrong
 >
 > *Or, more recently*
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/5e438b5c-057a-410c-8d01-606ce7eca274_600x600.png)
+> ![]({{ '/images/blog/positively-negative-your-philosopy-02.webp' | relative_url }})
 
 So, the next time that irritating tit tells you to “Just stay positive” or “Cheer up”, tell them to piss off and then explain to them how only focusing on positive outcomes is naive and short-sighted, and encourage them to instead think just how horribly wrong everything could actually go. They’ll thank you in the long run.
 

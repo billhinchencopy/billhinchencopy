@@ -3,7 +3,7 @@ title: "How to live a less shit life"
 subtitle: "Your easy-peasy guide to being happier and healthier"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b484cd7e-e170-4476-8be5-6ae1649816d1_4033x2689.heic)
+![]({{ '/images/blog/how-to-live-a-less-shit-life-01.webp' | relative_url }})
 
 *Get in the sea. It’s best path to happiness. (Photo by me.)*
 

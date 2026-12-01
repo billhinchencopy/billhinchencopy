@@ -4,19 +4,19 @@ title: "Bleeeeurrrgghhh: the sound of me doing my work"
 
 Having one of those weeks (right after taking three weeks off to romp around the aggressively beautiful west coast of Scotland) where I just cannot. I don’t want to do anything. Not a single thing. Even when someone’s paying me actual money to do it – which, you’d think, would make it easier – I can’t stand it. It’s not that the task is unreasonable. It’s not that it’s hard. It’s that I just don’t fucking want to. Every fibre of my being goes, *can we just not?* And then, of course, I do it anyway. I do it well, even. Work gets done. But holy shit, my internal resistance is off the charts.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/03c673c2-83e8-483d-a2d4-27df363ffb7a_3267x2450.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-01.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f10d0e34-15e9-4f3e-ac5a-ed4dbf7975e3_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-02.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f4524b3f-d8ba-4d36-94fb-943af95a3c9f_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d04132c-d56c-4b60-b626-d720f18f82cd_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-04.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc4a9b65-d2e8-435d-b4d9-31008f99ad15_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-05.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2612b5bc-05e2-43a8-a8ce-b7818da4d239_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-06.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8cd340f0-7ae5-4c06-8ae5-a4ff1cf1ab5f_4032x3024.jpeg)
+![]({{ '/images/blog/bleeeeurrrgghhh-the-sound-of-me-doing-07.webp' | relative_url }})
 
 “Do what you love and you’ll never work a day in your life.” Horseshiiiiiiiiit. Do what you love and you’ll slowly learn to hate it, because now it’s chained to invoices, deadlines, and Brian asking if you can “just make it pop a bit more”. You know what happens when you turn passion into work? It stops being passion. It becomes tasks. It becomes deliverables. It becomes Tuesday afternoon, and you’re staring at a Google Doc wondering WTF Anonymous Beaver is making me do this for.
 

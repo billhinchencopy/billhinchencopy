@@ -3,7 +3,7 @@ title: "Why your toddler doesn’t appreciate a stunning vista"
 subtitle: "Its obvious if you think about it."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8cd45359-eb8e-4042-a400-d708d078fbb4_1200x571.jpeg)
+![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-01.webp' | relative_url }})
 
 I actually wrote several titles for this:
 
@@ -31,7 +31,7 @@ Yeah, none of that happened. None of it.
 
 Okay, well, we did have one incident: the eight-minute bus ride from the long-stay airport car park to the actual airport. That bumpy little adventure was apparently tantamount to torture and it had the screams and tears to match. Obviously. But afterwards, it was all sorts of easy. Suck it, brain.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/733fcc1d-fa52-40f2-ae3c-c7cdea5b25ff_800x1000.jpeg)
+![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-02.webp' | relative_url }})
 
 ## Cheers Steve
 
@@ -87,7 +87,7 @@ So, there we all were. Stood on an empty beach looking at the most gorgeous view
 
 Toddlers do not appreciate that stunning vista because they have no reference points. Nothing to compare it to. For him, running up to the sea and throwing rocks at the receding waves was as good as it gets. Everything else was unimaginable. Irrelevant. Pretty fucking boring.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b0e5f424-bbec-4f06-b8bd-db12f2f47ad4_800x574.jpeg)
+![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-03.webp' | relative_url }})
 
 ## Not about you
 
@@ -101,4 +101,4 @@ As soon as we stopped trying to fit things into how we expected or wanted them t
 
 Stop trying to fit your toddler into your holiday. It’s their holiday now. Enjoy that. Leave gorgeous vistas as gorgeous backdrops. Sand castles and iPads are king.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0baa7c0-c0f0-42a3-a73f-760b25055277_800x800.jpeg)
+![]({{ '/images/blog/why-your-toddler-doesnt-appreciate-a-stunning-vista-04.webp' | relative_url }})

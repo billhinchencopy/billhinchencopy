@@ -7,7 +7,7 @@ I told you I hate niches. So this has nothing to do with science, or writing, or
 
 It’s not quite Lady Lazarus or Waste Land, mind you.
 
-![An overcrowded beach, filled with hundred of people and their towels and tents and umbrellas. Gross.](https://substack-post-media.s3.amazonaws.com/public/images/484123e5-d687-4a90-8b76-b06755f8fcf4_4032x3024.jpeg)
+![An overcrowded beach, filled with hundred of people and their towels and tents and umbrellas. Gross.]({{ '/images/blog/beach-words-01.webp' | relative_url }})
 
 ## **At the beach**
 
@@ -49,7 +49,7 @@ And so we each descend
 
 Upon the beach
 
-![A busy beach with with lot of people sitting on the rocks looking very hot](https://substack-post-media.s3.amazonaws.com/public/images/c6cc0a46-0f20-4101-b795-c40d604dd7f9_4032x3024.jpeg)
+![A busy beach with with lot of people sitting on the rocks looking very hot]({{ '/images/blog/beach-words-02.webp' | relative_url }})
 
 ## Bacon
 
@@ -79,7 +79,7 @@ As he lies there
 
 SIZZLING
 
-![Sun setting over a very blue bay](https://substack-post-media.s3.amazonaws.com/public/images/7a625448-1734-47d6-a377-8c1a99335969_4032x3024.jpeg)
+![Sun setting over a very blue bay]({{ '/images/blog/beach-words-03.webp' | relative_url }})
 
 ## **Summons**
 

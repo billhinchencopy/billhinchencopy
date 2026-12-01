@@ -9,7 +9,7 @@ Maybe it’s the weather, maybe it’s the half-term tension, or maybe it’s th
 
 This was inspired by a lovely post from Ant over on LinkedIn:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b8959323-27c5-466a-9360-76c5b226a081.heic)
+![]({{ '/images/blog/people-care-your-job-is-meaningless-01.webp' | relative_url }})
 
 And I get that. I’ve said before that [no one gives a shit about your brand](https://billhinchen.substack.com/p/a-copywriting-crash-course-or-not-everyone-cares-about-or-likes-you-and-thats-okay-91a1d4b41b89), but I tend to mean a brand’s values and their usually-bullshit grand goals.
 

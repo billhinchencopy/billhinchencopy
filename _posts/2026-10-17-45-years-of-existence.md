@@ -11,7 +11,7 @@ When I was at school, I was always significantly better at English and History a
 
 I now read a lot (a LOT) of science papers and 90% of the time I’m thinking *Jesus titty fucking christ this is dull*. Sometimes there’s a super interesting moment, and I do genuinely love understanding how things work, but mostly, meh. But I’ve got around 25 years of science knowledge in my brain now so I’m in it.
 
-![Confused Liz Lemon GIF - Confused Liz Lemon 30Rock - Discover & Share GIFs](https://substack-post-media.s3.amazonaws.com/public/images/05034dc2-33f0-4843-95ef-d3cb54e393f9_640x323.gif)
+![Confused Liz Lemon GIF - Confused Liz Lemon 30Rock - Discover & Share GIFs]({{ '/images/blog/45-years-of-existence-01.webp' | relative_url }})
 
 ## 2. People are both more and less tolerable and I frequently think violent retaliation might be an answer.
 
@@ -21,19 +21,19 @@ The other side of this is those people who are a bit awful spark a whole new lev
 
 So, yeah, sort of moved to both ends of the scale there.
 
-![Nerd Rage / 30 Rock / Liz Lemon](https://substack-post-media.s3.amazonaws.com/public/images/958d08fa-165a-475c-a68f-fe0f5614a3dc_637x357.jpeg)
+![Nerd Rage / 30 Rock / Liz Lemon]({{ '/images/blog/45-years-of-existence-02.webp' | relative_url }})
 
 ## 3. I thought we were supposed to get more right wing?
 
 That’s what I always hear: you get more right wing as you get older, mostly because you accumulate more wealth and I assume people increasingly hate letting it go. It’s easy to be a socialist when you’re on minimum wage and living off super noodles. But I haven’t encountered that. I earn more now than I ever have in my entire life, enough that my income would be enough to support my family if my wife ever decided to bin off work, and enough to keep us fully stocked with nice wine. But money is boring. I don’t want to hear someone’s strategy on how to invest it well and top up SIPPs and dodge this bit of tax to save a few extra percent and optimise my business expenditure. I don’t want any of that. I want to contribute to the society we’re in so we have lovely public services and people who need support have it when they need it. I want education to be free for everyone, for private schools to be abolished, for a health service to be funded up the wazoo so that private healthcare isn’t even an consideration or an option. Equitable society and all that. I would also rather like a government with enough guts to actually do something useful – that benefits the greater good – rather than short term fixes that appease the populist masses and tick off boxes while they’re in power with no regard for how the future beyond 4 years will look. Change is slow and often unpleasant, so we have to start sooner rather than “the next time we’re elected” if we want a better society. Tax wealth more, close loopholes, cap corporation wealth and power/influence, cap personal wealth while we’re at it, privatise utilities, shelter is a basic human right, protect the fucking environment… Jeeees, obviously.
 
-![Liz Lemon Goes Corporate | 30 Rock - YouTube](https://substack-post-media.s3.amazonaws.com/public/images/ee8f3dc1-c372-48c8-a897-c54ea2c26237_640x289.jpeg)
+![Liz Lemon Goes Corporate | 30 Rock - YouTube]({{ '/images/blog/45-years-of-existence-03.webp' | relative_url }})
 
 ## 4. Everyone should get off social media.
 
 *\*groan\** I know, I know, but it’s the worst. We all know it’s the worst but it’s hard to put it down when you could look at just one more recipe or fail video or sporting clip or outrageous tabloid ragebait headline. As a species, we are shit at doing what’s good for us. **[We know what we should eat]({{ '/blog/we-need-to-separate-body-positivity' | relative_url }})**, we know we should exercise, we know we shouldn’t doomscroll, but holy crap do we do it. Don’t come at me with social media addiction stuff and some sort of agency that’s been wrestled away from you. Bullshit. Do the hard thing and bin it. We are all far too impressionable to be incessantly bombarded with this much information and these many opinions at such a high frequency, especially when the very apps serving up that information have been explicitly designed to get you emotionally fired up. We don’t need any more people believing their lives should be some instagrammable clip, fully perfect, all the time. And media beyond social media needs to pull its gold-plated finger out from its arse and stop including it like its essential in every movie or TV show – you’re just making shit worse. Go read a book, go outside, ffs just be bored. It is not just a way to keep in touch with old mates; you don’t believe that when you say it in your defence and no one believes it when you say it out loud.
 
-![30 Rock quotes: Celebrate the show's anniversary with the most underrated  lines](https://substack-post-media.s3.amazonaws.com/public/images/a20fc97d-4d4f-44a0-94d3-e3cc52486229_612x380.jpeg)
+![30 Rock quotes: Celebrate the show's anniversary with the most underrated  lines]({{ '/images/blog/45-years-of-existence-04.webp' | relative_url }})
 
 ## 5. I’m lazy and I have no ambitions and I’m okay with that.
 
@@ -41,13 +41,13 @@ Honestly I hate doing work. **[All of it](https://billhinchen.substack.com/p/ble
 
 Tied to that is a lack of ambition. I never wanted to be a bigwig ascending a ladder and the whole “Where do you see yourself in 5 years?” spiel was always answered by a string of enthusiastic lies. You know what I want to do? Work enough so that I can stop working as soon as possible and spend my time reading, writing, surfing, going to the gym and hanging out with my family. So I guess that’s still an ambition but just not one about getting more stuff.
 
-![Liz Lemon's gift to runners - Lazy Girl Running](https://substack-post-media.s3.amazonaws.com/public/images/810f153d-5cc9-409d-ac69-a67d97a874a3_641x339.jpeg)
+![Liz Lemon's gift to runners - Lazy Girl Running]({{ '/images/blog/45-years-of-existence-05.webp' | relative_url }})
 
 ## 6. Marriage is not a battle of compromises.
 
 I’ve been with my wife for 21 years, married for 13 of those and in the last 11 we’ve been busy parenting. We’ve had arguments I can count on one hand. And look, I know everyone’s different and some people think marriage is this thing you have to really work at like some sort of life-consuming piece of coursework, riddled with sacrifices and compromises and punctuated by blazing rows that people defend with “sometimes you just have to get it all out”, but that has absolutely not been my experience. I have my life and my wife has her life and we meet in the middle to share the rest. We got together because we have broadly similar interests and beliefs (people aren’t magnets and opposites rarely work well together) and, crazy as it might sound, we enjoy being together. In fact, I’d rather hang out with my wife than literally anyone else. Rather than our lives being filled with begrudging compromises, we do things together because we want to. Yeah sure, of course there are things we individually like that the other person absolutely does not but guess what? We don’t ever expect the other person to engage with those things. If I want to sit down and paint little figurines for three hours I do not expect my wife to join in and I don’t begrudge her disappearing off to do something completely different, alone. That’s the thing, right there: being able to do things alone while also being in a relationship. Maybe that’s where people get themselves in an emotional knot, because they believe they have to engage with each other in every aspect of their lives together, rather than choosing to, or sometimes, choosing not to. It’s a Venn diagram man and those circles can’t always overlap. If you’re constantly escaping your partner and bitching about them, buckle up for divorce because you chose wrong.
 
-![I can't explain how much I love Jack and Liz's relationship being  completely platonic throughout the entire show, unlike some other shows...  : r/30ROCK](https://substack-post-media.s3.amazonaws.com/public/images/2d4eb5ec-f08a-45e1-9f56-0e5bd10a7336_510x317.jpeg)
+![I can't explain how much I love Jack and Liz's relationship being  completely platonic throughout the entire show, unlike some other shows...  : r/30ROCK]({{ '/images/blog/45-years-of-existence-06.webp' | relative_url }})
 
 ## 7. Okay, that’ll do, quick fire things:
 

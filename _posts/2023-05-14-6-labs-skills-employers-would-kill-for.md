@@ -3,7 +3,7 @@ title: "Your 6 awesome transferable skills from the lab regular employers would 
 subtitle: "You picked up more awesomesauce than you think."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/aa0dc555-fadb-480d-b1e4-62b80c1dc4ca_612x612.jpeg)
+![]({{ '/images/blog/6-labs-skills-employers-would-kill-for-01.webp' | relative_url }})
 
 *The super well calibrated laser table from my time in biophysics… it’s science mess, honest.*
 

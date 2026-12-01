@@ -3,7 +3,7 @@ title: "You can't tell when you're wet"
 subtitle: "No I haven't started writing for PornHub – this is science!"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8aba3573-15bf-427e-8d93-27a603c888c4_3024x2268.jpeg)
+![]({{ '/images/blog/you-cant-tell-when-youre-wet-01.webp' | relative_url }})
 
 *A wet bush.*
 

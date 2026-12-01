@@ -5,7 +5,7 @@ subtitle: "The ups and downs and ups and downs of parenting an insane tiny human
 
 You asked (yes you, Fi :D) and here I am, delivering. Lemme just cast my mind back about five years…
 
-![wayne's world GIF by Hollywood Suite](https://substack-post-media.s3.amazonaws.com/public/images/549b4dbf-3433-468b-8828-b029aef19ab1_600x336.gif)
+![wayne's world GIF by Hollywood Suite]({{ '/images/blog/toddlers-are-the-worst-and-best-and-01.webp' | relative_url }})
 
 Well, wow, here we are. Toddlerhood. Two and a half (three?) years. I’m not quite sure anymore if it flew by or I’ve been doing this for all eternity. Everything’s a bit of a blur. But I do know something: toddlers are the worst. And they’re the best. Until they’re the absolute worst again. But then… you get the idea.
 

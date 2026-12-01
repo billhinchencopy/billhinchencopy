@@ -3,7 +3,7 @@ title: "New baby starter guide"
 subtitle: "All the shit you do and definitely don't need"
 ---
 
-![Hilarious snaps show children accidentally 'giving the finger' | The Irish  Sun](https://substack-post-media.s3.amazonaws.com/public/images/f49b0b7d-fa57-485f-bea4-26b8f79f25fe_1080x1080.jpeg)
+![Hilarious snaps show children accidentally 'giving the finger' | The Irish  Sun]({{ '/images/blog/new-baby-starter-guide-01.webp' | relative_url }})
 
 Okay, I’m on a parenting roll here, but this’ll be the last parenting one for a while, promise. It’s just, people I know keep making humans and asking the same questions, so, here we are.
 

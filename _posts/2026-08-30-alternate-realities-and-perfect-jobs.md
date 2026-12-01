@@ -3,7 +3,7 @@ title: "Alternate realities and perfect jobs"
 subtitle: "I might be doing the perfect job, for me already, and I might also be a bit of a terrible person. Who knew?!"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7dd54ae2-8619-4245-9395-0c58a2941a56_2160x2700.jpeg)
+![]({{ '/images/blog/alternate-realities-and-perfect-jobs-01.webp' | relative_url }})
 
 *This is Gertrude. She’s the grumpy, confused owl who sits on our Christmas tree once we drag her from her resting place in the attic. I relate to Gertrude.*
 

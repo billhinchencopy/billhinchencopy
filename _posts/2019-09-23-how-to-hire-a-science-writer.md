@@ -3,7 +3,7 @@ title: "How to hire a science writer"
 subtitle: "So, you’ve got words to write? Words about science? Hmm, tricky business that science. You need a word nerd."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1ea076a9-afcf-47f0-99a8-70d342c1126e_800x533.jpeg)
+![]({{ '/images/blog/how-to-hire-a-science-writer-01.webp' | relative_url }})
 
 #### 
 

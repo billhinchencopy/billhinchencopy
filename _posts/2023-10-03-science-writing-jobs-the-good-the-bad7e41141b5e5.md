@@ -3,7 +3,7 @@ title: "Science writing jobs: the good, the bad and the bloody awful"
 subtitle: "Wondering where to start when looking for the start in science writing?"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3f868adc-80a9-457d-99b4-962492ce55a4.heic)
+![]({{ '/images/blog/science-writing-jobs-the-good-the-bad7e41141b5e5-01.webp' | relative_url }})
 
 *(office life… \*cries in corporate bizness\*)*
 

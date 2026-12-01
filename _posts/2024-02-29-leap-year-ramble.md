@@ -21,7 +21,7 @@ It’s so much fun.
 
 Look, I don’t like marketing. I hate the name, the gross bidnis culture and the weird term “marketer” that makes me think about “marketeer… musketeer” and then I can only think about that little dog, Dogtanian, sadly setting down his wide-brimmed floppy hat to write about leveraging some solution or other.
 
-![D'Artacan y los tres mosqueperros (TV Series 1981–1982) - IMDb](https://substack-post-media.s3.amazonaws.com/public/images/707c36d0-822e-414a-adf1-3416fd58d314_500x375.jpeg)
+![D'Artacan y los tres mosqueperros (TV Series 1981–1982) - IMDb]({{ '/images/blog/leap-year-ramble-01.webp' | relative_url }})
 
 But sometimes it works. I hate to admit it but sometimes marketing works. Brilliant blogs get people interested or at least mildly intrigued. Great social can whip people up into random bursts of excitement and glorious off-topic chats. Creative ad copy can inspire desire, awe, repulsion, envy – the power of words, for good or evil, is incredible.
 
@@ -41,6 +41,6 @@ I like feedback. I like knowing my copy hit or missed the mark. I like hearing h
 
 Can’t believe I need to add this, but killing people is always bad and unjustified. Don’t kill people you fucking idiots.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8154127b-18aa-4161-91e1-2c5bca6564a4_1024x795.png)
+![]({{ '/images/blog/leap-year-ramble-02.webp' | relative_url }})
 
 ---

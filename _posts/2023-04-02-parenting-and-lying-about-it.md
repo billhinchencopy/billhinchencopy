@@ -5,7 +5,7 @@ subtitle: "A plea to cut the bullshit from the parenting stories we all tell."
 
 #### A plea to cut the bullshit from the parenting stories we all tell.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/00d2dd56-62e9-421b-ac40-fc31a0cd4b36_800x600.jpeg)
+![]({{ '/images/blog/parenting-and-lying-about-it-01.webp' | relative_url }})
 
 I originally wrote this around 8 years ago. And based on the conversations I have with new parent, it’s still relevant. So, here you go.
 

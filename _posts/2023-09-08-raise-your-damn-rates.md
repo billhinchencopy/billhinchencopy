@@ -39,7 +39,7 @@ As a freelancer, you cut out all the middle folk. YOU ARE THE CREATOR!
 
 [ProCopywriters say the average rate is £433 so start there](https://www.procopywriters.co.uk/wp-content/uploads/2023/06/ProCopywriters-Survey-2023-1.pdf).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1e42ba20-8ede-4004-89ea-ddb0fbbeaaad_845x331.png)
+![]({{ '/images/blog/raise-your-damn-rates-01.webp' | relative_url }})
 
 Are you experienced? Specialised? Focussed to the n-th degree on something? Then adjust your rates accordingly. Specialist knowledge and experience really is valuable.
 
@@ -86,7 +86,7 @@ You’re worth a lot more than whatever you think your equivalent salary would b
 
 Get on that, you beautiful sausage.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/105b0faa-42e4-4228-92ef-46fc9bc7f37b_569x378.png)
+![]({{ '/images/blog/raise-your-damn-rates-02.webp' | relative_url }})
 
 ---
 

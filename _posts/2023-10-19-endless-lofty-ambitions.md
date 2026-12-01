@@ -11,7 +11,7 @@ Let’s just get into it.
 
 As a biologist, I’ve always been in awe of physicists and mathematicians. I would love to be able to do real maths; I mean, sit-down-and-ponder-a-set-of-equations good at maths. Me and Feynman, just chatting sums.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e25e9acc-c4e7-463b-af28-ea328828e0a2_504x322.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-01.webp' | relative_url }})
 
 ## **Speak another language**
 
@@ -29,7 +29,7 @@ Just like Michelangelo. No point aiming low. The Italian dude, not the turtle.
 
 Much like doing hard sums, I’d like to be able to pour over pages of code. And of course to be staring at a terminal, watching code whizz by as I hack something or other, listening to obligatory metal or techno music.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/93d9021a-df80-46ec-90d6-6b71169553f4_480x270.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-02.webp' | relative_url }})
 
 ## **Be obnoxiously strong**
 
@@ -43,7 +43,7 @@ With a broad and advanced enough knowledge to see me through a round of Universi
 
 Because Frasier.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f246f5d6-47b6-45d6-8f31-fb0a670248f5_480x400.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-03.webp' | relative_url }})
 
 ## **See more world**
 
@@ -63,7 +63,7 @@ Or any other sort of heroic moment from movies. Seems cool.
 
 I go between wanting to be a hard-as-nails bare-knuckle champ, and a Crouching Tiger-sort of martial artist. Fantasy dilemmas are tough.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4fb09ebb-d0e0-4f8a-a6e6-dd879ec14143_499x266.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-04.webp' | relative_url }})
 
 ## **Write a novel**
 
@@ -77,7 +77,7 @@ Eddie Vedder will do nicely.
 
 Straight up object to a long-established scientific theory. Have a ton of supporting evidence. Engage in a bitter debate about it for years. Maybe even be proven right.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d7bd7c86-e2d0-4ea6-b321-018cab2504ef_500x334.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-05.webp' | relative_url }})
 
 ## **Advance a field**
 
@@ -91,7 +91,7 @@ With my own hands! By the sea. Something simple.
 
 And just live in the wild for a few years. Work on my beard and wildlife skills.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/330ac7e1-0918-43ae-8844-c6afcee477ca_288x288.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-06.webp' | relative_url }})
 
 ## **Teach**
 
@@ -109,7 +109,7 @@ A little grumpy. Super cool.
 
 No more lists. No more superficial ambitions. Just be. Mmmm.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66a81997-b41a-46d0-9ffd-bde92e8cbf10_350x292.gif)
+![]({{ '/images/blog/endless-lofty-ambitions-07.webp' | relative_url }})
 
 ---
 

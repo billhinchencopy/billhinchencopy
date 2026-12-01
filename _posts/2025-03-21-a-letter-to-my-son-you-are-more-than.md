@@ -3,7 +3,7 @@ title: "A letter to my son: you are more than your penis"
 subtitle: "Emotions, chivalry, happiness – it doesn’t need to be complicated."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/476101cc-8a00-4261-bb37-e6f44a917f56_3089x2048.heic)
+![]({{ '/images/blog/a-letter-to-my-son-you-are-more-than-01.webp' | relative_url }})
 
 Hey son,
 

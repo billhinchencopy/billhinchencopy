@@ -3,7 +3,7 @@ title: "Three things marketers need to bin"
 subtitle: "Stop doing crap because you've always crap"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/439d7071-5947-44d5-a598-369cd081f49c_5814x3876.jpeg)
+![]({{ '/images/blog/three-things-marketers-need-to-bin-01.webp' | relative_url }})
 
 *Photo by [Christian Wiediger](https://unsplash.com/@christianw?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash) on [Unsplash](https://unsplash.com/photos/photo-of-four-assorted-color-compost-pits-near-empty-road-v3lA7GROOHg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)*
 
@@ -25,9 +25,9 @@ Most people, surprise surprise, don’t really have – or want – a relationsh
 
 I’ve been telling clients this for years so it was great to see the awesome [Louis Greiner](https://www.linkedin.com/in/louisgrenier) of Stand The Fuck Out (STFO) say this very thing in response to yet more cringe-fest pod-driven horseshit on LinkedIn. I’ll let Louis make this point because he nails it better than I ever could:
 
-!["Marketing isn't about selling—it's about building relationships."](https://substack-post-media.s3.amazonaws.com/public/images/780e11de-a717-44c2-8274-8c9734bf9b8f_571x839.jpeg)
+!["Marketing isn't about selling—it's about building relationships."]({{ '/images/blog/three-things-marketers-need-to-bin-02.webp' | relative_url }})
 
-![Comment](https://substack-post-media.s3.amazonaws.com/public/images/0b9d848f-761e-4e8e-9977-bfed70373177_558x617.jpeg)
+![Comment]({{ '/images/blog/three-things-marketers-need-to-bin-03.webp' | relative_url }})
 
 ## USPs
 

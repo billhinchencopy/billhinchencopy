@@ -5,7 +5,7 @@ subtitle: "The guide's short but dropping 20kg was slow AF – there are no quic
 
 I went from 107kg at my heaviest down 85kg over the better part of two years. My strength also went way down initially, but slowly it came back. However, my bodyweight-to-lift ratios got better, and in some cases, better. Okay, so what did I do?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9056b304-f5d8-45ed-9bc1-16cdec3c502b_800x878.png)
+![]({{ '/images/blog/your-relatively-quick-guide-to-losing-01.webp' | relative_url }})
 
 *Biggest to a year after dieting and CrossFit (yes, I got also my tattoo redone  –  complete blast-over!)*
 
@@ -45,7 +45,7 @@ At 107kg I mainly powerlifted. Nothing crazy but to give you an idea, I hit a 25
 
 - I started doing CompTrain CrossFit, on my own, 5 days per week and tried to never miss a session
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f6098871-8410-4b51-9bc6-48a0db44715e_640x366.jpeg)
+![]({{ '/images/blog/your-relatively-quick-guide-to-losing-02.webp' | relative_url }})
 
 *Obligatory post-CrossFit position*
 
@@ -57,7 +57,7 @@ At 107kg I mainly powerlifted. Nothing crazy but to give you an idea, I hit a 25
 - I also did [Pliability](https://pliability.com) (used to be called ROMWoD) every damn day . It’s like stretching meets yin yoga without the woo bullshit.  I don’t think this improved my flexibility too much, but I loved it for the state of mind and reocvery aspects that it gave me, and I still do it now
 - I still train fasted as I find lifting after food just makes me feel queasy
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b42b6be-4191-462c-a32d-0239988e0dcd_800x796.png)
+![]({{ '/images/blog/your-relatively-quick-guide-to-losing-03.webp' | relative_url }})
 
 *From chonk to my thiccer 90kg*
 

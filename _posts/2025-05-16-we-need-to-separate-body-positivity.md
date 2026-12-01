@@ -32,13 +32,13 @@ Someone else on twitter said,
 
 > "Cancer Research UK has again stirred the fat-hate pot with another careless anti-obesity campaign.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6e6114cc-0313-4655-9dfa-52421e6dd770_743x496.jpeg)
+![]({{ '/images/blog/we-need-to-separate-body-positivity-01.webp' | relative_url }})
 
 *V1 of the campaign at Richmond Station, London.*
 
 They later toned it down. But the fact is, obesity *is* a cause of cancer. This wasn’t about fat-shaming or shitting on body positivity, but the two topic became intertwined. *“I enjoy my [overweight] shape”* and *“Being obese is linked to a bunch of diseases”* are distinct discussions that can and do exist simultaneously. This whole thing boils down to our collective failure to separate facts from personal feelings.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e7a1085f-9c4a-4b63-9c79-4c246a0687ac_922x576.png)
+![]({{ '/images/blog/we-need-to-separate-body-positivity-02.webp' | relative_url }})
 
 *V2 of CRUK’s campaign.*
 

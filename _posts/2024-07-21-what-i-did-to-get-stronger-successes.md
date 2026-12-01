@@ -3,7 +3,7 @@ title: "What I did to get stronger: successes and failures"
 subtitle: "From 5/3/1 to Smolov, here are a few insights for you to absorb should you be in the market for a new lifting program that actually works."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4bde6ef1-e867-4096-a098-30dcb1345036_750x694.jpeg)
+![]({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
 
 *Me. Lifting stuff. Sumo is life.*
 
@@ -61,7 +61,7 @@ Here’s my using Leviathan (one of the many 531 variants and easily my fave), s
 
 I had a ton of fun on the [Texas Method](https://www.powerliftingtowin.com/texas-method/). I ran it in between some 531 cycles (as I spent years on 531). It has the simplicity of SS, but with a little extra complexity and attention to loads like 531. You basically have a heavy day, a light day (recovery), and then a day to test your strength. Next week, your heavy day is a percentage of your max from the test (PR) day. That’s it! Rinse and repeat. This was actually from US Weightlifting Coach Glenn Pendlay and started as a way to get his weightlifters doing bigger squats!
 
-![Texas method overview](https://substack-post-media.s3.amazonaws.com/public/images/9c81b767-d285-486f-bedb-89849c37c265_778x176.jpeg)
+![Texas method overview]({{ '/images/blog/what-i-did-to-get-stronger-successes-02.webp' | relative_url }})
 
 It’s awesome when it works. But when you have a bad day, it screws you over. If your PR lifts are shit, that makes you feel like shit, so your next week’s programming is lighter than before, and you just get into a bit of a shit spiral. It can be fixed, and you can manage it, but, from a long-term perspective, it falls short for me. Immediately fun, but with potentially long-term heartbreak.
 
@@ -85,7 +85,7 @@ I’ve tried everything from main site, CompTrain, HWPO, Mayhem and a few others
 
 People give CrossFit shit because they see stupid people doing stupid movements. And I don’t know if you’ve ever been in ANY regular gym, but these idiots are everywhere rather than being restricted to CrossFit. I know plenty of CrossFitters who are not only as strong or stronger than me, but significantly fitter and more flexible as well. Don’t pass CrossFit over – it’s scalable so you can do it at any level.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69971985-fe3e-4e32-afec-b803e6a576f6_750x937.heic)
+![]({{ '/images/blog/what-i-did-to-get-stronger-successes-01.webp' | relative_url }})
 
 ## Olympic Lifting (SUCCESS AND PAIN)
 

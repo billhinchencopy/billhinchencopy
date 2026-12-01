@@ -19,7 +19,7 @@ Deoxyribonucleic acid, which, yes, is DNA’s full name, so you can see why we d
 
 Anyway, the DNA structure itself looks like a very lovely twisted ladder. In reality it’s super crammed, folded, wrapped and packed into structures called chromosomes (46 of them, in most of your cells) which live inside the nucleus, the little membrane-wrapped command centre sitting roughly in the middle of the cell.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2444c940-25e1-4b7f-bc5f-5c5566b80aa7_1024x576.png)
+![]({{ '/images/blog/genes-are-dna-theyre-the-same-thing-01.webp' | relative_url }})
 
 *Image from [Labster Theory Pages](https://theory.labster.com/dna-location/)*
 

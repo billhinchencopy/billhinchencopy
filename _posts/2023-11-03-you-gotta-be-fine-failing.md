@@ -3,7 +3,7 @@ title: "You gotta be fine failing"
 subtitle: "Because trying to outrun the inevitable is gonna suck real hard"
 ---
 
-![3 glorious hot dogs on a pile of chilli about to feed a very hungry studnet](https://substack-post-media.s3.amazonaws.com/public/images/0ce18e29-7438-4186-9ea7-43d4f66b4833.heic)
+![3 glorious hot dogs on a pile of chilli about to feed a very hungry studnet]({{ '/images/blog/you-gotta-be-fine-failing-01.webp' | relative_url }})
 
 *You might think this is an image of one of one of my failed meals, but this was a roaring success.*
 
@@ -23,7 +23,7 @@ But we have to. From time to time we all fail – it's inevitable. Sometimes it'
 
 It humbles us. It grounds us. It teaches us that we don't always have control over an outcome (I HAD to be in that pub...). It reminds us that even if we work our tits off, sometimes we fail.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f31d8db8-94c2-44bc-b0f0-f24258f2cd44_200x213.jpeg)
+![]({{ '/images/blog/you-gotta-be-fine-failing-02.webp' | relative_url }})
 
 *“Shall I go home and read stuff? Naaaaahhh”*
 

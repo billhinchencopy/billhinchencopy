@@ -3,7 +3,7 @@ title: "Dashes, grammar and zero forks"
 subtitle: "Do you use a hyphen there or an en dash? How about an em dash? Do I need a space around those dashes? WTF even is an en dash?"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5078296c-9196-4802-9fb7-53c9bffe268d.heic)
+![]({{ '/images/blog/dashes-grammar-and-zero-forks-01.webp' | relative_url }})
 
 If you've ever asked these questions, you are not alone. It's fine. And to be honest, it probably doesn't even matter.
 
@@ -55,7 +55,7 @@ Other than thinking about dashes (again), I have been
 
 **Reading:** Slewfoot by Gerald Brom. I LOVE THIS! It’s dark, bloody and witchy. Brom’s an artist who’s turned his paint-stained hands to dark and moody fiction. It’s wonderful!
 
-![Slewfoot: A Tale of Bewitchery: Amazon.co.uk: Brom: 9781250622006: Books](https://substack-post-media.s3.amazonaws.com/public/images/ea40807b-c982-4ecf-b6d3-b7974e277588_799x1000.jpeg)
+![Slewfoot: A Tale of Bewitchery: Amazon.co.uk: Brom: 9781250622006: Books]({{ '/images/blog/dashes-grammar-and-zero-forks-02.webp' | relative_url }})
 
 **Recording:** I was on a podcast recently where we talked about academia, mental health and science writing. Genuinely wonderful people. You can catch me in… 2024! Sorry. Good things come to those who wait. Go check out their other great stuff while you wait patiently, though:
 

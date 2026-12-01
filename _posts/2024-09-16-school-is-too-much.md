@@ -3,7 +3,7 @@ title: "School is too much"
 subtitle: "So here are some ideas on how to fix it"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d4d93149-386e-4c1c-9220-6c113144006a_604x421.heic)
+![]({{ '/images/blog/school-is-too-much-01.webp' | relative_url }})
 
 *After studying very hard and drinking an incalculable amount the night before, I did a masters degree graduation (and had to nick my now-wife’s hat for the pic because I lost mine).*
 
@@ -41,7 +41,7 @@ Right here’s the plan for society and school because I’ve boreD myself talki
 5. Housing is a basic human right
 6. Second homes are banned
 
-![Cornwall Second Home Stickers](https://substack-post-media.s3.amazonaws.com/public/images/15b5ee04-0ce2-4626-bfdb-cfabb5d644cb_2000x1798.jpeg)
+![Cornwall Second Home Stickers]({{ '/images/blog/school-is-too-much-02.webp' | relative_url }})
 
 1. School is 3–4 days from 9–1
 2. Private schools are not a thing because there’s no ethical reason for them to exist

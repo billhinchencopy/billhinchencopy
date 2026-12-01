@@ -3,7 +3,7 @@ title: "AI isn't coming for your creative words"
 subtitle: "It's coming for what your 'words that'll do'"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8b033284-360d-48dd-a3fb-5e91b65a4a6b_1600x900.heic)
+![]({{ '/images/blog/ai-isnt-coming-for-your-creative-01.webp' | relative_url }})
 
 I’ve seen loads of big copywriters slagging off AI. “*It’s shit, it sucks, it can’t be truly creative – fuck AI!*”
 

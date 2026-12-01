@@ -3,7 +3,7 @@ title: "Life is hard because life is hard"
 subtitle: "All those little things add up."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a140dcbb-e5a2-49f0-be3b-d07d18ac763a_800x908.heic)
+![]({{ '/images/blog/life-is-hard-because-life-is-hard-01.webp' | relative_url }})
 
 *By Titian - Public Domain, https://commons.wikimedia.org/w/index.php?curid=3860214*
 

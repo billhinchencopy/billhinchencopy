@@ -7,7 +7,7 @@ You’re a busy scientist. You’ve got experiments to run, lab meetings to cry 
 
 So don’t. Stop stressing. It’s not as hard as you think – you’ve done all the bloody work, that’s the hard bit. Okay, ready? Here we go.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d7d889e0-0551-40cb-99fe-f1da5682abe6_604x453.jpeg)
+![]({{ '/images/blog/how-to-write-a-scientific-paper-01.webp' | relative_url }})
 
 *(Look at that youthful scientist, back in 2006 or whatever. He definitely wishes he had this awesome guide.)*
 
@@ -63,7 +63,7 @@ Easy peasy. See, we’re nearly done.
 
 Just take the best bits from all the sections you’ve now written  – you’ll be pleasantly surprised by how quickly you finish this section. And how much better it sounds than if you started with it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4779b707-3c7c-4fed-93a9-352b244cb355_160x160.gif)
+![]({{ '/images/blog/how-to-write-a-scientific-paper-02.webp' | relative_url }})
 
 And just like that, you’re done. You really are bloody welcome, you beautiful sausage!
 

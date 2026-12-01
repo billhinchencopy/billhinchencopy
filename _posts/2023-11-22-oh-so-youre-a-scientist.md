@@ -3,7 +3,7 @@ title: "Oh so you're a scientist"
 subtitle: "Like the copywriter thing but worse"
 ---
 
-![A white marble statue of a man covering his face.](https://substack-post-media.s3.amazonaws.com/public/images/1e759ca2-11b1-4caf-9167-c20cca3b7e61_1080x808.jpeg)
+![A white marble statue of a man covering his face.]({{ '/images/blog/oh-so-youre-a-scientist-01.webp' | relative_url }})
 
 *Photo by [David Fucsku](https://unsplash.com/@davidfucsku) on [Unsplash](https://unsplash.com)*
 

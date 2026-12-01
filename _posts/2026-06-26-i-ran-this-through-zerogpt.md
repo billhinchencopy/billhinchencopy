@@ -3,7 +3,7 @@ title: "I ran this through ZeroGPT"
 subtitle: "A really rubbish experiment + wine"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/67dbe1fd-9ac0-4fd2-b118-650c399b9a16_500x300.png)
+![]({{ '/images/blog/i-ran-this-through-zerogpt-01.webp' | relative_url }})
 
 I’m doing an experiment, right now, right here in the form of these words you’re reading with your very eyeholes at this exact moment in time. In fact you are the experiment. I’m sitting at my computer with a glass of wine (I won’t lie I may have had several already) and I’m just typing with no idea where this is going to go – and I realise that’s not a particularly exciting experiment but I have a point, which I’ll get to if you just calm down, Terry!
 
@@ -15,13 +15,13 @@ I don’t think people should be using AI for creative words – those are our h
 
 Euurrggh. Sorry, I won’t write that again. Promise. Anyway, we’re at about 600 words so I think that’ll do for an experiment, time to slap this into zerogpt and get my score. Oh, I did say you were the experiment: is this AI? Can you tell? It’s definitely not. Crap, should’ve timelapsed myself writing it, but then I could’ve just timelapsed me sitting here tapping away at my keyboard, occasionally right clicking manoeuvre to fix – fuck, seriously, three times in a row?! – to spell it correctly. My point is that the tells are shit and words are words, and good words come from humans. But so do terrible words – like these, for example – whereas AI sometimes does good words too. Okay, too much wine perhaps. I forgot the main point. Okay, to zerogpt, let’s see.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4bd4d78c-9755-444c-a7d5-724b15d1d5a5_832x437.png)
+![]({{ '/images/blog/i-ran-this-through-zerogpt-02.webp' | relative_url }})
 
 0%! Ha, in your face, Mary Shelley! What does AI have to say?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/35f7b8e1-7012-4948-a233-0828e26da97b_669x279.png)
+![]({{ '/images/blog/i-ran-this-through-zerogpt-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1e547829-6f5b-42d1-b08f-09c65b5896d6_723x759.png)
+![]({{ '/images/blog/i-ran-this-through-zerogpt-04.webp' | relative_url }})
 
 Rude. Fair, but rude. I fixed most of typos now as well. Damn it.
 

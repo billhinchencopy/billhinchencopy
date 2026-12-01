@@ -3,7 +3,7 @@ title: "How to get into science writing or science copywriting"
 subtitle: "Opening the black box on this slightly odd industry and showing you how to actually get started."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/24d9ddf1-5067-40c8-95fd-a657595d6087_1536x1024.png)
+![]({{ '/images/blog/how-to-get-into-science-writing-or-01.webp' | relative_url }})
 
 I’ve been doing this science writing lark since 2006ish, so it’s say to safe I’ve had my fingers in most of the science writing and science copywriting pies, and there are a lot of different flavours. Okay, veering off thinking about pies, so let me bring it back to science writing, which looks something like a black box from the outside, mostly because it is one, and mostly because the people inside it are rubbish at explaining what they do (which, for a job that’s literally about explaining things, is a bit embarrassing).
 
@@ -68,4 +68,4 @@ So yeah, that’s the box, and if reading things nobody else wants to read, work
 
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a101e564-ebd6-463c-9e49-9ce4fab8bdb8_1200x630.png)
+![]({{ '/images/blog/how-to-get-into-science-writing-or-02.webp' | relative_url }})

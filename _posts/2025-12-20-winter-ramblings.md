@@ -3,7 +3,7 @@ title: "Winter ramblings"
 subtitle: "This week, I’ve been writing down random thoughts as they occur to me. No idea how this is going to go."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5c721796-8647-4d1b-92de-4c535ebfddf2_1740x2490.jpeg)
+![]({{ '/images/blog/winter-ramblings-01.webp' | relative_url }})
 
 ## Humbug
 

@@ -3,7 +3,7 @@ title: "Don't pay for this"
 subtitle: "Some words for the sake of words, that maybe –maybe – you like, and that's enough."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d3633393-4279-4303-84d5-612a8f0481e2_2022x2362.jpeg)
+![]({{ '/images/blog/dont-pay-for-this-01.webp' | relative_url }})
 
 This blog took 17 minutes to write. Don’t pay for it. I didn’t write it for you. I wrote it for me. If you enjoy it, grand. Makes me smile. But I’m not cranking this out with you in mind. I’ve no interest in monetising every stray thought that wanders through my head. What is this obsession with slapping a price tag on every blink and breath?
 

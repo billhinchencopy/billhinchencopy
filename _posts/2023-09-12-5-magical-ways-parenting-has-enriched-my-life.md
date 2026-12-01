@@ -3,7 +3,7 @@ title: "5 magical ways parenting has enriched my life"
 subtitle: "Becoming a parent has given me so very much"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ea40d400-d60e-409d-84cd-2e4dd7be9094_800x600.jpeg)
+![]({{ '/images/blog/5-magical-ways-parenting-has-enriched-my-life-01.webp' | relative_url }})
 
 *[written back in 2016]*
 

@@ -3,7 +3,7 @@ title: "Reasons to stay in science (written by someone who didn’t)"
 subtitle: "Well, I'm 'in' science as a writer, but that doesn't count: I mean at the bench, proper 'in science'"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/26e0a3af-9b80-46cf-bd65-eaffa2bb97aa_750x739.jpeg)
+![]({{ '/images/blog/reasons-to-stay-in-science-written-01.webp' | relative_url }})
 
 *Lab book action – figuring out cell the bloody cells are going!*
 

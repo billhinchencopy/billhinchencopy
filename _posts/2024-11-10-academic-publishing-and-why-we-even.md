@@ -37,13 +37,13 @@ I spent over 3 years at Cambridge staring down a microscope trying to figure out
 
 And this is probably true for all those scientists studying cell signalling pathways or animal mating behaviours or subatomic particles: it’s research driven by curiosity, not a desire to better society in a tangible way. Sure, you can always say a contribution to the total human knowledge pool benefits society, but sometimes it’s just more simple and more selfish than that. Sometimes you just want to know how something happens.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/157907f1-40fd-488a-98ea-1039bd250d30_4032x3024.jpeg)
+![]({{ '/images/blog/academic-publishing-and-why-we-even-01.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f7aca054-9fa3-401f-bf1e-86f1d697d106_4032x3024.jpeg)
+![]({{ '/images/blog/academic-publishing-and-why-we-even-02.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7a3ef794-3941-49a3-81b2-47e07e2a2400_4032x3024.jpeg)
+![]({{ '/images/blog/academic-publishing-and-why-we-even-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/515cf5db-1327-48e0-a300-ee98ae48ad14_4032x3024.jpeg)
+![]({{ '/images/blog/academic-publishing-and-why-we-even-04.webp' | relative_url }})
 
 *My son and I went exploring and he found a couple of lizards just curled up in a log and wanted to know how they could live out in the freezing cold woods for so long. Someone know why and that knowledge didn’t come how it might help humans survive some sort of disease.*
 

@@ -5,13 +5,13 @@ subtitle: "Obviously..."
 
 You’ve probably seen the new Department of Education campaign to boost attendance at school. If not, here are the ads, two for primary, two for secondary:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/220b868c-c6ab-4ce0-926a-762e9d926e09_1200x1200.jpeg)
+![]({{ '/images/blog/health-matters-more-than-attendance-01.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2971c8f0-d9ad-42f8-8294-b84e8bc340ee_1200x1200.jpeg)
+![]({{ '/images/blog/health-matters-more-than-attendance-02.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5e83fc10-ae9b-4ce7-a761-ba3a485d3321_1200x1200.jpeg)
+![]({{ '/images/blog/health-matters-more-than-attendance-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/93738303-c277-4c7e-b8a9-3537722faddd_1200x1200.jpeg)
+![]({{ '/images/blog/health-matters-more-than-attendance-04.webp' | relative_url }})
 
 Fuck this.
 

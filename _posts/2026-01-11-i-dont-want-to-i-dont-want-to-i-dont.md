@@ -3,7 +3,7 @@ title: "I don't want to I don't want to I don't want to"
 subtitle: "I really don't want to"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0a8c8d6d-e165-4273-8867-2f11bd1d5514_1169x775.jpeg)
+![]({{ '/images/blog/i-dont-want-to-i-dont-want-to-i-dont-01.webp' | relative_url }})
 
 I don’t want to go to work, I don’t want to be at work, I don’t want to think about work or reply to things about work or pretend that work matters enough to be something I should have an opinion about.
 

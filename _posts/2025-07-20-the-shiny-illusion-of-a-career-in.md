@@ -3,7 +3,7 @@ title: "The shiny illusion of a career in science communication"
 subtitle: "There's joy to be had, sometimes money, but it's never that straightforward."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f1a8d19f-1372-4b1a-adcb-5d965387d4dc_547x401.jpeg)
+![]({{ '/images/blog/the-shiny-illusion-of-a-career-in-01.webp' | relative_url }})
 
 *(Image by Tom Dunne)*
 

@@ -19,7 +19,7 @@ But was the copy clever? Did it tease a wry chuckle from my lips? Did it make me
 
 Look at this I found yesterday – I don’t even like Pot Noodle.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/551bd87c-2f1f-4800-a7f7-dbf8b74315a6_4032x3024.jpeg)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-01.webp' | relative_url }})
 
 I won’t do anything because of this. But it’s a fun little line inside a lid. It says they know what they’re about. It’s a little nod to all the ‘find your truth’ nonsense out there. They know no one’s spending more time chasing dreasm now they’ve freed some some cooking time. It’s funny. It’s self-aware. Yes, please.
 
@@ -27,7 +27,7 @@ Did it reinforce brand values or put the brand top of mind? I couldn’t care le
 
 I want copy that’s smart. That’s all.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1f394190-0c1c-49c6-976b-03f3af8a2c1a_828x1021.jpeg)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-02.webp' | relative_url }})
 
 The practicalities of marketing and the formulaic bullshit way people talk about it make me feel a little queasy, I’m not gonna lie. Metrics. ROI. Conversions. CPC. CTAs. Values. Pillars. Personas. Content. Verticals. Nurture. PERFORMAAAAAANCE!
 
@@ -37,23 +37,23 @@ The practicalities of marketing and the formulaic bullshit way people talk about
 
 Give me an elegant string of words.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/13e0c83e-35fe-4d10-aa32-fe2981f74fc0_1163x1600.jpeg)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-03.webp' | relative_url }})
 
 A great idea.
 
-![This Ad Didn't Come From Me.](https://substack-post-media.s3.amazonaws.com/public/images/fc7c7e88-14cd-47a3-889e-a7e12bc118e0_1280x617.png)
+![This Ad Didn't Come From Me.]({{ '/images/blog/the-reason-im-a-terrible-copywriter-04.webp' | relative_url }})
 
 The emotional nudge.
 
-![F**k Off | Bartle Bogle Hegarty | Barnardo&#39;s | D&AD Awards 2008 Pencil  Winner | Press Advertising | D&AD](https://substack-post-media.s3.amazonaws.com/public/images/a8f5cbad-0270-4e38-8f28-9ab08b2ce5eb_860x630.jpeg)
+![F**k Off | Bartle Bogle Hegarty | Barnardo&#39;s | D&AD Awards 2008 Pencil  Winner | Press Advertising | D&AD]({{ '/images/blog/the-reason-im-a-terrible-copywriter-05.webp' | relative_url }})
 
 Little moments of being seen.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7eb0137b-2643-44e3-ab28-9896f89e92aa_1170x1508.jpeg)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-06.webp' | relative_url }})
 
 Even a cheap laugh.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bbae7825-b502-467b-a3a5-ba1332c4fe9a_600x849.png)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-07.webp' | relative_url }})
 
 Give me those things and stick the rest up your arse.
 
@@ -67,7 +67,7 @@ That is why I’m a terrible copywriter.
 
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/90c7c53e-32c1-45af-bdc7-658aaf9c8136_2048x2048.png)
+![]({{ '/images/blog/the-reason-im-a-terrible-copywriter-08.webp' | relative_url }})
 
 **LICK THE STICK**
 

@@ -3,7 +3,7 @@ title: "What I love and hate about being a science writer"
 subtitle: "I’ve been writing words about science since 2011. Some bits I love, others I hate. So yeah, that’s about the gist of this. Here we go."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1d91c36b-d22f-4119-aafe-4bfe3445d156_800x534.jpeg)
+![]({{ '/images/blog/what-i-love-and-hate-about-being-a-science-writer-01.webp' | relative_url }})
 
 ## Subject diversity is awesome
 

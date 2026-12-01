@@ -5,7 +5,7 @@ subtitle: "Your guide to hygiene and maintaining some dignity."
 
 I have a bidet. One of the old-school freestanding ones. Not one of the fancy blast you in the arse with a sneaky jet of water from under the seat ones while singing you a little song. Like this:
 
-![Grohe Bau Complete Floor Standing Bidet Package (Tap + Waste Included) Large Image](https://substack-post-media.s3.amazonaws.com/public/images/f2f52e5a-5b46-4a39-9ad3-4c398b46ded1_675x675.jpeg)
+![Grohe Bau Complete Floor Standing Bidet Package (Tap + Waste Included) Large Image]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
 
 When a friend of mine saw it, they said “Eew. Do you actually use that?”
 
@@ -79,6 +79,6 @@ Masood knows:
 
 I’ve decided to start designing some tees (and other clothing soon, too) for us older folk who still surf and skate. **[It’s called Old + Board](https://oldandboard.teemill.com)**. You can check it out. Or not. Whatever.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/41a86a34-febd-4a39-9b75-8f9b87a4b9e2_4000x4000.heic)
+![]({{ '/images/blog/the-lost-art-of-washing-your-butthole-01.webp' | relative_url }})
 
 ---

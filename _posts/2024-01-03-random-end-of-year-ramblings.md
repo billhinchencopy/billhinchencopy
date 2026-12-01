@@ -3,7 +3,7 @@ title: "Random end of year ramblings"
 subtitle: "A good old-fashion rant— I mean, ramble"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69e93fb5-9914-448a-8298-6b1b9df2b1e0_2316x3088.jpeg)
+![]({{ '/images/blog/random-end-of-year-ramblings-01.webp' | relative_url }})
 
 ## There’s no moral justification for private education
 

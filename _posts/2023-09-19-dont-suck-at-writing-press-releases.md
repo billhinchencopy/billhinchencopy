@@ -3,7 +3,7 @@ title: "Don’t suck at writing press releases"
 subtitle: "Here's why you probably suck and how to fix it."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c31e145e-287c-4f7f-a8e8-0326eadfbc0f_3024x4032.jpeg)
+![]({{ '/images/blog/dont-suck-at-writing-press-releases-01.webp' | relative_url }})
 
 Putting a press release together should be a relatively straightforward affair, but sooner or later the marketing hats are on and the copy goes down the drain. Although people might actually start with an interesting product, appointment, award, event or whatever to shout about, they end up burying it beneath marketing hyperbole and plain old horseshiiiiiiit. There are a number reasons why, but usually the answer is simple: the writer sucks because their hands are tied by weird pess release formulas. Or they just suck in general.
 

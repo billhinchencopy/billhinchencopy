@@ -3,7 +3,7 @@ title: "Write shit (especially if no one reads it)"
 subtitle: "Turbo cliche but I'm several wines deep, so... fuck you"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f33eca7f-3f89-403c-845a-23b7c6bbeffb_1824x788.heic)
+![]({{ '/images/blog/write-shit-especially-if-no-one-reads-01.webp' | relative_url }})
 
 You should write.
 

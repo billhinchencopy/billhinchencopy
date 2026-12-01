@@ -3,7 +3,7 @@ title: "10 Unexpected realities of having a newborn"
 subtitle: "Spoiler: it's mental."
 ---
 
-![Sad Baby GIF](https://substack-post-media.s3.amazonaws.com/public/images/bc756753-4d65-4dfd-9746-1ff46fd624e2_314x200.gif)
+![Sad Baby GIF]({{ '/images/blog/10-unexpected-realities-of-having-01.webp' | relative_url }})
 
 My brother-in-law and his girlfriend just made their first human so now seems like a great time to revisit this list of realities.
 

@@ -27,7 +27,7 @@ The point is, I need to get better at making it clear that I’m [more than just
 
 ## 3. Gotta get more science out there
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/72a3499a-c405-4348-bd36-0e72e50c6a0b_1080x1269.jpeg)
+![]({{ '/images/blog/saturday-slop-01.webp' | relative_url }})
 
 Finally got around to looking at the [Public Attitudes to Science report](https://pas.ipsos.com/).  
   
@@ -72,7 +72,7 @@ Everyone has to get way more comfortable with uncertainty. And that goes for pre
 
 I’ve been trying to read the Horus Heresy books for ages now, but after 24 books, I can conclude that this series and the writing is a steaming pile of shit. Sorry. Yeah, there are some standout moments (Thousand Sons, anything by ADB) but overall, turbo crap. I’m just not about powering through because the world is so bloody cool and I’m not judging anyone who loves the stories. But for me, the words are pants are I will not have them in my eyes anymore.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9d077dc6-81e3-430e-919c-dfe2acbd855b_311x500.jpeg)
+![]({{ '/images/blog/saturday-slop-02.webp' | relative_url }})
 
 Thankfully, I’ve lined up and assortment of grimdark fiction to get through and scratch that itch, I’ve got the new Dungeon Crawler Carl on preorder and I sent off for a little something on quantum physics because hey, I’m still a massive science dork and I just have way more questions than I do anything even vaguely looking like an answer. I blame Sabine for this as I’m always left with a whisper “Ahhhh I think I get it!” followed by “Wait, what, hold on…”
 
@@ -90,4 +90,4 @@ Really like the recent on the definitely-not-AI-written-she-promises-but-AI-edit
 
 Okay sausages, that’ll do for now. Go forth and enjoy your Easter weekend, gorging yourself on chocolate eggs squeezed from a magical bunny just like Jesus would’ve wanted.
 
-![Easter Bunny's Evil Egg Plan | Teen Titans GO! | @cartoonnetworkuk](https://substack-post-media.s3.amazonaws.com/public/images/b24b2cdb-6374-446c-9c4f-48cf99820c01_1280x720.jpeg)
+![Easter Bunny's Evil Egg Plan | Teen Titans GO! | @cartoonnetworkuk]({{ '/images/blog/saturday-slop-03.webp' | relative_url }})

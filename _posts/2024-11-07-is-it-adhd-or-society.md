@@ -3,7 +3,7 @@ title: "Is it ADHD or society?"
 subtitle: "Maybe they’re born with it. Maybe it’s just a shit load of unrealistic expectations. Either way, there’s a circular problem in this whole thing. Oh and labels!"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/12ee4fba-a43a-4454-8987-f247efe3f5fe_640x434.png)
+![]({{ '/images/blog/is-it-adhd-or-society-01.webp' | relative_url }})
 
 Ah, ADHD… our new favourite personality sticker you can slap on to explain why you can’t stick to a deadline or, I don’t know, why you totally forgot about your mate’s birthday yet again. I’m at the point where I’d quite like a social filter that removes posts where yet another person lists all ways their ‘ADHD brain’ makes things so difficult for them.
 

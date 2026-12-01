@@ -3,7 +3,7 @@ title: "All the teachers I remember"
 subtitle: "A little trip down a slightly foggy memory lane"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4ff671aa-83d9-427f-bb91-99bc7addbfc7_604x453.jpeg)
+![]({{ '/images/blog/all-the-teachers-i-remember-01.webp' | relative_url }})
 
 *Primary school squad (me the punk)*
 

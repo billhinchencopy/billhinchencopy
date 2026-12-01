@@ -3,7 +3,7 @@ title: "I turned my back on academia and I’m happy"
 subtitle: "Given the chance to return to science, my PhD and academic dream, I’ve chosen not to,"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/10b95c7f-2776-4a61-b601-bcacd9015b09_612x612.jpeg)
+![]({{ '/images/blog/i-turned-my-back-on-academia-and-im-happy-01.webp' | relative_url }})
 
 *2011 Science Bill in a Biophysics lab.*
 
@@ -35,7 +35,7 @@ No ‘doc’ meant no postdoc, which meant no academic career. I struggled to fi
 
 I took what work I could. I worked as a cleaner, an Apple reseller and even a research associate for three short but wonderful months in a biophysics lab. As I became increasingly desperate, I managed to find a job in medical writing, and the rest is history.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3893342a-9663-403d-bfd3-5825b8e68e28_612x612.jpeg)
+![]({{ '/images/blog/i-turned-my-back-on-academia-and-im-happy-02.webp' | relative_url }})
 
 *The very small Apple reseller store I worked out for almost a year! (2010)*
 
@@ -125,13 +125,13 @@ It’s nothing I didn’t know. But I hadn’t considered it for myself, as a re
 
 Did I still want to take that on? Especially when the odds aren’t stacked in my favour. Fewer than 1 in 25 grads make it to a permanent research post, and only around 1 in 200 make it to the professor level.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/19767de3-889a-4e0b-885f-6c7b1bb51c7c_800x492.jpeg)
+![]({{ '/images/blog/i-turned-my-back-on-academia-and-im-happy-03.webp' | relative_url }})
 
 **<https://www.nature.com/articles/d41586-018-06873-5>**
 
 And then you go and throw in the work hours and stress that at one point were something I took on the chin. Not any more: I can’t take stress and high workloads. I’m more about sitting in the garden, reading a nice book with a cup of coffee.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2b5c6130-b402-4786-9058-c35714ba4797_800x1497.jpeg)
+![]({{ '/images/blog/i-turned-my-back-on-academia-and-im-happy-04.webp' | relative_url }})
 
 **<https://www.nature.com/articles/d41586-019-03459-7>**
 

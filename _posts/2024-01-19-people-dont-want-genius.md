@@ -3,7 +3,7 @@ title: "People don't want genius"
 subtitle: "At least not when it comes to mass appeal."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/aa36b09f-9ec4-4c59-8e86-41b8bea35305_1454x1390.png)
+![]({{ '/images/blog/people-dont-want-genius-01.webp' | relative_url }})
 
 I’ve said it before and I’ll say it again: for people en masse, brilliant isn’t necessary. Just fine will do.
 

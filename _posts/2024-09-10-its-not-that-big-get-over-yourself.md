@@ -3,7 +3,7 @@ title: "It’s not that big, get over yourself"
 subtitle: "And it doesn't need to be that big either"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5067b7a9-525b-48a0-8f0a-5394e0a42750_2316x2496.heic)
+![]({{ '/images/blog/its-not-that-big-get-over-yourself-01.webp' | relative_url }})
 
 Get your head right out of the sweaty gutter crotch it just flung itself into – this isn’t about meat size. But, while we’re there, much like every sub-6ft guy overestimating his height, your meat almost certainly doesn’t have the dimensions you imagine.
 

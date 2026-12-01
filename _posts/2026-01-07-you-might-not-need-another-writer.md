@@ -27,6 +27,6 @@ So, if what you need right now is a delightful bearded bloke to make sense of a 
 
 Then you can hand it all back to your internal team or second-favourite writer (because obviously I’m your fave) and carry on.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3c7ba017-f5e8-4201-9966-c11ab4073e0b_1920x1080.png)
+![]({{ '/images/blog/you-might-not-need-another-writer-01.webp' | relative_url }})
 
 ---

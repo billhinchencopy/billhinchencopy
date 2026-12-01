@@ -3,7 +3,7 @@ title: "I'm not happy and that's fine"
 subtitle: "Striving for constant happiness sounds bloody knackering."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a78d540a-09d1-414b-964a-816602c5ccf9_800x567.jpeg)
+![]({{ '/images/blog/im-not-happy-and-thats-fine-01.webp' | relative_url }})
 
 I think I might be sad. Or depressed. Or maybe I’m just hungry. I can’t tell and I don’t think it matters (not about the hunger thing – that’s always a real and present danger).
 
@@ -23,7 +23,7 @@ If we derail what we’re doing every time we’re not happy, there are very few
 
 Contentment would therefore just be a higher average baseline if you summed up all the peaks and troughs (which I’ve done in a handy Excel graph below).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/821ae659-290c-4069-9ecb-184f799b7f79_3212x1732.png)
+![]({{ '/images/blog/im-not-happy-and-thats-fine-02.webp' | relative_url }})
 
 **(Let me add in a note here about there being clinical depression, which you can’t easily just get yourself out of, so if that’s the case, please go and chat with a professional.)**
 
@@ -41,6 +41,6 @@ I wanted to draw your attention to the wonderfully talented and super bloody lov
 
 Jo didn’t pay me, but she did ask, so, here you go :D
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7c70183c-acb5-4138-884c-23b5d82b965d_539x102.png)
+![]({{ '/images/blog/im-not-happy-and-thats-fine-03.webp' | relative_url }})
 
 ---

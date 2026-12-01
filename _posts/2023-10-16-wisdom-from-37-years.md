@@ -3,7 +3,7 @@ title: "Wisdom from 42 years"
 subtitle: "A rambling and tremendously insightful list of realisations I’ve come to over nearly four decades that you should definitely read."
 ---
 
-![Hairy grump man frowning in the rain because kids are probably on his lawn](https://substack-post-media.s3.amazonaws.com/public/images/0d9b4009-b7d7-4f43-bf00-d0fa5bf31d0a.heic)
+![Hairy grump man frowning in the rain because kids are probably on his lawn]({{ '/images/blog/wisdom-from-37-years-01.webp' | relative_url }})
 
 I turned 42 this year (ffs…), so I thought I’d share my reflections and some of the deep and meaningful wisdom I’ve acquired. I would’ve written this sooner but couldn’t find time between all the parenting, work and trying to sort out my life.
 

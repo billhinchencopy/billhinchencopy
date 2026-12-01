@@ -3,7 +3,7 @@ title: "AI killed curiosity, apparently"
 subtitle: "yeah but did it? really?"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/48c63156-fc18-44a3-a480-90516de48017_2674x2235.jpeg)
+![]({{ '/images/blog/ai-killed-curiosity-apparently-01.webp' | relative_url }})
 
 *My cat is not called Curiosity as, as far as I‘m aware, not dead at all.*
 

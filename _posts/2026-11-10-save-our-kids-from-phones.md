@@ -3,7 +3,7 @@ title: "Save our kids from phones"
 subtitle: "Yeah but that’s not really the issue is it?"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/21c45c4b-c315-4e3c-a907-2b7f04f79940_976x549.webp)
+![]({{ '/images/blog/save-our-kids-from-phones-01.webp' | relative_url }})
 
 *Phone pouch action*
 

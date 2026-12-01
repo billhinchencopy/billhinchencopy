@@ -9,13 +9,13 @@ But that doesn’t get talked about – it’s a bit of myster what scientists a
 
 I’ve gathered some inside info and assembled some defintely accurately, absolutely not made-up, awesome science time pies that spill the beans.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c681feb5-40a2-4b64-ab49-6aec43ebdaa2_800x523.jpeg)
+![]({{ '/images/blog/how-do-scientists-spend-their-time-01.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bdba5787-3d39-466b-bc55-f590a3d2a8e2_800x523.jpeg)
+![]({{ '/images/blog/how-do-scientists-spend-their-time-02.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f65e569a-15cb-4ddf-a95f-b342f2e58693_800x523.jpeg)
+![]({{ '/images/blog/how-do-scientists-spend-their-time-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a02c58f8-ebe4-45e3-b263-de1769da1489_800x523.png)
+![]({{ '/images/blog/how-do-scientists-spend-their-time-04.webp' | relative_url }})
 
 How did you spend (or are you spending) your time in the lab? Are you reading this when you should be working? Are you? That’s cool. You do you, bestie. Just judgement.
 

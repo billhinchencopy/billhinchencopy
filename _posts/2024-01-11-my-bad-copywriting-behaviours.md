@@ -3,7 +3,7 @@ title: "My bad copywriting behaviours"
 subtitle: "I know they’re wrong, but, well, here we are."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b1706f67-295c-4827-bbd0-8cf5b26e1851_3024x4032.jpeg)
+![]({{ '/images/blog/my-bad-copywriting-behaviours-01.webp' | relative_url }})
 
 ## It bums be out my copy isn’t art
 

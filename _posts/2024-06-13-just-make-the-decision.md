@@ -5,7 +5,7 @@ subtitle: "Do the stuff and see what happens – you have the time"
 
 People have been asking me for advice on a lot of stuff lately. Life stuff, I mean. One of the weird things about growing up is never really feeling grown up. I’m forever that wannabe goth kid bumbling through things. And to be honest, I’m still that kid but with less eyeliner and more grey hair (but I’m still listening to Placebo and Slipknot and even a spot of Flyleaf now and then).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89fa1bce-2415-45a2-8fda-78ec775f037e_1200x1600.heic)
+![]({{ '/images/blog/just-make-the-decision-01.webp' | relative_url }})
 
 *Moody me, circa 2001*
 
@@ -27,7 +27,7 @@ Sometimes you just need to do the thing. Sometimes you just have to fuck the con
 
 So just do it. No one has any of this shit figured out and we’re all still winging it. If you make a decision and you don’t like the outcome, then you’ve learned something. And not to sound like prick, but you’ve learned something.
 
-![Just Do It Shia GIF by MOODMAN](https://substack-post-media.s3.amazonaws.com/public/images/d0e843f0-7379-4919-a1cd-1f85c19a46b0_470x352.gif)
+![Just Do It Shia GIF by MOODMAN]({{ '/images/blog/just-make-the-decision-02.webp' | relative_url }})
 
 There’s so much time to try things out but we all feel like we have to have the perfect run through life. But that’s not reality. You have to make the decisions to at least start moving towards an outcome you like. And what you like will change! All the bloody time.
 

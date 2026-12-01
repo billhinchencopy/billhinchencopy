@@ -3,7 +3,7 @@ title: "The mundane stuff that brings me joy right now"
 subtitle: "A little break from being a miserable fuck"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5a16390c-9454-45f1-a081-fc57e6496531_4032x3024.jpeg)
+![]({{ '/images/blog/the-mundane-stuff-that-brings-me-01.webp' | relative_url }})
 
 *Coastal hike where the kids ran off on their own for a mini adventure. Great ‘independent stuff’ for them, mini heart attack for us when we couldn’t find ‘em. They’d made it back to the car and were waiting for us.*
 

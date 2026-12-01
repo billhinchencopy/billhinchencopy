@@ -3,7 +3,7 @@ title: "Parenting is just one long game of letting go"
 subtitle: "And that's okay."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0494be0-0b6b-4338-ae92-8beab8ba7659_1840x1227.jpeg)
+![]({{ '/images/blog/parenting-is-just-one-long-game-of-01.webp' | relative_url }})
 
 When my son started nursery, he’d stand in my shadow, literally. Clinging on like a tiny, slightly terrified koala. If I moved, he moved. If I so much as shuffled to the left, he adjusted his grip like I was the last branch on the tree. Cute? Yes. Convenient? Less so, especially when trying to escape without causing a meltdown of apocalyptic proportions.
 

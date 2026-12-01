@@ -3,7 +3,7 @@ title: "Santa’s not real, penises and other realities I tell my son"
 subtitle: "Just tell 'em how it is."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/be2e9c9e-f427-4705-bc74-fd5022584b27_1200x770.jpeg)
+![]({{ '/images/blog/santas-not-real-penises-and-other-realties-i-tell-my-son-01.webp' | relative_url }})
 
 *Photo by [Jenna Anderson](https://unsplash.com/photos/h5PWF3X2iTg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/search/photos/santa?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)*
 

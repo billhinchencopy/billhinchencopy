@@ -47,7 +47,7 @@ Or your weird superstitions.
 
 Or your prejudices.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/476089d7-98b6-4c6e-b161-ff469d402b54.heic)
+![]({{ '/images/blog/professionalism-is-like-superstition-01.webp' | relative_url }})
 
 ---
 

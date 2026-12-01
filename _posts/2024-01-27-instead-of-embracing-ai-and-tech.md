@@ -3,7 +3,7 @@ title: "Instead of embracing AI and tech we hate it or fear it"
 subtitle: "And the reality is that's because we know we’ll never truly benefit from it."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/451c8033-c633-4091-8c19-be0f7b001faf_550x431.heic)
+![]({{ '/images/blog/instead-of-embracing-ai-and-tech-01.webp' | relative_url }})
 
 > ***Tech will liberate us!***
 
@@ -33,7 +33,7 @@ Since it’s business leaders and shareholders who really own the goods, rather 
 
 Because of this screwed up system, workers aren’t benefiting from said new technology and instead we’re all fighting with it. Ever since automation showed up in industry, people have been upset about their jobs being taken by robots, which is fair when a bunch of mechanical parts nicks your job. Yet the point of the robotic innovation was to give humans more time to live. Remember just living? But the system doesn’t allow that. So we make more and more bullshit jobs for ourselves so we can always be working, always making someone at the top even more money.
 
-![Algorhythm - Algorhythm - They Took Our Jobs! ✌ | Spinnin' Records](https://substack-post-media.s3.amazonaws.com/public/images/c40c8b93-9596-42fc-8c2c-00dbd1d60eb2_500x500.jpeg)
+![Algorhythm - Algorhythm - They Took Our Jobs! ✌ | Spinnin' Records]({{ '/images/blog/instead-of-embracing-ai-and-tech-02.webp' | relative_url }})
 
 This is why we see humans now competing against robots. People don’t want a t-shirt made on an automated production line or in a sweatshop, they want it handmade by Gary and Sharon in their workshop in Sheffield. People don’t want sandwiches in a vacuum-sealed package prepared by a robot, they want to at least know a human made it with their hands (clean hands, hopefully), or better yet, watch Frank in the delicatessen do it there and then. And more and more people are talking – only half joking – about how writers will soon promote “human written copy” as a way to differentiate themselves from AI like ChatGPT.
 

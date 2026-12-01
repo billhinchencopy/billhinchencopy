@@ -3,7 +3,7 @@ title: "So, you want to sell a product?"
 subtitle: "Sell ANYTHING like a pro. Like a leader of key opinions!"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/40fb1341-a9d8-4f5f-aa8f-9bd6ff2d8c27_800x534.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-01.webp' | relative_url }})
 
 #### 
 
@@ -47,19 +47,19 @@ Trent
 
 **[Trent approves this cross-sell from Old + Board.](https://oldandboard.teemill.com)**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ea6e4298-1d28-4156-a129-695e4699d312_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-02.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2a5ca24a-e0e4-417e-8f3e-7abc76f3a0e2_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-03.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a0aa726f-d9b2-41ae-8a44-e8425e81bebe_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-04.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/15a27414-7328-4ab3-9d67-0c73ebd05b31_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-05.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0fca34ed-2d6e-4450-965e-821110301147_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-06.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/95c7f6ff-12a9-42a6-8415-270d5e028366_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-07.webp' | relative_url }})
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f579c33a-59cc-47c8-be3b-9086e37fe391_2160x2700.jpeg)
+![]({{ '/images/blog/so-you-want-to-sell-08.webp' | relative_url }})
 
 *Old + Board goodies for the summer*
 

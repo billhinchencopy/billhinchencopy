@@ -3,7 +3,7 @@ title: "How to survive your first lab meeting"
 subtitle: "Don’t just get through it – make it awesome (for you!)"
 ---
 
-![Scared Cat Meme Generator - Imgflip](https://substack-post-media.s3.amazonaws.com/public/images/9e1836e5-d1a5-4ded-983c-79a30ea07b09_620x463.jpeg)
+![Scared Cat Meme Generator - Imgflip]({{ '/images/blog/how-to-survive-your-first-lab-meeting-01.webp' | relative_url }})
 
 It’s today: your first lab meeting. *Shiiiiiit!* Okay back up, hold on. You got this.
 
@@ -91,10 +91,10 @@ Even though lab meetings  –  and especially your first one  –  can 
 
 You really have got this.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5f61a0f1-5263-4391-94f4-aa80e6bd889b_320x320.gif)
+![]({{ '/images/blog/how-to-survive-your-first-lab-meeting-02.webp' | relative_url }})
 
 *(Someone told me gifs are old and cringe, but that person can eat a bag of dicks.)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/71513c2b-ca2c-4291-a4b8-11885c3ec7e9_250x144.gif)
+![]({{ '/images/blog/how-to-survive-your-first-lab-meeting-03.webp' | relative_url }})
 
 ---

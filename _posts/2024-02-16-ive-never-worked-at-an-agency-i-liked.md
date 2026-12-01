@@ -5,7 +5,7 @@ subtitle: "But good ones do exist (apparently)"
 
 Science writing and marketing agencies can kinda suck. And I was not prepared for it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/30122009-cb35-40b4-add7-3cf39276ecbd_480x480.gif)
+![]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-01.webp' | relative_url }})
 
 Like all good generalisations, this one is broad, sweeping and based on a really small sample size. Three, in fact: I’ve worked at three agencies. And I didn’t enjoy any of them. But there must be good ones out there – Ryan Wallman’s at Wellmark and he’s awesome so I assume that agency must be awesome too. Maybe that’s the only one. Yeah, probably.
 
@@ -25,7 +25,7 @@ Your first brief comes in: you have to highlight the benefits of product X based
 
 But there are only so many ways that you can extol the groundbreaking and definitely not completely mundane benefits of product X. So, put on your creative cap: you’re going to need every shred of writing ingenuity you can muster.
 
-![Gigachad Source I made it up Giga Chad Meme Funny" Sticker for Sale by  epicmemeshirts1 | Redbubble](https://substack-post-media.s3.amazonaws.com/public/images/2814d505-eeb3-4cee-8cdb-f9fb0deb824d_750x1000.jpeg)
+![Gigachad Source I made it up Giga Chad Meme Funny" Sticker for Sale by  epicmemeshirts1 | Redbubble]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-02.webp' | relative_url }})
 
 Being able to reinvent and recreate a story over and over and over again can be challenging and actually takes some skill to do well. The trick is to find a new approach or a new audience, no matter how subtle or insignificant they may be. Do PhD students need it? Biotech big wigs? Lab managers? People with long hair? People with no hair? Is it ‘user-friendly’ (whatever that means)? Does it do something novel? Can it acclerate science to the speed of light? Is it actually better than anything else on the market? Does it have the unfortunate side effect of getting so hot it melts a hole in the bench and so needs the patented ThermoAway BenchTop Coating? Does it make lasers shoot out of your nipples? Is it just a little quieter, shinier or more sleek-looking than the best alternative? Does it come with a brand-spanking new acronym (everyone loves an acronym)?
 
@@ -35,7 +35,7 @@ Whatever it is, go find your not-so-novel approach and run with it. Tasks like t
 
 Science has done a great job of training your brain. It’s made you good at being critical and objective. Yet this may well be your downfall when writing for agency clients. You see, at some point you’ll come across evidence that doesn’t support the agenda. It might suggest that technique X is actually a little bit pants. Being an intelligent, critical thinker, you’re going to want to discuss that. Congratulations, your brain still works.
 
-![20 Funny Big Brain Memes for Sharing | Memes, Brain meme, Head memes](https://substack-post-media.s3.amazonaws.com/public/images/145e2ebd-b31a-4467-947d-5d6838cd72bc_736x736.jpeg)
+![20 Funny Big Brain Memes for Sharing | Memes, Brain meme, Head memes]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-03.webp' | relative_url }})
 
 But it turns out that your agency’s client bloody well loves technique X. In fact, their whole product line makes extensive use of technique X. The smart scientist inside you will want to lay out its advantages and limitations in a fair and balanced way. But I can assure you that the paying client or agency boss will not. Instead, get ready to cherry pick your references or omit these little inconveniences altogether.
 
@@ -49,7 +49,7 @@ You may well be the driving force behind a client’s sales and marketing effort
 
 But you are forever at the bottom of the chain. You are the service provider. You are working to make more profit for someone else. Shit travels downhill and I’m sorry to say, you’re at the bottom of it. If a client’s getting grief from their bosses, they’re going to pass that down to your agency and in turn to you – even though you’re the one working hard to make them look like informed experts.
 
-![Stream Everything Is Fine. by Bobby Blanco | Listen online for free on  SoundCloud](https://substack-post-media.s3.amazonaws.com/public/images/4d3b15e4-dd8d-4fa2-a48c-9ba70fd68f6e_500x500.jpeg)
+![Stream Everything Is Fine. by Bobby Blanco | Listen online for free on  SoundCloud]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-04.webp' | relative_url }})
 
 This means that unreasonable deadlines will wing their way into your inbox, marked with a little red exclamation and the ever-present “URGENT” note. Documents marked up with a flurry of question marks rather than useful feedback will burst into your eyeballs when you open a document. And you will at some point receive the cryptic email response of, “This isn’t what we were expecting” even though you followed the brief word-for-word.
 
@@ -69,7 +69,7 @@ But this doesn’t always happen  outside MedComms,  particularly in online 
 
 You go ahead and craft their ‘expert’ opinions based on your own research and slap their names on the thing. You remain completely unacknowledged. The reader believes (maybe) that those industry professionals wrote those articles and drew those conclusions. They did not. You did. Although I don’t think readers believe they did either, which is even weirder.
 
-![pepe #meme #rarepepe #devil #devilish - Pepe Devil Png , Free Transparent  Clipart - ClipartKey](https://substack-post-media.s3.amazonaws.com/public/images/edc99200-e4e0-414a-8603-e73b2f73bcf2_244x207.png)
+![pepe #meme #rarepepe #devil #devilish - Pepe Devil Png , Free Transparent  Clipart - ClipartKey]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-05.webp' | relative_url }})
 
 If this isn’t a problem for you, because you’re just helping out someone else too busy to write a blog, opinion piece, or peer-reviewed article, then you may well be in just the right job. But if this presents an ethical problem that you can’t resolve because you believe it’s wrong to mislead readers, you may have to start looking for new career options.
 
@@ -79,7 +79,7 @@ If you’d like to read more about the problems associated with ghostwriting in 
 
 If you can’t resolve the dilemmas agency life throws at you, just get out. Find something else – there are plenty of other options. Ultimately, this is a job and throw-away comments like, “That’s just agency life” probably aren’t sufficient justification for being treated like a disposable word monkey.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b192efd0-af13-410b-b09a-85c8ab2910f6_245x245.gif)
+![]({{ '/images/blog/ive-never-worked-at-an-agency-i-liked-06.webp' | relative_url }})
 
 ---
 

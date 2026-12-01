@@ -3,7 +3,7 @@ title: "Cooking is easy – STFU"
 subtitle: "Yeah you heard. Fine here are some instructions."
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/db142ca2-2629-4c6c-b55c-f7838ccedf37_2316x3088.jpeg)
+![]({{ '/images/blog/cooking-is-easy-stfu-01.webp' | relative_url }})
 
 Stop it. Stop complaining you can’t cook. It’s the shittest excuse because it’s so mother fucking simple.
 
@@ -195,7 +195,7 @@ Always a fave and done in like 15 min.
 12. Side of English mustard
 13. Eat with ***chips*** or asparagus or an egg or whatever
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dbe65c7c-25ac-4b3d-9037-94a6af835455_4032x3024.jpeg)
+![]({{ '/images/blog/cooking-is-easy-stfu-02.webp' | relative_url }})
 
 ## Chips
 

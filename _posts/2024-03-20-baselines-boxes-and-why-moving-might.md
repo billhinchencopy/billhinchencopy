@@ -3,7 +3,7 @@ title: "Baselines, boxes and why moving might be the answer"
 subtitle: "Everyone says changing where you live isn’t the answer – but they might be wrong"
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/45fc9281-2c56-4752-951e-f429ca853cf8_2316x2401.jpeg)
+![]({{ '/images/blog/baselines-boxes-and-why-moving-might-01.webp' | relative_url }})
 
 There’s this interesting idea that we each live our lives in a ‘box’. In that box is the place we live, where we work and the friends and relationships we have. The box contains everything about our life. This is the standard box.
 
@@ -47,7 +47,7 @@ The goal of Group 2 folks is to just crank up those baseline ratings of their ex
 
 The baseline response to day-to-day, mundane, boring AF life stuff, is just a bit higher. If you happened to be a super nerd who gets a tingle in their giney at the thought of a graph, maybe it’d looks something like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7c0bcac5-a0ce-42a2-9883-c565b297e0e1_1600x601.png)
+![]({{ '/images/blog/baselines-boxes-and-why-moving-might-02.webp' | relative_url }})
 
 ## Chasing big things is a mistake
 
