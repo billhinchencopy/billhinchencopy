@@ -2,11 +2,11 @@
 layout: default
 title: Science writing blog
 permalink: /blog/
-description: "Bill Hinchen’s blog: science, writing, AI, and whatever else is annoying him this week."
+description: "Bill Hinchen’s blog: science, life, writing, AI, and whatever else is bugging me this week."
 ---
 <h1>Blog</h1>
-<p class="muted"><a href="{{ '/blog/feed.xml' | relative_url }}">RSS feed</a>, if you're into that.</p>
 <p class="lede">Science, life, writing, AI, and whatever else is bugging me – usually in that order, occasionally all at once.</p>
+<p class="muted"><a href="{{ '/blog/feed.xml' | relative_url }}">RSS feed</a>, if you're into that.</p>
 {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
 {% for y in years %}
 <h2>{{ y.name }}</h2>
