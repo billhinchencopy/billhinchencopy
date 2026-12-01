@@ -51,4 +51,4 @@ Thanks, parenthood. Thanks for the magic.
 
 Like this one? Check out this one:
 
-[Parenting and lying about it – Bill’s Ramblings](/blog/parenting-and-lying-about-it)
+[Parenting and lying about it – Bill’s Ramblings]({{ '/blog/parenting-and-lying-about-it' | relative_url }})

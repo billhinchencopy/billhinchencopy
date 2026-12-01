@@ -5,7 +5,7 @@ subtitle: "They deserve more than being obedient worker bees."
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/a450910b-e59c-4bc7-81d4-4ce4bdefffc9_2228x1670.jpeg)
 
-I’ve written before about how [school is too much](/blog/school-is-too-much) – five days a week for a massive slab of your life in what is mostly glorified childcare – but the more I send my son off to school, the weirder it seems.
+I’ve written before about how [school is too much]({{ '/blog/school-is-too-much' | relative_url }}) – five days a week for a massive slab of your life in what is mostly glorified childcare – but the more I send my son off to school, the weirder it seems.
 
 He’s nine, so he’s learning a lot of snippets about history, maths, geography, science, art, and mythology (so much Beowulf right now!). And sure, learning a broad base of stuff is great. Up to a point. But there’s also a load of bollocks mixed in, like cursive.
 

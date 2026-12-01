@@ -49,4 +49,4 @@ You see, there’s a LOT of horseshit out there around what you do and don’t n
 
 s
 
-[Cooking is easy – STFU – Bill’s Ramblings](/blog/cooking-is-easy-stfu)
+[Cooking is easy – STFU – Bill’s Ramblings]({{ '/blog/cooking-is-easy-stfu' | relative_url }})

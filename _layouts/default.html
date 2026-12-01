@@ -10,11 +10,11 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="/">bill hinchen <span>copy</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}">bill hinchen <span>copy</span></a>
   <nav>
-    <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>home</a>
-    <a href="/portfolio/"{% if page.url == "/portfolio/" %} aria-current="page"{% endif %}>portfolio</a>
-    <a href="/blog/"{% if page.url contains "/blog" %} aria-current="page"{% endif %}>blog</a>
+    <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>home</a>
+    <a href="{{ '/portfolio/' | relative_url }}"{% if page.url == "/portfolio/" %} aria-current="page"{% endif %}>portfolio</a>
+    <a href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog" %} aria-current="page"{% endif %}>blog</a>
     <a href="mailto:{{ site.email }}">email</a>
   </nav>
 </div></header>
@@ -23,7 +23,7 @@
 </div></main>
 <footer class="site"><div class="wrap">
   <p><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="https://www.linkedin.com/in/billhinchen/">LinkedIn</a> · <a href="https://www.procopywriters.co.uk/copywriters/billhinchen/">ProCopywriters</a></p>
-  <p>“Billmoji” icon courtesy of the very talented Rupert Gowar-Cliffe. · <a href="/#privacy">Privacy policy</a> · <a href="https://www.procopywriters.co.uk/copywriter-code-register/bill-hinchen/">ProCopywriters Code Register</a></p>
+  <p>“Billmoji” icon courtesy of the very talented Rupert Gowar-Cliffe. · <a href="{{ '/#privacy' | relative_url }}">Privacy policy</a> · <a href="https://www.procopywriters.co.uk/copywriter-code-register/bill-hinchen/">ProCopywriters Code Register</a></p>
   <p>"bill hinchen copy" is a trading name of Hinchen Copy &amp; Consulting Ltd, a company registered in England and Wales (17084891) and based in Cornwall.</p>
 </div></footer>
 </body>

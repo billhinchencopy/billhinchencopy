@@ -32,7 +32,7 @@ Let me be clear: **diet is everything**. Exercise has a negligible effect on wei
 >
 > Big dinner of something like a quarter of chicken in jerk spices with buttered cabbage, or steak with asparagus and portobello mushrooms, maybe a beef chilli without the beans, or maybe a massive chicken thigh curry with mushrooms and broccoli in coconut milk.
 >
-> By the way, [cooking is easy so STFU and just do it](/blog/cooking-is-easy-stfu).
+> By the way, [cooking is easy so STFU and just do it]({{ '/blog/cooking-is-easy-stfu' | relative_url }}).
 >
 > A glass of red wine or a beer with dinner  –  this was a regular cheating addition, but well worth it
 
@@ -82,6 +82,6 @@ This was *really* hard. I was hungry. But initial hunger eventually fades once y
 
 > tl;dr eat well, train consistently, enjoy the ride, don’t look for substitutes, stay dedicated.
 
-Want to see which programs I’ve tried over the years? [Here’s what worked and what didn’t.](/blog/what-i-did-to-get-stronger-successes)
+Want to see which programs I’ve tried over the years? [Here’s what worked and what didn’t.]({{ '/blog/what-i-did-to-get-stronger-successes' | relative_url }})
 
 ---

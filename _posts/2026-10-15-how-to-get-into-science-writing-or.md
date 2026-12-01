@@ -22,7 +22,7 @@ There are two very broad flavours:
 
 > Here some of the types in a bit more detail:
 
-[Science writing jobs: the good, the bad and the bloody awful – rant & reason](/blog/science-writing-jobs-the-good-the-bad7e41141b5e5)
+[Science writing jobs: the good, the bad and the bloody awful – rant & reason]({{ '/blog/science-writing-jobs-the-good-the-bad7e41141b5e5' | relative_url }})
 
 ## Go and read the bad stuff
 

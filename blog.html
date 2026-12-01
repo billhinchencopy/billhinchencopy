@@ -11,8 +11,8 @@ description: rant & reason — Bill Hinchen on science, writing, AI, and whateve
 <h2>{{ y.name }}</h2>
 <ul class="posts">
 {% for post in y.items %}
-<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time>{% if post.subtitle %}<span class="sub">{{ post.subtitle }}</span>{% endif %}</li>
+<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time>{% if post.subtitle %}<span class="sub">{{ post.subtitle }}</span>{% endif %}</li>
 {% endfor %}
 </ul>
 {% endfor %}
-<p class="muted"><a href="/blog/feed.xml">RSS feed</a>, if you're into that.</p>
+<p class="muted"><a href="{{ '/blog/feed.xml' | relative_url }}">RSS feed</a>, if you're into that.</p>

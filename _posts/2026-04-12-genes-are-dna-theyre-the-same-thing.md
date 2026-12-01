@@ -79,4 +79,4 @@ But in reality, you don’t even need to fix every cell. In lots of diseases, co
 
 If you want to know how we go from single to cell to the multicellular mess we all are, here you go:
 
-[From a single cell to an entire animal – rant & reason](/blog/from-a-single-cell-to-an-entire-animal)
+[From a single cell to an entire animal – rant & reason]({{ '/blog/from-a-single-cell-to-an-entire-animal' | relative_url }})

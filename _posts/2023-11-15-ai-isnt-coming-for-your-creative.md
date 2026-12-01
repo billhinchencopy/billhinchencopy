@@ -33,7 +33,7 @@ Let AI have the word's that’ll do while we show people the creativity only hum
 
 More on that here:
 
-[Instead of embracing AI and tech we hate it or fear it – Bill’s Ramblings](/blog/instead-of-embracing-ai-and-tech)
+[Instead of embracing AI and tech we hate it or fear it – Bill’s Ramblings]({{ '/blog/instead-of-embracing-ai-and-tech' | relative_url }})
 
 ---
 
