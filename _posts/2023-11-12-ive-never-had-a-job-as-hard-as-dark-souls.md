@@ -1,7 +1,7 @@
 ---
 title: "I’ve never had a job as hard as Dark Souls"
 subtitle: "So, let's rank Dark Souls bosses and compare them to jobs! Obviously."
-description: "Ranking Dark Souls bosses and comparing them to jobs I’ve had, from lab work to agency life. Obviously."
+description: "Ranking Dark Souls bosses and comparing them to jobs I’ve had, from selling Macs to doing a PhD and being a dad. Obviously."
 image: /images/blog/ive-never-had-a-job-as-hard-as-dark-souls-01.webp
 ---
 
