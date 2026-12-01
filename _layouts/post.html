@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
+  <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  {{ content }}
+</article>
+<hr>
+<p class="muted">Want writing like this for your science? <a href="mailto:{{ site.email }}">Email me</a>. More in <a href="/blog/">rant &amp; reason</a>.</p>

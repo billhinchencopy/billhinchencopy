@@ -1,0 +1,18 @@
+---
+layout: default
+title: rant & reason
+permalink: /blog/
+description: rant & reason — Bill Hinchen on science, writing, AI, and whatever else is annoying him this week.
+---
+<h1>rant &amp; reason</h1>
+<p class="lede">Science, writing, AI, and whatever else is bugging me. Usually in that order, occasionally all at once.</p>
+{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% for y in years %}
+<h2>{{ y.name }}</h2>
+<ul class="posts">
+{% for post in y.items %}
+<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time>{% if post.subtitle %}<span class="sub">{{ post.subtitle }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+<p class="muted"><a href="/blog/feed.xml">RSS feed</a>, if you're into that.</p>

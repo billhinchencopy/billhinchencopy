@@ -1,0 +1,31 @@
+title: bill hinchen copy
+description: Freelance science copywriter and content strategist for life science, biotech and research. Based in Cornwall, UK.
+url: "https://www.billhinchencopy.com"
+baseurl: ""
+author: Bill Hinchen
+lang: en_GB
+timezone: Europe/London
+
+# Your contact address. Every email link on the site uses this one line.
+email: "PUT-YOUR-EMAIL-HERE"
+
+permalink: /blog/:title
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jekyll-feed
+
+feed:
+  path: blog/feed.xml
+
+social:
+  name: Bill Hinchen
+  links:
+    - https://www.linkedin.com/in/billhinchen/
+
+exclude:
+  - README.md
+  - preview.py
