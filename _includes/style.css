@@ -50,3 +50,4 @@ blockquote .head{float:left;width:48px;height:48px;border-radius:50%;margin:.2re
 blockquote::after{content:"";display:block;clear:both}
 footer.site{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;font-size:.875rem;color:var(--muted)}
 footer.site p{margin:.35rem 0}
+@media (min-width:34rem){footer.site .links{white-space:nowrap}}
