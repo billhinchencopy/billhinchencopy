@@ -20,7 +20,13 @@ redirect_from:
   - /portfolio/training-made-simple
   - /portfolio/whatmatters
 ---
+<section class="hero" markdown="1">
+
 # Science copywriting portfolio
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Explaining science to everyone
 
@@ -36,8 +42,9 @@ You can read part one [here](https://www.greywolftherapeutics.com/news/the-dawn-
 <img src="{{ '/images/portfolio/greywolf-feature-01.webp' | relative_url }}" alt="Greywolf Therapeutics feature article on antigen modulation" width="885" height="897" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## Boring reagents, fun copy
 
@@ -53,8 +60,9 @@ That’s what I ran with. A whole host of ads that acknowledged what we all know
 <img src="{{ '/images/portfolio/alomone-boring-reagents-01.webp' | relative_url }}" alt="Alomone Labs ‘boring reagents’ ad series" width="1200" height="1132" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## Storyboarding your blood and wee
 
@@ -74,8 +82,9 @@ Came out nicely, though.
 <img src="{{ '/images/portfolio/nurture-storyboard-01.webp' | relative_url }}" alt="Storyboard for the NURTuRE biobank explainer video, Kidney Research UK" width="1200" height="466" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## Better webcopy
 
@@ -97,6 +106,10 @@ Came out nicely, though.
 A website's homepage featuring a woman in a lab coat and glasses, alongside the text, "Better human disease model" - nice strong copy I wrote.
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## Surfers Against Sewage
 
 The “Stop the Source” campaign run by Surfers Against Sewage was all about raising awareness of the sheer mess that is plastic pollution and getting supporters to donate. This was also about switching the tired narrative from the public shouldering all the responsibility to laying the blame at the feet of those still mass-producing plastic for profit – regardless of the damage it causes and alternatives available.
@@ -110,8 +123,9 @@ Working under the leadership of the wonderful folk at [BoldLight](https://boldli
 <img src="{{ '/images/portfolio/sas-stop-the-source-04.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source landing page and social posts (4 of 4)" width="640" height="640" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## Straight-talking kit
 
@@ -141,6 +155,10 @@ What a breath of fresh air: a science company that wants to make ads and write c
 Concept ads only. Copyright Bill Hinchen Copy. Don’t rip ‘em off, eh?
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## Organs not recycled
 
 With this spec work I wanted to highlight that not all donated kidneys can be used. Some are wasted. The gore and the mundane nature of the rubbish bags here really hammers home the reality that those organs sometimes go straight in the bin. And that, is what the charity hopes to fix. The bags are actually a modified version of an existing ad.
@@ -155,6 +173,10 @@ With this spec work I wanted to highlight that not all donated kidneys can be us
 
 Spec work.
 {: .muted}
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Boring reagents, fun ads
 
@@ -181,8 +203,9 @@ The thing about display ads (and a lot of science products – sorry guys!) is t
 <img src="{{ '/images/portfolio/alomone-ads-18.webp' | relative_url }}" alt="Alomone Labs display ad (18 of 18)" width="300" height="250" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## NURTuRE Biobank
 
@@ -192,6 +215,10 @@ My job while at Kidney Research UK was to help tell the lovely people who had ha
 
 Storyboard. Copyright Kidney Research UK.
 {: .muted}
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Making science cool
 
@@ -205,6 +232,10 @@ Okay, this was easier than it sounds. [Greywolf](https://www.greywolftherapeutic
 
 
 [Have a read](https://www.greywolftherapeutics.com/news/the-dawn-of-antigen-modulation)
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Building a blog
 
@@ -225,6 +256,10 @@ Alomone Labs wanted a blog. Not one of those crappy corporate blogs that just ta
 Concept. Copyright Abcam®.
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## Organ waiting lists
 
 Spec work. Waiting lines for a kidney transplant are long. Like, in the 5,000-people long. I always think that people fail to really relate to waiting times when it comes to things like this. So I thought maybe the notion of taking a ticket and it saying “4,961 so have a seat” would make that notion a little more tangible.
@@ -233,8 +268,9 @@ Spec work. Waiting lines for a kidney transplant are long. Like, in the 5,000-pe
 <img src="{{ '/images/portfolio/organ-waiting-lists-01.webp' | relative_url }}" alt="Spec ad: a take-a-number ticket reading 4,961 so have a seat" width="1111" height="1394" loading="lazy" decoding="async">
 </div>
 
+</section>
 
-
+<section class="band" markdown="1">
 
 ## We make kits
 
@@ -249,6 +285,10 @@ The ultimate “tell 'em like it is” ad. The problem was customers not knowing
 
 Copyright Abcam®. Design by John Olday.
 {: .muted}
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Create with us
 
@@ -269,6 +309,10 @@ I set out to highlight that with this company you can create your science howeve
 Final ad. EMBL. Copyright Abcam®. Design by Rupert Gowar-Cliffe.
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## Question with us
 
 Coming out of the “Create with us” project, this simple “About us” page does several things. I talk about the company’s heritage and collaborative efforts. Pretty standard. But importantly, I put the company in the support role and set the scientists – the customer – at the focus. The company supports and serves the customer, so they can bring about change. So many companies try to steal the limelight. Not these folks. And that’s awesome.
@@ -282,6 +326,10 @@ Coming out of the “Create with us” project, this simple “About us” page 
 
 Copyright Abcam®. Design by Rupert Gowar-Cliffe.
 {: .muted}
+
+</section>
+
+<section class="band" markdown="1">
 
 ## Empty lanes
 
@@ -298,6 +346,10 @@ A little too "we" focussed but this ad takes something scientists running wester
 Final ad. Copyright Abcam®. Design by John Olday.
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## Training made simple
 
 These super clean landing pages benefit from wonderfully minimal design and copy that (I hope!) breaks down complex procedures into very simple terms. The training pages aim to get a customer not just up to speed, but confident in their ability to run those experiments well, allowing them to “discover their best work”.
@@ -313,6 +365,10 @@ These super clean landing pages benefit from wonderfully minimal design and copy
 Copyright Abcam®. Design by Rupert Gowar-Cliffe.
 {: .muted}
 
+</section>
+
+<section class="band" markdown="1">
+
 ## What matters
 
 A simple call to action to focus on what matters most to scientists: answering questions. The company’s product is what’s called knockout-validated, which ultimately means results scientists can put more trust in. That means less time messing around, more time doing science. This ad found its way to a banner hanging up in a subway during an AACR conference. Which is nice.
@@ -327,6 +383,10 @@ A simple call to action to focus on what matters most to scientists: answering q
 Copyright Abcam®. Design by John Olday.
 {: .muted}
 
----
+</section>
+
+<section class="band" markdown="1">
 
 *Looking for some science copy or strategy for your next project?* [Email me]({{ "mailto:" | append: site.email }}).
+
+</section>
