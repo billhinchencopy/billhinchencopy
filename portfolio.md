@@ -38,8 +38,9 @@ I spoke with some of their experts, got a real feel from them about their work a
 
 You can read part one [here](https://www.greywolftherapeutics.com/news/the-dawn-of-antigen-modulation) and the second one [here](https://www.greywolftherapeutics.com/news/a-dark-horse-the-untapped-therapeutic-potential-of-erap2) over on the Greywolf website.
 
-<div class="figs" markdown="0">
-<img src="{{ '/images/portfolio/greywolf-feature-01.webp' | relative_url }}" alt="Greywolf Therapeutics feature article on antigen modulation" width="885" height="897" loading="lazy" decoding="async">
+<div class="gallery two" markdown="0">
+<img src="{{ '/images/portfolio/greywolf-feature-01.webp' | relative_url }}" alt="Greywolf Therapeutics feature, The dawn of antigen modulation, shown in a browser window" width="900" height="938" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/greywolf-feature-02.webp' | relative_url }}" alt="Greywolf Therapeutics feature, A dark horse: the untapped therapeutic potential of ERAP2, shown in a browser window" width="900" height="938" loading="lazy" decoding="async">
 </div>
 
 </section>
@@ -79,6 +80,8 @@ That’s what I ran with. A whole host of ads that acknowledged what we all know
 
 </section>
 
+<section class="band" markdown="1">
+
 ## Storyboarding your blood and wee
 
 The National Unified Renal Translational Research Enterprise (NURTuRE) is a biobank. Somewhere to store, catalogue and access biological samples. They’d asked a lot of very generous people to hand over urine samples and bits of kidney tissue for a programme. What they hadn’t done was show them what happened next.
@@ -97,6 +100,10 @@ Came out nicely, though.
 <img src="{{ '/images/portfolio/nurture-storyboard-01.webp' | relative_url }}" alt="Storyboard for the NURTuRE biobank explainer video, Kidney Research UK" width="1200" height="466" loading="lazy" decoding="async">
 </div>
 
+<div class="video" markdown="0">
+<iframe src="https://www.youtube-nocookie.com/embed/K29iW88uPDc" title="NURTuRE biobank explainer video, Kidney Research UK" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 </section>
 
 <section class="band" markdown="1">
@@ -111,10 +118,10 @@ Here's the opening line of the About page, before and after:
 
 > **After:** We generate cells derived from human induced pluripotent stem cells for more reliable, more ethical, and more human models of disease.
 
-<div class="gallery" markdown="0">
+<div class="gallery two" markdown="0">
 <img src="{{ '/images/portfolio/axol-webcopy-01.webp' | relative_url }}" alt="Axol Bioscience homepage banner reading Better human disease models" width="640" height="326" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-02.webp' | relative_url }}" alt="Rewritten Axol Bioscience About page header" width="640" height="354" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-03.webp' | relative_url }}" alt="Rewritten Axol product page for neural stem cells from Alzheimer's disease patients" width="640" height="247" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-webcopy-02.webp' | relative_url }}" alt="Rewritten Axol Bioscience About page header" width="1160" height="592" loading="lazy" decoding="async">
+<img class="wide" src="{{ '/images/portfolio/axol-webcopy-03.webp' | relative_url }}" alt="Rewritten Axol product page for neural stem cells from Alzheimer's disease patients" width="640" height="247" loading="lazy" decoding="async">
 <img src="{{ '/images/portfolio/axol-webcopy-05.webp' | relative_url }}" alt="Never Miss a Beat concept ad for Axol human iPSC-derived cardiomyocytes" width="640" height="640" loading="lazy" decoding="async">
 <img src="{{ '/images/portfolio/axol-ad-maturation-accelerator.webp' | relative_url }}" alt="Go fast concept ad for Axol's Maturation Accelerator for motor neurons" width="640" height="640" loading="lazy" decoding="async">
 </div>
@@ -209,10 +216,10 @@ Alomone Labs wanted a blog, but not one of those crappy corporate blogs that jus
 
 More than just writing over 100 blog, I worked with the incredible designer, Rupert Gowar-Cliffe, to come up with new copy and concepts for the whole website, including new landing pages and product pages and email and tag lines and everything else you can think of. It's been a long labour of love. 
 
-<div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/alomone-site-before.webp' | relative_url }}" alt="Before: the old Alomone Labs homepage, annotated with my notes on what wasn't working" width="1200" height="675" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-site-after-01.webp' | relative_url }}" alt="After: annotated mock-up of the new Alomone Labs homepage with a prominent search bar" width="1200" height="849" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-site-after-02.webp' | relative_url }}" alt="After: alternative version of the new Alomone Labs homepage, From our lab to yours" width="1200" height="849" loading="lazy" decoding="async">
+<div class="gallery two" markdown="0">
+<img src="{{ '/images/portfolio/alomone-site-before.webp' | relative_url }}" alt="Before: the old Alomone Labs homepage, annotated with my notes on what wasn't working" width="1200" height="840" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-after-01.webp' | relative_url }}" alt="After: annotated mock-up of the new Alomone Labs homepage with a prominent search bar" width="1200" height="840" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-after-02.webp' | relative_url }}" alt="After: alternative version of the new Alomone Labs homepage, From our lab to yours" width="1200" height="840" loading="lazy" decoding="async">
 <img src="{{ '/images/portfolio/alomone-site-blog.webp' | relative_url }}" alt="The live Alomone Labs blog landing page" width="1200" height="840" loading="lazy" decoding="async">
 </div>
 
@@ -259,12 +266,12 @@ I set out to highlight that with this company you can create your science howeve
 
 
 
-<div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/abcam-create-with-us-01.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (1 of 6)" width="640" height="386" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/abcam-create-with-us-02.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (2 of 6)" width="640" height="556" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/abcam-create-with-us-03.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (3 of 6)" width="640" height="390" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/abcam-create-with-us-04.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (4 of 6)" width="640" height="386" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/abcam-create-with-us-05.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (5 of 6)" width="640" height="395" loading="lazy" decoding="async">
+<div class="gallery two" markdown="0">
+<img src="{{ '/images/portfolio/abcam-create-with-us-01.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (1 of 6)" width="640" height="405" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/abcam-create-with-us-02.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (2 of 6)" width="640" height="405" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/abcam-create-with-us-03.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (3 of 6)" width="640" height="405" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/abcam-create-with-us-04.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (4 of 6)" width="640" height="405" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/abcam-create-with-us-05.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (5 of 6)" width="640" height="405" loading="lazy" decoding="async">
 <img src="{{ '/images/portfolio/abcam-create-with-us-06.webp' | relative_url }}" alt="Abcam ‘Create with us’ ad and concepts (6 of 6)" width="640" height="405" loading="lazy" decoding="async">
 </div>
 
