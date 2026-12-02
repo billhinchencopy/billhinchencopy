@@ -105,20 +105,21 @@ Came out nicely, though.
 
 [Axol Bioscience](https://axolbio.com/) is a super lovely company that makes cells from human induced pluripotent stem cells (hiPSCs) and they’re really good at it! The issue was that the website was, to be honest, a bit crap: loaded with cliché terms and just struggling to show the great work they do. The plan was obvious but a big one: rewrite most things to tell people that a) Axol makes human iPSC and that these contribute to better models of disease. So, they needed webcopy, social and blogs that not only plainly said what they do, but also had a dose of aspiration to it. That’s what I did. With help from some fresh new marketing blood and a ton of in-house expertise, I made a load of new copy for dozens of pages, new blogs to show off what they do and how customers really benefit from that and even got to have some fun on social (like weaving Celine Dion lyrics into a post about cardiomyocytes!).
 
+Here's the opening line of the About page, before and after:
 
+> **Before:** We spearhead the use of advanced in vitro methods and human pluripotent stem cell (hiPSC) technology for the generation of robust and physiologically relevant platforms for drug discovery.
+
+> **After:** We generate cells derived from human induced pluripotent stem cells for more reliable, more ethical, and more human models of disease.
 
 <div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/axol-webcopy-01.webp' | relative_url }}" alt="Axol Bioscience website and social copy (1 of 7)" width="640" height="326" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-02.webp' | relative_url }}" alt="Axol Bioscience website and social copy (2 of 7)" width="640" height="354" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-03.webp' | relative_url }}" alt="Axol Bioscience website and social copy (3 of 7)" width="640" height="247" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-04.webp' | relative_url }}" alt="Axol Bioscience website and social copy (4 of 7)" width="640" height="388" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-05.webp' | relative_url }}" alt="Axol Bioscience website and social copy (5 of 7)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-06.webp' | relative_url }}" alt="Axol Bioscience website and social copy (6 of 7)" width="640" height="453" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/axol-webcopy-07.webp' | relative_url }}" alt="Axol Bioscience website and social copy (7 of 7)" width="640" height="648" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-webcopy-01.webp' | relative_url }}" alt="Axol Bioscience homepage banner reading Better human disease models" width="640" height="326" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-webcopy-02.webp' | relative_url }}" alt="Rewritten Axol Bioscience About page header" width="640" height="354" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-webcopy-03.webp' | relative_url }}" alt="Rewritten Axol product page for neural stem cells from Alzheimer's disease patients" width="640" height="247" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-webcopy-05.webp' | relative_url }}" alt="Never Miss a Beat concept ad for Axol human iPSC-derived cardiomyocytes" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/axol-ad-maturation-accelerator.webp' | relative_url }}" alt="Go fast concept ad for Axol's Maturation Accelerator for motor neurons" width="640" height="640" loading="lazy" decoding="async">
 </div>
 
-
-A website's homepage featuring a woman in a lab coat and glasses, alongside the text, "Better human disease model" - nice strong copy I wrote.
+New homepage, About page and product page copy, plus two concept ads: Never Miss a Beat for cardiomyocytes and Go Fast for motor neuron maturation.
 {: .muted}
 
 </section>
