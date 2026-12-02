@@ -167,17 +167,13 @@ What a breath of fresh air: a science company that wants to make ads and write c
 <img src="{{ '/images/portfolio/cytena-straight-talking-15.webp' | relative_url }}" alt="Cytena straight-talking concept ad (15 of 15)" width="640" height="334" loading="lazy" decoding="async">
 </div>
 
-
-Concept ads only. Copyright Bill Hinchen Copy. Don’t rip ‘em off, eh?
-{: .muted}
-
 </section>
 
 <section class="band" markdown="1">
 
 ## Organs not recycled
 
-With this spec work I wanted to highlight that not all donated kidneys can be used. Some are wasted. The gore and the mundane nature of the rubbish bags here really hammers home the reality that those organs sometimes go straight in the bin. And that, is what the charity hopes to fix. The bags are actually a modified version of an existing ad.
+With this spec work at Kidney research UK, I wanted to highlight that not all donated kidneys can be used. Some are wasted. The gore and the mundane nature of the rubbish bags here really hammers home the reality that those organs sometimes go straight in the bin. And that, is what the charity hopes to fix. The bags are actually a modified version of an existing ad.
 
 
 
@@ -207,26 +203,9 @@ Storyboard. Copyright Kidney Research UK.
 
 <section class="band" markdown="1">
 
-## Making science cool
-
-Okay, this was easier than it sounds. [Greywolf](https://www.greywolftherapeutics.com/), a biotech company doing some super interesting science (modulating antigens on a cell’s surface to tweak how the immune system responds), wanted a “journalism-style feature article” about their approach (one of the few times you can use the word “novel” and really mean it!). After some chats, a lot of reading and a brief round of edits, I created something I’m actually rather proud of. Oh, and they liked it, too. Bonus.
-
-
-
-<div class="figs" markdown="0">
-<img src="{{ '/images/portfolio/greywolf-article-01.webp' | relative_url }}" alt="Greywolf ‘The dawn of antigen modulation’ article" width="894" height="1180" loading="lazy" decoding="async">
-</div>
-
-
-[Have a read](https://www.greywolftherapeutics.com/news/the-dawn-of-antigen-modulation)
-
-</section>
-
-<section class="band" markdown="1">
-
 ## Building a blog
 
-Alomone Labs wanted a blog. Not one of those crappy corporate blogs that just talk about a company’s endless boring AF press releases. They wanted a blog that showcased what they are at their core: scientists. So, I made a blog completely from scratch that showed them as scientists at the bench, offering advice to other scientists at the bench. The end result was [somewhere for them to share awesome research](https://www.alomone.com/blog), give real tips directly from their own labs and invite other scientists to share similar stuff. Pretty awesome.
+Alomone Labs wanted a blog. Not one of those crappy corporate blogs that just talk about a company’s endless boring press releases. They wanted a blog that showcased what they are at their core: scientists. So, I wrote a blog completely from scratch that showed them as scientists at the bench, offering advice to other scientists at the bench. The end result was [somewhere for them to share awesome research](https://www.alomone.com/blog), give real tips directly from their own labs and invite other scientists to share similar stuff. Pretty awesome.
 
 
 
@@ -239,9 +218,9 @@ Alomone Labs wanted a blog. Not one of those crappy corporate blogs that just ta
 <img src="{{ '/images/portfolio/alomone-blog-06.webp' | relative_url }}" alt="Alomone Labs blog (6 of 6)" width="640" height="484" loading="lazy" decoding="async">
 </div>
 
+More than writing, I worked with the designer, Rupert Gowar-Cliff, to completely revamp the website beyond the blog, including new landing pages and product pages. 
 
-Concept. Copyright Abcam®.
-{: .muted}
+
 
 </section>
 
