@@ -139,11 +139,11 @@ The “Stop the Source” campaign run by Surfers Against Sewage was all about r
 
 Working under the leadership of the wonderful folk at [BoldLight](https://boldlight.co.uk/), I helped write the copy that shaped the initial proposition, which in turn fed into the landing page and appeal copy, emails and social posts. The appeal blasted through its donation target in the first 24 hours!
 
-<div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/sas-stop-the-source-01.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source landing page and social posts (1 of 4)" width="640" height="1024" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/sas-stop-the-source-02.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source landing page and social posts (2 of 4)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/sas-stop-the-source-03.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source landing page and social posts (3 of 4)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/sas-stop-the-source-04.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source landing page and social posts (4 of 4)" width="640" height="640" loading="lazy" decoding="async">
+<div class="gallery stack" markdown="0">
+<img src="{{ '/images/portfolio/sas-stop-the-source-01.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source appeal landing page" width="640" height="1024" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/sas-stop-the-source-02.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source social post: tired of shouldering the blame for plastic pollution" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/sas-stop-the-source-03.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source social post: plastic waste on a beach" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/sas-stop-the-source-04.webp' | relative_url }}" alt="Surfers Against Sewage Stop the Source social post: an orca made of plastic waste" width="640" height="640" loading="lazy" decoding="async">
 </div>
 
 </section>
