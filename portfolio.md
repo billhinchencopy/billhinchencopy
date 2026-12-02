@@ -203,24 +203,21 @@ Storyboard. Copyright Kidney Research UK.
 
 <section class="band" markdown="1">
 
-## Building a blog
+## Building more than a blog
 
-Alomone Labs wanted a blog. Not one of those crappy corporate blogs that just talk about a company’s endless boring press releases. They wanted a blog that showcased what they are at their core: scientists. So, I wrote a blog completely from scratch that showed them as scientists at the bench, offering advice to other scientists at the bench. The end result was [somewhere for them to share awesome research](https://www.alomone.com/blog), give real tips directly from their own labs and invite other scientists to share similar stuff. Pretty awesome.
+Alomone Labs wanted a blog, but not one of those crappy corporate blogs that just talk about a company’s endless boring press releases. They wanted a blog that showcased what they are at their core: scientists. So, I wrote a blog completely from scratch that showed them as scientists at the bench, offering advice to other scientists at the bench. The end result was [somewhere for them to share awesome research](https://www.alomone.com/blog), give real tips directly from their own labs and invite other scientists to share similar stuff. Pretty awesome.
 
-
+More than just writing over 100 blog, I worked with the incredible designer, Rupert Gowar-Cliffe, to come up with new copy and concepts for the whole website, including new landing pages and product pages and email and tag lines and everything else you can think of. It's been a long labour of love. 
 
 <div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/alomone-blog-01.webp' | relative_url }}" alt="Alomone Labs blog (1 of 6)" width="640" height="512" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-blog-02.webp' | relative_url }}" alt="Alomone Labs blog (2 of 6)" width="640" height="509" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-blog-03.webp' | relative_url }}" alt="Alomone Labs blog (3 of 6)" width="640" height="529" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-blog-04.webp' | relative_url }}" alt="Alomone Labs blog (4 of 6)" width="640" height="538" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-blog-05.webp' | relative_url }}" alt="Alomone Labs blog (5 of 6)" width="640" height="500" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-blog-06.webp' | relative_url }}" alt="Alomone Labs blog (6 of 6)" width="640" height="484" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-before.webp' | relative_url }}" alt="Before: the old Alomone Labs homepage, annotated with my notes on what wasn't working" width="1200" height="675" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-after-01.webp' | relative_url }}" alt="After: annotated mock-up of the new Alomone Labs homepage with a prominent search bar" width="1200" height="849" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-after-02.webp' | relative_url }}" alt="After: alternative version of the new Alomone Labs homepage, From our lab to yours" width="1200" height="849" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-site-blog.webp' | relative_url }}" alt="The live Alomone Labs blog landing page" width="1200" height="840" loading="lazy" decoding="async">
 </div>
 
-More than writing, I worked with the designer, Rupert Gowar-Cliff, to completely revamp the website beyond the blog, including new landing pages and product pages. 
-
-
+Before: my notes on the old homepage. After: Rupert's mock-ups of the new homepage, and the blog landing page as it is today.
+{: .muted}
 
 </section>
 
@@ -272,7 +269,7 @@ I set out to highlight that with this company you can create your science howeve
 </div>
 
 
-Final ad. EMBL. Copyright Abcam®. Design by Rupert Gowar-Cliffe.
+Copyright Abcam®. Design by Rupert Gowar-Cliffe.
 {: .muted}
 
 </section>
