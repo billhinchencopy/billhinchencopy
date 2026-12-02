@@ -56,13 +56,28 @@ So, I went with what we all know: reagents are indeed boring but that’s not im
 
 That’s what I ran with. A whole host of ads that acknowledged what we all know and instead leant on the benefit of them being made and tested in house. Because what researchers really want, is reliability.
 
-<div class="figs" markdown="0">
-<img src="{{ '/images/portfolio/alomone-boring-reagents-01.webp' | relative_url }}" alt="Alomone Labs ‘boring reagents’ ad series" width="1200" height="1132" loading="lazy" decoding="async">
+<div class="gallery" markdown="0">
+<img src="{{ '/images/portfolio/alomone-ads-01.webp' | relative_url }}" alt="Alomone Labs display ad (1 of 18)" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-02.webp' | relative_url }}" alt="Alomone Labs display ad (2 of 18)" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-03.webp' | relative_url }}" alt="Alomone Labs display ad (3 of 18)" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-04.webp' | relative_url }}" alt="Alomone Labs display ad (4 of 18)" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-05.webp' | relative_url }}" alt="Alomone Labs display ad (5 of 18)" width="640" height="640" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-06.webp' | relative_url }}" alt="Alomone Labs display ad (6 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-07.webp' | relative_url }}" alt="Alomone Labs display ad (7 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-08.webp' | relative_url }}" alt="Alomone Labs display ad (8 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-09.webp' | relative_url }}" alt="Alomone Labs display ad (9 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-10.webp' | relative_url }}" alt="Alomone Labs display ad (10 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-11.webp' | relative_url }}" alt="Alomone Labs display ad (11 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-12.webp' | relative_url }}" alt="Alomone Labs display ad (12 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-13.webp' | relative_url }}" alt="Alomone Labs display ad (13 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-14.webp' | relative_url }}" alt="Alomone Labs display ad (14 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-15.webp' | relative_url }}" alt="Alomone Labs display ad (15 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-16.webp' | relative_url }}" alt="Alomone Labs display ad (16 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-17.webp' | relative_url }}" alt="Alomone Labs display ad (17 of 18)" width="300" height="250" loading="lazy" decoding="async">
+<img src="{{ '/images/portfolio/alomone-ads-18.webp' | relative_url }}" alt="Alomone Labs display ad (18 of 18)" width="300" height="250" loading="lazy" decoding="async">
 </div>
 
 </section>
-
-<section class="band" markdown="1">
 
 ## Storyboarding your blood and wee
 
@@ -173,35 +188,6 @@ With this spec work I wanted to highlight that not all donated kidneys can be us
 
 Spec work.
 {: .muted}
-
-</section>
-
-<section class="band" markdown="1">
-
-## Boring reagents, fun ads
-
-The thing about display ads (and a lot of science products – sorry guys!) is they’re boring. No one clicks on them. So why not make them interesting? Why not use them as chance to be a little bit more adventurous and maybe, just maybe stand out a little in a sea of sameness?
-
-<div class="gallery" markdown="0">
-<img src="{{ '/images/portfolio/alomone-ads-01.webp' | relative_url }}" alt="Alomone Labs display ad (1 of 18)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-02.webp' | relative_url }}" alt="Alomone Labs display ad (2 of 18)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-03.webp' | relative_url }}" alt="Alomone Labs display ad (3 of 18)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-04.webp' | relative_url }}" alt="Alomone Labs display ad (4 of 18)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-05.webp' | relative_url }}" alt="Alomone Labs display ad (5 of 18)" width="640" height="640" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-06.webp' | relative_url }}" alt="Alomone Labs display ad (6 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-07.webp' | relative_url }}" alt="Alomone Labs display ad (7 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-08.webp' | relative_url }}" alt="Alomone Labs display ad (8 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-09.webp' | relative_url }}" alt="Alomone Labs display ad (9 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-10.webp' | relative_url }}" alt="Alomone Labs display ad (10 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-11.webp' | relative_url }}" alt="Alomone Labs display ad (11 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-12.webp' | relative_url }}" alt="Alomone Labs display ad (12 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-13.webp' | relative_url }}" alt="Alomone Labs display ad (13 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-14.webp' | relative_url }}" alt="Alomone Labs display ad (14 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-15.webp' | relative_url }}" alt="Alomone Labs display ad (15 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-16.webp' | relative_url }}" alt="Alomone Labs display ad (16 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-17.webp' | relative_url }}" alt="Alomone Labs display ad (17 of 18)" width="300" height="250" loading="lazy" decoding="async">
-<img src="{{ '/images/portfolio/alomone-ads-18.webp' | relative_url }}" alt="Alomone Labs display ad (18 of 18)" width="300" height="250" loading="lazy" decoding="async">
-</div>
 
 </section>
 
