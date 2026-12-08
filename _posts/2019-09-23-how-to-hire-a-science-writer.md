@@ -49,8 +49,4 @@ Ted’ll send over our consultation invoice in the morning.
 
 Photo by [James Pond](https://unsplash.com/@jamesponddotco?utm_source=medium&utm_medium=referral)
 
----
 
-At a loss for words? Don’t worry, I’ve got plenty | Copywriter and certain boffin | [www.billhinchencopy.com](http://www.billhinchencopy.com)
-
----
