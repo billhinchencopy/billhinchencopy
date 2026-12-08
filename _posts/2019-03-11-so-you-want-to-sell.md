@@ -38,29 +38,3 @@ Right, well, there you go. That’s about as much thought leadership as I can di
 Best wishes,
 
 Trent
-
----
-
-*[At a loss for words? Don’t worry, I’ve got plenty | Copywriter and scientist for hire](http://billhinchencopy.com)*
-
----
-
-**[Trent approves this cross-sell from Old + Board.](https://oldandboard.teemill.com)**
-
-![Grid of Old and Board T-shirt and sweatshirt designs]({{ '/images/blog/so-you-want-to-sell-02.webp' | relative_url }})
-
-![Cream Old and Board T-shirt modelled on a person]({{ '/images/blog/so-you-want-to-sell-03.webp' | relative_url }})
-
-![Mustard and green Old and Board T-shirts modelled outdoors]({{ '/images/blog/so-you-want-to-sell-04.webp' | relative_url }})
-
-![Tan T-shirt printed with an open mouth and an Old and Board tongue]({{ '/images/blog/so-you-want-to-sell-05.webp' | relative_url }})
-
-![Tie-dye Old and Board T-shirt and a white long-sleeve top]({{ '/images/blog/so-you-want-to-sell-06.webp' | relative_url }})
-
-![Green T-shirt printed with a 'Surf like a girl' illustration]({{ '/images/blog/so-you-want-to-sell-07.webp' | relative_url }})
-
-!['Waves before graves' T-shirt and a cream sweatshirt]({{ '/images/blog/so-you-want-to-sell-08.webp' | relative_url }})
-
-*Old + Board goodies for the summer*
-
----
