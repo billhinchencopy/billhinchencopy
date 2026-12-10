@@ -65,12 +65,3 @@ I just want nice words.
 
 That is why I’m a terrible copywriter.
 
----
-
----
-
-![Line drawing of a bearded surfer holding a surfboard]({{ '/images/blog/the-reason-im-a-terrible-copywriter-08.webp' | relative_url }})
-
-**LICK THE STICK**
-
-([Old + Board design coming soon](https://oldandboard.club)… probably. Drawn by me.)
