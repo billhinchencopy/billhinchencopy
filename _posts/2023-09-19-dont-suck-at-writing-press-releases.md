@@ -71,10 +71,4 @@ There you go. Hopefully it was the old press release formula holding your back a
 
 If you need press releases writing[, I can totally help (obviously)](https://www.billhinchencopy.com). But if you need actual PR work – contacts, who’s who in science publishing, making a lot of PR noise and all that stuff – then I’m not so good. But I know someone who is and she’s bloody awesome. **Get in touch with [Michelle Ricketts](https://www.linkedin.com/in/michellearicketts/) who heads up [Codon Communications](https://www.codoncommunications.com).**
 
-(This plug is completely unpaid for! I can just personally vouch for Michelle and how good she is. Want a free plug? Gimme a shout. It won’t be free forever…)
-
----
-
----
-
-Like this? Try this:
+(This plug is completely unpaid for! I can just personally vouch for Michelle and how good she is)
