@@ -45,9 +45,9 @@ until your morning routine
 needs its own morning routine
 
 Swap your coffee  
-for mushrooms.  
-Not those mushrooms.  
-The expensive ones.  
+for mushrooms
+Not those mushrooms 
+The expensive ones 
 The ones that taste  
 like wet cardboard  
 and self-improvement
